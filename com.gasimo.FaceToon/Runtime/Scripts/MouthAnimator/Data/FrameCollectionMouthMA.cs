@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace Gasimo.FaceToon.Mouth
 {
-    [CreateAssetMenu(fileName = "Multi-Angle Mouth Collection", menuName = "Gasimo/Face Toons/Sets/Multi-Angled Mouth Collection")]
+    [CreateAssetMenu(fileName = "Multi-Angle Mouth Collection", menuName = "Gasimo/Face Toons/Collections/Multi-Angled Mouth Collection")]
     public class FrameCollectionMouthMA : CA_FrameCollectionBase<CA_MouthMAFrame>
     {
 
