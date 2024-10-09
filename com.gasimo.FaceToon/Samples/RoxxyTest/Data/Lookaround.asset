@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 535b89a3dacf92141a0ec1c31a72cb96, type: 3}
+  m_Name: Lookaround
+  m_EditorClassIdentifier: 
+  minMaxBlinkTime: {x: 5, y: 12}
+  minMaxLookTime: {x: 2, y: 5}
+  minMaxLookDistanceChange: {x: -1, y: 1}
+  eyeSet:
+    EyeCoverL: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+    EyeCoverR: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+    EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
+    EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
+    Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
+  blinkIndex: 4

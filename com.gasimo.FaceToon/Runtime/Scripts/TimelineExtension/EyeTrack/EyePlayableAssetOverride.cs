@@ -1,0 +1,39 @@
+using Gasimo.FaceToon.Eyes;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Playables;
+using UnityEngine.Timeline;
+
+
+namespace Gasimo.FaceToon.Timeline
+{
+    public class EyePlayableAssetOverride : EyePlayableAssetBase
+    {
+        [System.Serializable]
+        public class EyePlayableAssetOverrideBehaviour : EyePlayableBehaviourBase
+        {
+            [Header("Override")]
+            public Vector2 eyeClosedAmount_override = Vector2.zero;
+
+            public Vector3 lookAtPosition_override;
+
+            public CA_EyeSet eyeSet_override;
+
+
+            // Override the properties
+            public override Vector3 lookAtPosition => lookAtPosition_override;
+            public override Vector2 eyeClosedAmount => eyeClosedAmount_override;
+            public override CA_EyeSet eyeSet => eyeSet_override;
+        }
+
+        public EyePlayableAssetOverrideBehaviour overrideTemplate = new EyePlayableAssetOverrideBehaviour();
+
+        public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
+        {
+            var playable = ScriptPlayable<EyePlayableAssetOverrideBehaviour>.Create(graph, overrideTemplate);
+            return playable;
+        }
+    }
+
+}
