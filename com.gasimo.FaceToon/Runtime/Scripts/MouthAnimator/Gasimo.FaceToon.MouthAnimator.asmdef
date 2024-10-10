@@ -4,7 +4,8 @@
     "references": [
         "GUID:4156fbc21808e1d4984612f505cc6b41",
         "GUID:b484630b143c99649a59801e269d5bbd",
-        "GUID:e4561c89b126d2d4c884aaa364e99441"
+        "GUID:e4561c89b126d2d4c884aaa364e99441",
+        "GUID:15fc0a57446b3144c949da3e2b9737a9"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
@@ -13,6 +14,12 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "16",
+            "define": "URP_PRESENT"
+        }
+    ],
     "noEngineReferences": false
 }

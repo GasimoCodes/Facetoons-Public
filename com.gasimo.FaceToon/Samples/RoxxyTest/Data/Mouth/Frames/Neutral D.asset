@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 853a132b71b666943b686b3dc59be2d5, type: 3}
+  m_Name: Neutral D
+  m_EditorClassIdentifier: 
+  texture: {fileID: 2800000, guid: 7080b9a151d40734eacddbd2fabdb2eb, type: 3}
+  mouthOpen: 0
+  right: {fileID: 2800000, guid: 90c4eb27912e0b8448dde1043f7215b9, type: 3}
