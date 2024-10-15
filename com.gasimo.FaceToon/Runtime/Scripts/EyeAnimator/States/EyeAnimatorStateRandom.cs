@@ -9,7 +9,7 @@ namespace Gasimo.FaceToon.Eyes.States
     /// Drives the eye animator state machine.
     /// </summary>
     [Serializable]
-    [CreateAssetMenu(fileName = "EyeAnimatorStateRandom", menuName = "Gasimo/Character Animator/States/Eyes/Random")]
+    [CreateAssetMenu(fileName = "EyeAnimatorStateRandom", menuName = "Gasimo/Face Toons/States/Eyes/Random")]
     public class EyeAnimatorStateRandom : EyeAnimatorStateBase
     {
 

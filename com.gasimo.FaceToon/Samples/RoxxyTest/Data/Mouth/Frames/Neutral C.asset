@@ -9,7 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 83c7f2d164643ae48a11b73013540520, type: 3}
+  m_Script: {fileID: 11500000, guid: 98a90c6bde72f374bb71cb5680036187, type: 3}
   m_Name: Neutral C
   m_EditorClassIdentifier: 
-  texture: {fileID: 0}
+  texture: {fileID: 2800000, guid: 7a655ff349ad7bf49b030dae6c15f247, type: 3}
+  mouthOpen: 0
+  side: {fileID: 2800000, guid: 8a6e483b94657d744bc270d5e846fa94, type: 3}

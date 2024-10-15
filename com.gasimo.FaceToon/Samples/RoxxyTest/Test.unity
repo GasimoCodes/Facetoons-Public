@@ -265,7 +265,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 57548371}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.25037757, z: 0, w: 0.9681483}
+  m_LocalRotation: {x: 0, y: 0.5, z: 0, w: 0.8660254}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -288,7 +288,7 @@ MonoBehaviour:
   Camera: {fileID: 0}
   MouthRenderer: {fileID: 400065907}
   spriteIndex: 1
-  sprites: {fileID: 11400000, guid: 8369974672d57de4380648ce380fa27a, type: 2}
+  sprites: {fileID: 0}
   maxAngle: 60
   maxYContribution: 0.25
   frontMouthMaxAngle: 7.6
@@ -1091,7 +1091,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.008071419, z: 0, w: 0.99996746}
+  m_LocalRotation: {x: 0, y: -0.17546648, z: 0, w: 0.98448545}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
