@@ -115,8 +115,6 @@ namespace Gasimo.FaceToon.Eyes
         }
 
 
-        
-
 
         private Vector2 LookAtDir2D;
         const float maxEyeRotation = 0.4f;
@@ -240,7 +238,6 @@ namespace Gasimo.FaceToon.Eyes
             UpdateMaterial();
             Update();
         }
-
 
     }
 }

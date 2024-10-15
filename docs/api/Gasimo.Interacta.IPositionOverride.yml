@@ -1,0 +1,145 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.IPositionOverride
+  commentId: T:Gasimo.Interacta.IPositionOverride
+  id: IPositionOverride
+  parent: Gasimo.Interacta
+  children:
+  - Gasimo.Interacta.IPositionOverride.QueryPosition
+  - Gasimo.Interacta.IPositionOverride.ReticlePosition
+  langs:
+  - csharp
+  - vb
+  name: IPositionOverride
+  nameWithType: IPositionOverride
+  fullName: Gasimo.Interacta.IPositionOverride
+  type: Interface
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: IPositionOverride
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: >-
+    Interface to override the position of the reticle and the query point. 
+
+    Useful for complex objects for which pivot point is not the best position.
+  example: []
+  syntax:
+    content: public interface IPositionOverride
+    content.vb: Public Interface IPositionOverride
+- uid: Gasimo.Interacta.IPositionOverride.ReticlePosition
+  commentId: P:Gasimo.Interacta.IPositionOverride.ReticlePosition
+  id: ReticlePosition
+  parent: Gasimo.Interacta.IPositionOverride
+  langs:
+  - csharp
+  - vb
+  name: ReticlePosition
+  nameWithType: IPositionOverride.ReticlePosition
+  fullName: Gasimo.Interacta.IPositionOverride.ReticlePosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: ReticlePosition
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+    startLine: 13
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Override the position of the reticle (Dot in screen center + title)
+  example: []
+  syntax:
+    content: Vector3 ReticlePosition { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: ReadOnly Property ReticlePosition As Vector3
+  overload: Gasimo.Interacta.IPositionOverride.ReticlePosition*
+- uid: Gasimo.Interacta.IPositionOverride.QueryPosition
+  commentId: P:Gasimo.Interacta.IPositionOverride.QueryPosition
+  id: QueryPosition
+  parent: Gasimo.Interacta.IPositionOverride
+  langs:
+  - csharp
+  - vb
+  name: QueryPosition
+  nameWithType: IPositionOverride.QueryPosition
+  fullName: Gasimo.Interacta.IPositionOverride.QueryPosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: QueryPosition
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IPositionOverride.cs
+    startLine: 18
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Override the position of the query point (Point used for occlusion check)
+  example: []
+  syntax:
+    content: Vector3 QueryPosition { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: ReadOnly Property QueryPosition As Vector3
+  overload: Gasimo.Interacta.IPositionOverride.QueryPosition*
+references:
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+- uid: Gasimo.Interacta.IPositionOverride.ReticlePosition*
+  commentId: Overload:Gasimo.Interacta.IPositionOverride.ReticlePosition
+  href: Gasimo.Interacta.IPositionOverride.html#Gasimo_Interacta_IPositionOverride_ReticlePosition
+  name: ReticlePosition
+  nameWithType: IPositionOverride.ReticlePosition
+  fullName: Gasimo.Interacta.IPositionOverride.ReticlePosition
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.Interacta.IPositionOverride.QueryPosition*
+  commentId: Overload:Gasimo.Interacta.IPositionOverride.QueryPosition
+  href: Gasimo.Interacta.IPositionOverride.html#Gasimo_Interacta_IPositionOverride_QueryPosition
+  name: QueryPosition
+  nameWithType: IPositionOverride.QueryPosition
+  fullName: Gasimo.Interacta.IPositionOverride.QueryPosition

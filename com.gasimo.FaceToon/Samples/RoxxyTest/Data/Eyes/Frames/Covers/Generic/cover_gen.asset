@@ -13,10 +13,9 @@ MonoBehaviour:
   m_Name: cover_gen
   m_EditorClassIdentifier: 
   frames:
-    frames:
-    - {fileID: 11400000, guid: 6641bc074576bff469bd4c25d79023f9, type: 2}
-    - {fileID: 11400000, guid: bd46339e2f1b9ad45aabf856870f6edc, type: 2}
-    - {fileID: 11400000, guid: 09aa6d6be63ef8b408182fa5dab1560f, type: 2}
-    - {fileID: 11400000, guid: d79d812377d0e2743ba6f62d4a6d3490, type: 2}
-    - {fileID: 11400000, guid: ff8cf6a3538c28a4ab3a2d7b5c88ad73, type: 2}
-    - {fileID: 11400000, guid: 3b45440b6fe7725429008787f4827cd7, type: 2}
+  - {fileID: 11400000, guid: 6641bc074576bff469bd4c25d79023f9, type: 2}
+  - {fileID: 11400000, guid: bd46339e2f1b9ad45aabf856870f6edc, type: 2}
+  - {fileID: 11400000, guid: 09aa6d6be63ef8b408182fa5dab1560f, type: 2}
+  - {fileID: 11400000, guid: d79d812377d0e2743ba6f62d4a6d3490, type: 2}
+  - {fileID: 11400000, guid: ff8cf6a3538c28a4ab3a2d7b5c88ad73, type: 2}
+  - {fileID: 11400000, guid: 3b45440b6fe7725429008787f4827cd7, type: 2}

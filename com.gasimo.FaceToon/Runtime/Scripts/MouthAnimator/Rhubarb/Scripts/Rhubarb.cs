@@ -2,7 +2,7 @@
 using System.Globalization;
 using UnityEngine;
 
-namespace FriendlyMonster.RhubarbTimeline
+namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
     public static class Rhubarb
     {
@@ -29,21 +29,21 @@ namespace FriendlyMonster.RhubarbTimeline
             return time.Insert(time.Length - 2, ".");
         }
 
-        public static MouthShape GetPhonemeType(string id)
+        public static RhubarbMouthShapes GetPhonemeType(string id)
         {
-            MouthShape mouthShape;
+            RhubarbMouthShapes mouthShape;
             Enum.TryParse(id, out mouthShape);
             return mouthShape;
         }
 
-        public static string GetPhonemeName(MouthShape mouthShape)
+        public static string GetPhonemeName(RhubarbMouthShapes mouthShape)
         {
             return mouthShape.ToString();
         }
 
-        public static MouthShape GetDefaultPhoneme()
+        public static RhubarbMouthShapes GetDefaultPhoneme()
         {
-            return MouthShape.X;
+            return RhubarbMouthShapes.X;
         }
     }
 }

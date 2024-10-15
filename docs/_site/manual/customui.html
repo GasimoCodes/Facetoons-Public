@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>(Optional) Implementing Custom UI | Interacta </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="(Optional) Implementing Custom UI | Interacta ">
+    
+    
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="Interacta">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="optional-implementing-custom-ui">(Optional) Implementing Custom UI</h1>
+
+<h3 id="option-1-use-interactauicore-as-base">Option 1: Use InteractaUICore as base</h3>
+<ol>
+<li>Inherit from <code>InteractaUICore</code></li>
+</ol>
+<pre><code class="lang-csharp">public class InteractaUI : InteractaUICore&lt;FirstPersonController&gt;
+{
+
+}
+</code></pre>
+<ol start="2">
+<li>In Editor, assign exposed references:</li>
+</ol>
+<p><img src="../images/Screens/UI.png" alt="Package Manager"></p>
+<ul>
+<li><code>Reticle</code> - Dot which will hover above selected interactable objects.</li>
+<li><code>Description</code> - TextMeshPro which will be used to show Interact hints.</li>
+<li><code>Interacta</code> - Interacta instance to be used.</li>
+<li><code>Player</code> - Player to be used.</li>
+</ul>
+<ol start="3">
+<li>Important: Ensure your reticle <code>RectTransform</code> is setup to anchor to screen center</li>
+</ol>
+<h3 id="option-2-make-your-own-ui-from-scratch">Option 2: Make your own UI from scratch</h3>
+<p>Note that InteractaCore functions independently, so you're not required to use our UI code. However, it's recommended to review our UI code for insights on translating world coordinates to screen space and utilizing all features Interacta has to offer.</p>
+<h1 id="troubleshooting">Troubleshooting</h1>
+<h3 id="interactable-does-not-show-up-when-looked-at">Interactable does not show up when looked at</h3>
+<ul>
+<li>Ensure the GameObject has a component which inherits <code>IInteractable</code></li>
+<li>Check that the GameObject is on <code>Interactable</code> layer (as setup on your Interacta instance) and contains a collider</li>
+<li>Check in editor for occluder colliders. Those are visible in the debug section of Interacta component and are visualized in gizmos.</li>
+<li>If Interacta component shows the Interactable in its fields, check that <code>InteractaUI</code> is set up properly.</li>
+</ul>
+<h3 id="interact-reticle-position-is-wrong--does-not-show-up">Interact Reticle Position is wrong / does not show up</h3>
+<ul>
+<li>Make sure the <code>RectTransform</code> is setup with align on center (double check with demo scene)</li>
+</ul>
+<h3 id="there-are-no-interacta-components-available-in-editor">There are no interacta components available in editor</h3>
+<ul>
+<li>Import the Sample Demo Scene or Create concrete implementation.</li>
+</ul>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/GasimoCodes/Interacta/blob/main/docs/manual/customui.md/#L1" class="contribution-link">Edit this page</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      
+      <span>Generated by <strong>DocFX</strong></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

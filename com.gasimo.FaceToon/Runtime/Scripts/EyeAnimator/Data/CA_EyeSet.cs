@@ -15,9 +15,7 @@ namespace Gasimo.FaceToon.Eyes
         public FrameCollectionEye EyeCoverR;
         public CA_EyeEmblemFrame EmblemL;
         public CA_EyeEmblemFrame EmblemR;
-
         public CA_EyeIrisFrame Iris;
-       
     }
 
 

@@ -1,0 +1,219 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.Samples.IInteractable
+  commentId: T:Gasimo.Interacta.Samples.IInteractable
+  id: IInteractable
+  parent: Gasimo.Interacta.Samples
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: IInteractable
+  nameWithType: IInteractable
+  fullName: Gasimo.Interacta.Samples.IInteractable
+  type: Interface
+  source:
+    remote:
+      path: Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/IInteractable.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: IInteractable
+    path: ../Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/IInteractable.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.Interacta.Sample
+  namespace: Gasimo.Interacta.Samples
+  syntax:
+    content: 'public interface IInteractable : IInteractableBase<FirstPersonController>'
+    content.vb: Public Interface IInteractable Inherits IInteractableBase(Of FirstPersonController)
+  inheritedMembers:
+  - Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.OnInteract(StarterAssets.FirstPersonController)
+  - Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.GetTitle(StarterAssets.FirstPersonController)
+references:
+- uid: Gasimo.Interacta.Samples
+  commentId: N:Gasimo.Interacta.Samples
+  href: Gasimo.html
+  name: Gasimo.Interacta.Samples
+  nameWithType: Gasimo.Interacta.Samples
+  fullName: Gasimo.Interacta.Samples
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+- uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.OnInteract(StarterAssets.FirstPersonController)
+  commentId: M:Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.OnInteract(StarterAssets.FirstPersonController)
+  parent: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  name: OnInteract(FirstPersonController)
+  nameWithType: IInteractableBase<FirstPersonController>.OnInteract(FirstPersonController)
+  fullName: Gasimo.Interacta.IInteractableBase<StarterAssets.FirstPersonController>.OnInteract(StarterAssets.FirstPersonController)
+  nameWithType.vb: IInteractableBase(Of FirstPersonController).OnInteract(FirstPersonController)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of StarterAssets.FirstPersonController).OnInteract(StarterAssets.FirstPersonController)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.OnInteract(StarterAssets.FirstPersonController)
+    name: OnInteract
+  - name: (
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.OnInteract(StarterAssets.FirstPersonController)
+    name: OnInteract
+  - name: (
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.GetTitle(StarterAssets.FirstPersonController)
+  commentId: M:Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.GetTitle(StarterAssets.FirstPersonController)
+  parent: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  name: GetTitle(FirstPersonController)
+  nameWithType: IInteractableBase<FirstPersonController>.GetTitle(FirstPersonController)
+  fullName: Gasimo.Interacta.IInteractableBase<StarterAssets.FirstPersonController>.GetTitle(StarterAssets.FirstPersonController)
+  nameWithType.vb: IInteractableBase(Of FirstPersonController).GetTitle(FirstPersonController)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of StarterAssets.FirstPersonController).GetTitle(StarterAssets.FirstPersonController)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.GetTitle(StarterAssets.FirstPersonController)
+    name: GetTitle
+  - name: (
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}.GetTitle(StarterAssets.FirstPersonController)
+    name: GetTitle
+  - name: (
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  commentId: M:Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  name: OnInteract(T)
+  nameWithType: IInteractableBase<T>.OnInteract(T)
+  fullName: Gasimo.Interacta.IInteractableBase<T>.OnInteract(T)
+  nameWithType.vb: IInteractableBase(Of T).OnInteract(T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).OnInteract(T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+    name: OnInteract
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+    name: OnInteract
+  - name: (
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}
+  commentId: T:Gasimo.Interacta.IInteractableBase{StarterAssets.FirstPersonController}
+  parent: Gasimo.Interacta
+  definition: Gasimo.Interacta.IInteractableBase`1
+  name: IInteractableBase<FirstPersonController>
+  nameWithType: IInteractableBase<FirstPersonController>
+  fullName: Gasimo.Interacta.IInteractableBase<StarterAssets.FirstPersonController>
+  nameWithType.vb: IInteractableBase(Of FirstPersonController)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of StarterAssets.FirstPersonController)
+  name.vb: IInteractableBase(Of FirstPersonController)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+  - name: <
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  commentId: M:Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  name: GetTitle(T)
+  nameWithType: IInteractableBase<T>.GetTitle(T)
+  fullName: Gasimo.Interacta.IInteractableBase<T>.GetTitle(T)
+  nameWithType.vb: IInteractableBase(Of T).GetTitle(T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).GetTitle(T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+    name: GetTitle
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+    name: GetTitle
+  - name: (
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase`1
+  commentId: T:Gasimo.Interacta.IInteractableBase`1
+  href: Gasimo.Interacta.IInteractableBase-1.html
+  name: IInteractableBase<T>
+  nameWithType: IInteractableBase<T>
+  fullName: Gasimo.Interacta.IInteractableBase<T>
+  nameWithType.vb: IInteractableBase(Of T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T)
+  name.vb: IInteractableBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+    href: Gasimo.Interacta.IInteractableBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+    href: Gasimo.Interacta.IInteractableBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html

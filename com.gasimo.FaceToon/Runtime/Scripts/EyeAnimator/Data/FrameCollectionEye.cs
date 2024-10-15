@@ -9,19 +9,6 @@ namespace Gasimo.FaceToon.Eyes
     {
 
 
-#if UNITY_EDITOR
-        [ContextMenu("Create Add Frame")]
-        public override void CreateAddFrame()
-        {
-            base.CreateAddFrame();
-        }
-
-        [ContextMenu("Remove Dereferenced Frames")]
-        public override void RemoveDereferencedFrames()
-        {
-            base.RemoveDereferencedFrames();
-        }
-#endif
 
     }
 }

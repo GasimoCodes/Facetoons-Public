@@ -1,9 +1,9 @@
-﻿namespace FriendlyMonster.RhubarbTimeline
+﻿namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
     public class RhubarbKeyframe
     {
         public int frame;
-        public MouthShape phoneme;
+        public RhubarbMouthShapes phoneme;
 
         public bool Deserialize(string text)
         {

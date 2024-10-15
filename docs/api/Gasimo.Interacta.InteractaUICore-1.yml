@@ -1,0 +1,538 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.InteractaUICore`1
+  commentId: T:Gasimo.Interacta.InteractaUICore`1
+  id: InteractaUICore`1
+  parent: Gasimo.Interacta
+  children:
+  - Gasimo.Interacta.InteractaUICore`1.FixedUpdate
+  - Gasimo.Interacta.InteractaUICore`1.HighlightItem(UnityEngine.GameObject,System.String)
+  - Gasimo.Interacta.InteractaUICore`1.Player
+  - Gasimo.Interacta.InteractaUICore`1.description
+  - Gasimo.Interacta.InteractaUICore`1.displayIcon
+  - Gasimo.Interacta.InteractaUICore`1.displayRadiusCutoff
+  - Gasimo.Interacta.InteractaUICore`1.hide
+  - Gasimo.Interacta.InteractaUICore`1.interacta
+  langs:
+  - csharp
+  - vb
+  name: InteractaUICore<T>
+  nameWithType: InteractaUICore<T>
+  fullName: Gasimo.Interacta.InteractaUICore<T>
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: InteractaUICore
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Handles displaying User Interaction Reticle and UI.
+  example: []
+  syntax:
+    content: 'public abstract class InteractaUICore<T> : MonoBehaviour'
+    typeParameters:
+    - id: T
+    content.vb: Public MustInherit Class InteractaUICore(Of T) Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  derivedClasses:
+  - Gasimo.Interacta.Samples.InteractaUI
+  nameWithType.vb: InteractaUICore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T)
+  name.vb: InteractaUICore(Of T)
+- uid: Gasimo.Interacta.InteractaUICore`1.displayIcon
+  commentId: F:Gasimo.Interacta.InteractaUICore`1.displayIcon
+  id: displayIcon
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: displayIcon
+  nameWithType: InteractaUICore<T>.displayIcon
+  fullName: Gasimo.Interacta.InteractaUICore<T>.displayIcon
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: displayIcon
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  syntax:
+    content: >-
+      [Header("UI Elements")]
+
+      public Image displayIcon
+    return:
+      type: UnityEngine.UI.Image
+    content.vb: >-
+      <Header("UI Elements")>
+
+      Public displayIcon As Image
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: UI Elements
+  nameWithType.vb: InteractaUICore(Of T).displayIcon
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).displayIcon
+- uid: Gasimo.Interacta.InteractaUICore`1.description
+  commentId: F:Gasimo.Interacta.InteractaUICore`1.description
+  id: description
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: description
+  nameWithType: InteractaUICore<T>.description
+  fullName: Gasimo.Interacta.InteractaUICore<T>.description
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: description
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 18
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  syntax:
+    content: public TextMeshProUGUI description
+    return:
+      type: TMPro.TextMeshProUGUI
+    content.vb: Public description As TextMeshProUGUI
+  nameWithType.vb: InteractaUICore(Of T).description
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).description
+- uid: Gasimo.Interacta.InteractaUICore`1.displayRadiusCutoff
+  commentId: F:Gasimo.Interacta.InteractaUICore`1.displayRadiusCutoff
+  id: displayRadiusCutoff
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: displayRadiusCutoff
+  nameWithType: InteractaUICore<T>.displayRadiusCutoff
+  fullName: Gasimo.Interacta.InteractaUICore<T>.displayRadiusCutoff
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: displayRadiusCutoff
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  syntax:
+    content: public float displayRadiusCutoff
+    return:
+      type: System.Single
+    content.vb: Public displayRadiusCutoff As Single
+  nameWithType.vb: InteractaUICore(Of T).displayRadiusCutoff
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).displayRadiusCutoff
+- uid: Gasimo.Interacta.InteractaUICore`1.interacta
+  commentId: F:Gasimo.Interacta.InteractaUICore`1.interacta
+  id: interacta
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: interacta
+  nameWithType: InteractaUICore<T>.interacta
+  fullName: Gasimo.Interacta.InteractaUICore<T>.interacta
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: interacta
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 22
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  syntax:
+    content: public InteractaCore<T> interacta
+    return:
+      type: Gasimo.Interacta.InteractaCore{{T}}
+    content.vb: Public interacta As InteractaCore(Of T)
+  nameWithType.vb: InteractaUICore(Of T).interacta
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).interacta
+- uid: Gasimo.Interacta.InteractaUICore`1.Player
+  commentId: F:Gasimo.Interacta.InteractaUICore`1.Player
+  id: Player
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: Player
+  nameWithType: InteractaUICore<T>.Player
+  fullName: Gasimo.Interacta.InteractaUICore<T>.Player
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: Player
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 23
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  syntax:
+    content: public T Player
+    return:
+      type: '{T}'
+    content.vb: Public Player As T
+  nameWithType.vb: InteractaUICore(Of T).Player
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).Player
+- uid: Gasimo.Interacta.InteractaUICore`1.FixedUpdate
+  commentId: M:Gasimo.Interacta.InteractaUICore`1.FixedUpdate
+  id: FixedUpdate
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: FixedUpdate()
+  nameWithType: InteractaUICore<T>.FixedUpdate()
+  fullName: Gasimo.Interacta.InteractaUICore<T>.FixedUpdate()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: FixedUpdate
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 37
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Pull data from Interacta
+  example: []
+  syntax:
+    content: public virtual void FixedUpdate()
+    content.vb: Public Overridable Sub FixedUpdate()
+  overload: Gasimo.Interacta.InteractaUICore`1.FixedUpdate*
+  nameWithType.vb: InteractaUICore(Of T).FixedUpdate()
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).FixedUpdate()
+- uid: Gasimo.Interacta.InteractaUICore`1.HighlightItem(UnityEngine.GameObject,System.String)
+  commentId: M:Gasimo.Interacta.InteractaUICore`1.HighlightItem(UnityEngine.GameObject,System.String)
+  id: HighlightItem(UnityEngine.GameObject,System.String)
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: HighlightItem(GameObject, string)
+  nameWithType: InteractaUICore<T>.HighlightItem(GameObject, string)
+  fullName: Gasimo.Interacta.InteractaUICore<T>.HighlightItem(UnityEngine.GameObject, string)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: HighlightItem
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 54
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Shows an item on the UI Reticle with a custom message
+  example: []
+  syntax:
+    content: public virtual void HighlightItem(GameObject item, string message)
+    parameters:
+    - id: item
+      type: UnityEngine.GameObject
+      description: Item to highlight
+    - id: message
+      type: System.String
+      description: Message
+    content.vb: Public Overridable Sub HighlightItem(item As GameObject, message As String)
+  overload: Gasimo.Interacta.InteractaUICore`1.HighlightItem*
+  nameWithType.vb: InteractaUICore(Of T).HighlightItem(GameObject, String)
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).HighlightItem(UnityEngine.GameObject, String)
+  name.vb: HighlightItem(GameObject, String)
+- uid: Gasimo.Interacta.InteractaUICore`1.hide
+  commentId: M:Gasimo.Interacta.InteractaUICore`1.hide
+  id: hide
+  parent: Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: hide()
+  nameWithType: InteractaUICore<T>.hide()
+  fullName: Gasimo.Interacta.InteractaUICore<T>.hide()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: hide
+    path: ../com.gasimo.interacta/Runtime/Scripts/InteractaUICore.cs
+    startLine: 108
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Hides the UI Reticle
+  example: []
+  syntax:
+    content: public virtual void hide()
+    content.vb: Public Overridable Sub hide()
+  overload: Gasimo.Interacta.InteractaUICore`1.hide*
+  nameWithType.vb: InteractaUICore(Of T).hide()
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).hide()
+references:
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.UI.Image
+  commentId: T:UnityEngine.UI.Image
+  parent: UnityEngine.UI
+  isExternal: true
+  name: Image
+  nameWithType: Image
+  fullName: UnityEngine.UI.Image
+- uid: UnityEngine.UI
+  commentId: N:UnityEngine.UI
+  isExternal: true
+  name: UnityEngine.UI
+  nameWithType: UnityEngine.UI
+  fullName: UnityEngine.UI
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UI
+    name: UI
+    isExternal: true
+- uid: TMPro.TextMeshProUGUI
+  commentId: T:TMPro.TextMeshProUGUI
+  parent: TMPro
+  isExternal: true
+  name: TextMeshProUGUI
+  nameWithType: TextMeshProUGUI
+  fullName: TMPro.TextMeshProUGUI
+- uid: TMPro
+  commentId: N:TMPro
+  isExternal: true
+  name: TMPro
+  nameWithType: TMPro
+  fullName: TMPro
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Gasimo.Interacta.InteractaCore{{T}}
+  commentId: T:Gasimo.Interacta.InteractaCore{`0}
+  parent: Gasimo.Interacta
+  definition: Gasimo.Interacta.InteractaCore`1
+  href: Gasimo.Interacta.InteractaCore-1.html
+  name: InteractaCore<T>
+  nameWithType: InteractaCore<T>
+  fullName: Gasimo.Interacta.InteractaCore<T>
+  nameWithType.vb: InteractaCore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T)
+  name.vb: InteractaCore(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore`1
+  commentId: T:Gasimo.Interacta.InteractaCore`1
+  href: Gasimo.Interacta.InteractaCore-1.html
+  name: InteractaCore<T>
+  nameWithType: InteractaCore<T>
+  fullName: Gasimo.Interacta.InteractaCore<T>
+  nameWithType.vb: InteractaCore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T)
+  name.vb: InteractaCore(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: Gasimo.Interacta.InteractaUICore`1.FixedUpdate*
+  commentId: Overload:Gasimo.Interacta.InteractaUICore`1.FixedUpdate
+  href: Gasimo.Interacta.InteractaUICore-1.html#Gasimo_Interacta_InteractaUICore_1_FixedUpdate
+  name: FixedUpdate
+  nameWithType: InteractaUICore<T>.FixedUpdate
+  fullName: Gasimo.Interacta.InteractaUICore<T>.FixedUpdate
+  nameWithType.vb: InteractaUICore(Of T).FixedUpdate
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).FixedUpdate
+- uid: Gasimo.Interacta.InteractaUICore`1.HighlightItem*
+  commentId: Overload:Gasimo.Interacta.InteractaUICore`1.HighlightItem
+  href: Gasimo.Interacta.InteractaUICore-1.html#Gasimo_Interacta_InteractaUICore_1_HighlightItem_UnityEngine_GameObject_System_String_
+  name: HighlightItem
+  nameWithType: InteractaUICore<T>.HighlightItem
+  fullName: Gasimo.Interacta.InteractaUICore<T>.HighlightItem
+  nameWithType.vb: InteractaUICore(Of T).HighlightItem
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).HighlightItem
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Gasimo.Interacta.InteractaUICore`1.hide*
+  commentId: Overload:Gasimo.Interacta.InteractaUICore`1.hide
+  href: Gasimo.Interacta.InteractaUICore-1.html#Gasimo_Interacta_InteractaUICore_1_hide
+  name: hide
+  nameWithType: InteractaUICore<T>.hide
+  fullName: Gasimo.Interacta.InteractaUICore<T>.hide
+  nameWithType.vb: InteractaUICore(Of T).hide
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T).hide

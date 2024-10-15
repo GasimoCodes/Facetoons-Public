@@ -1,0 +1,298 @@
+{
+  "source_base_path": "E:/Projects/Interacta/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.IInteractableBase-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.IInteractableBase-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.IPositionOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.IPositionOverride.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.InteractaCore-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.InteractaCore-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.InteractaUICore-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.InteractaUICore-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.IInteractable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.IInteractable.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.InteractEvent.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.InteractEvent.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.InteractLight.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.InteractLight.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.InteractaSamplePlayer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.InteractaSamplePlayer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.InteractaUI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.InteractaUI.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.SampleUseButtonEvent.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.SampleUseButtonEvent.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.Samples.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.Samples.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.Interacta.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.Interacta.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Property 1=Default.svg",
+      "output": {
+        "resource": {
+          "relative_path": "images/Property 1=Default.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Screens/Import.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Screens/Import.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Screens/Interacta.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Screens/Interacta.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Screens/Scene.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Screens/Scene.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Screens/UI.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Screens/UI.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/logo.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/logo.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/logo.svg",
+      "output": {
+        "resource": {
+          "relative_path": "images/logo.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/advancedsetup.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/advancedsetup.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/customui.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/customui.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/gettingstarted.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/gettingstarted.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "manual/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "manual/toc.html"
+        },
+        ".json": {
+          "relative_path": "manual/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/troubleshoot.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/troubleshoot.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

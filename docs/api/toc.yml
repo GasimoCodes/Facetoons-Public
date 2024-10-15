@@ -1,0 +1,29 @@
+### YamlMime:TableOfContent
+items:
+- uid: Gasimo.Interacta
+  name: Gasimo.Interacta
+  items:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase<T>
+  - uid: Gasimo.Interacta.IPositionOverride
+    name: IPositionOverride
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore<T>
+  - uid: Gasimo.Interacta.InteractaUICore`1
+    name: InteractaUICore<T>
+- uid: Gasimo.Interacta.Samples
+  name: Gasimo.Interacta.Samples
+  items:
+  - uid: Gasimo.Interacta.Samples.IInteractable
+    name: IInteractable
+  - uid: Gasimo.Interacta.Samples.InteractEvent
+    name: InteractEvent
+  - uid: Gasimo.Interacta.Samples.InteractLight
+    name: InteractLight
+  - uid: Gasimo.Interacta.Samples.InteractaSamplePlayer
+    name: InteractaSamplePlayer
+  - uid: Gasimo.Interacta.Samples.InteractaUI
+    name: InteractaUI
+  - uid: Gasimo.Interacta.Samples.SampleUseButtonEvent
+    name: SampleUseButtonEvent
+memberLayout: SamePage

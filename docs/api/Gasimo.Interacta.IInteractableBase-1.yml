@@ -1,0 +1,179 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.IInteractableBase`1
+  commentId: T:Gasimo.Interacta.IInteractableBase`1
+  id: IInteractableBase`1
+  parent: Gasimo.Interacta
+  children:
+  - Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  - Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  langs:
+  - csharp
+  - vb
+  name: IInteractableBase<T>
+  nameWithType: IInteractableBase<T>
+  fullName: Gasimo.Interacta.IInteractableBase<T>
+  type: Interface
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: IInteractableBase
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Implement this interface into your own concrete type interactable for ease of use.
+  example: []
+  syntax:
+    content: public interface IInteractableBase<T>
+    typeParameters:
+    - id: T
+      description: Player component type argument
+    content.vb: Public Interface IInteractableBase(Of T)
+  nameWithType.vb: IInteractableBase(Of T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T)
+  name.vb: IInteractableBase(Of T)
+- uid: Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  commentId: M:Gasimo.Interacta.IInteractableBase`1.OnInteract(`0)
+  id: OnInteract(`0)
+  parent: Gasimo.Interacta.IInteractableBase`1
+  langs:
+  - csharp
+  - vb
+  name: OnInteract(T)
+  nameWithType: IInteractableBase<T>.OnInteract(T)
+  fullName: Gasimo.Interacta.IInteractableBase<T>.OnInteract(T)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: OnInteract
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: Called when player interacts with the object.
+  example: []
+  syntax:
+    content: void OnInteract(T player)
+    parameters:
+    - id: player
+      type: '{T}'
+      description: Reference to your playerController object.
+    content.vb: Sub OnInteract(player As T)
+  overload: Gasimo.Interacta.IInteractableBase`1.OnInteract*
+  nameWithType.vb: IInteractableBase(Of T).OnInteract(T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).OnInteract(T)
+- uid: Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  commentId: M:Gasimo.Interacta.IInteractableBase`1.GetTitle(`0)
+  id: GetTitle(`0)
+  parent: Gasimo.Interacta.IInteractableBase`1
+  langs:
+  - csharp
+  - vb
+  name: GetTitle(T)
+  nameWithType: IInteractableBase<T>.GetTitle(T)
+  fullName: Gasimo.Interacta.IInteractableBase<T>.GetTitle(T)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: GetTitle
+    path: ../com.gasimo.interacta/Runtime/Scripts/Interfaces/IInteractableBase.cs
+    startLine: 23
+  assemblies:
+  - Gasimo.Interacta
+  namespace: Gasimo.Interacta
+  summary: >-
+    Returns the title shown when player looks at the object.
+
+    Run any custom logic here to determine the title. Returning null will exclude this object from showing up.
+  example: []
+  syntax:
+    content: string GetTitle(T player)
+    parameters:
+    - id: player
+      type: '{T}'
+      description: Reference to the interacting playerComponent
+    return:
+      type: System.String
+      description: Title to show when looking at object
+    content.vb: Function GetTitle(player As T) As String
+  overload: Gasimo.Interacta.IInteractableBase`1.GetTitle*
+  nameWithType.vb: IInteractableBase(Of T).GetTitle(T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).GetTitle(T)
+references:
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+- uid: Gasimo.Interacta.IInteractableBase`1.OnInteract*
+  commentId: Overload:Gasimo.Interacta.IInteractableBase`1.OnInteract
+  href: Gasimo.Interacta.IInteractableBase-1.html#Gasimo_Interacta_IInteractableBase_1_OnInteract__0_
+  name: OnInteract
+  nameWithType: IInteractableBase<T>.OnInteract
+  fullName: Gasimo.Interacta.IInteractableBase<T>.OnInteract
+  nameWithType.vb: IInteractableBase(Of T).OnInteract
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).OnInteract
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: Gasimo.Interacta.IInteractableBase`1.GetTitle*
+  commentId: Overload:Gasimo.Interacta.IInteractableBase`1.GetTitle
+  href: Gasimo.Interacta.IInteractableBase-1.html#Gasimo_Interacta_IInteractableBase_1_GetTitle__0_
+  name: GetTitle
+  nameWithType: IInteractableBase<T>.GetTitle
+  fullName: Gasimo.Interacta.IInteractableBase<T>.GetTitle
+  nameWithType.vb: IInteractableBase(Of T).GetTitle
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T).GetTitle
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

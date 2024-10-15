@@ -1,0 +1,215 @@
+using Gasimo.FaceToon;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using TreeEditor;
+using UnityEngine;
+
+namespace Gasimo.FaceToon
+{
+    /// <summary>
+    /// Base class for the collection of frames. Contains methods for creating and updating a Texture2DArray from the frames.
+    /// </summary>
+    public abstract class CA_FrameCollectionBase : ScriptableObject
+    {
+
+#if UNITY_EDITOR
+
+        /// <summary>
+        /// Renders texture into temp texture and returns a duplicate of the texture, fast.
+        /// </summary>
+        /// <param name="source"></param>
+        /// <returns></returns>
+        Texture2D duplicateTexture(Texture2D source)
+        {
+            RenderTexture renderTex = RenderTexture.GetTemporary(
+                        source.width,
+                        source.height,
+                        0,
+                        RenderTextureFormat.ARGB32,
+                        RenderTextureReadWrite.Default);
+
+            Graphics.Blit(source, renderTex);
+            RenderTexture previous = RenderTexture.active;
+            RenderTexture.active = renderTex;
+            Texture2D readableText = new Texture2D(source.width, source.height);
+            readableText.ReadPixels(new Rect(0, 0, renderTex.width, renderTex.height), 0, 0);
+            readableText.Apply();
+            RenderTexture.active = previous;
+            RenderTexture.ReleaseTemporary(renderTex);
+            return readableText;
+        }
+
+        /// <summary>
+        /// Returns a list of frames to be compiled into a Texture2DArray
+        /// </summary>
+        /// <returns></returns>
+        public abstract List<Texture2D> GetFrames();
+        /// <summary>
+        /// Returns a non-null string if there are any issues with the frames in the collection.
+        /// </summary>
+        /// <returns>String with error message</returns>
+        public abstract string CheckFramesValidity();
+
+        /// <summary>
+        /// Create or update the Texture2DArray from the frames in the collection.
+        /// </summary>
+        public virtual void CreateUpdateTextureArray()
+        {
+            if (CheckFramesValidity() != null)
+            {
+                Debug.LogError(CheckFramesValidity());
+                return;
+            }
+
+            List<Texture2D> frames = GetFrames();
+
+
+            int width = frames[0].width;
+            int height = frames[0].height;
+
+            TextureFormat format = TextureFormat.ARGB32;
+
+            bakedArray = new Texture2DArray(width, height, frames.Count, format, true, false);
+
+            expressionNames.Clear();
+
+            for (int i = 0; i < frames.Count; i++)
+            {
+                // Make texture readable
+                Texture2D tex = duplicateTexture(frames[i]);
+                tex.name = "MyTex " + i + " " + frames[i].name;
+
+                Debug.Log("IsReadable " + tex.isReadable);
+
+                expressionNames.Add(frames[i].name);
+                Debug.Log("Format " + tex.format);
+                Debug.Log("TarFormat " + bakedArray.format);
+
+                Color32[] pixelData = tex.GetPixels32();
+                bakedArray.SetPixels32(pixelData, i);
+            }
+
+            bakedArray.Apply();
+
+            // Save bakedArray as subAsset of this asset
+            string path = UnityEditor.AssetDatabase.GetAssetPath(this);
+            bakedArray.name = this.name + "_TextureArray";
+
+            List<Texture2DArray> framesToRemove = new List<Texture2DArray>();
+            foreach (Texture2DArray frame in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(UnityEditor.AssetDatabase.GetAssetPath(this)).OfType<Texture2DArray>())
+            {
+                framesToRemove.Add(frame);
+            }
+
+            foreach (var frame in framesToRemove)
+            {
+                UnityEditor.AssetDatabase.RemoveObjectFromAsset(frame);
+                DestroyImmediate(frame, true);
+            }
+
+
+            UnityEditor.AssetDatabase.AddObjectToAsset(bakedArray, this);
+            UnityEditor.AssetDatabase.SaveAssets();
+
+
+
+            // Mark dirty
+            UnityEditor.EditorUtility.SetDirty(this);
+
+            // Save
+            path = UnityEditor.AssetDatabase.GetAssetPath(this);
+            Debug.Log("Path " + path);
+            UnityEditor.AssetDatabase.ImportAsset(path, UnityEditor.ImportAssetOptions.ForceUpdate);
+
+        }
+#endif
+
+
+        protected Texture2DArray bakedArray;
+        public Texture2DArray TextureArray { get => bakedArray; }
+        protected List<string> expressionNames = new();
+    }
+
+    /// <summary>
+    /// Base class for collection of T frames, use this class to create a collection of frames of type T with the ability to create and update a Texture2DArray from the frames.
+    /// </summary>
+    /// <typeparam name="T"></typeparam>
+    public abstract class CA_FrameCollectionBase<T> : CA_FrameCollectionBase where T : CA_Frame
+    {
+
+#if UNITY_EDITOR
+        [SerializeField]
+        private List<T> frames = new(8);
+
+        public override string CheckFramesValidity()
+        {
+            List<Texture2D> frames = GetFrames();
+
+            if (frames.Count == 0)
+            {
+                return "No frames in collection!";
+            }
+
+            TextureFormat textureFormat = frames[0].format;
+            Vector2Int resolution = new Vector2Int(frames[0].width, frames[0].height);
+
+            for (int i = 0; i < frames.Count; i++)
+            {
+                if (this.frames[i] == null)
+                {
+                    return $"Frame {i} is missing!";
+                }
+
+                if (frames[i] == null)
+                {
+                    return $"Frame {i} has a missing texture!";
+                }
+
+                if (frames[i].format != textureFormat)
+                {
+                    return $"Frame {i} has a different texture format than first frame! Found {frames[i].format}, expected {textureFormat}.";
+                }
+
+                if (frames[i].width != resolution.x || frames[i].height != resolution.y)
+                {
+                    return $"Frame {i} has a different resolution than first frame! Found {frames[i].width}x{frames[i].height}, expected {resolution.x}x{resolution.y}.";
+                }
+            }
+
+            return null;
+        }
+
+        public override List<Texture2D> GetFrames()
+        {
+            List<Texture2D> frames = new List<Texture2D>();
+
+            foreach (var frame in this.frames)
+            {
+                frames.Add(frame.texture);
+            }
+
+            return frames;
+
+        }
+
+#endif
+
+
+        // Allow access thru [] operator
+        public T this[int index]
+        {
+            get
+            {
+
+                if (index < 0 || index >= frames.Count)
+                {
+                    Debug.LogError($"Index {index} out of range for frame {this.name}");
+                    return frames[0];
+                }
+                return frames[index];
+            }
+        }
+
+    }
+}

@@ -1,0 +1,124 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  id: Gasimo.Interacta
+  children:
+  - Gasimo.Interacta.IInteractableBase`1
+  - Gasimo.Interacta.IPositionOverride
+  - Gasimo.Interacta.InteractaCore`1
+  - Gasimo.Interacta.InteractaUICore`1
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  type: Namespace
+  assemblies:
+  - Gasimo.Interacta
+references:
+- uid: Gasimo.Interacta.IPositionOverride
+  commentId: T:Gasimo.Interacta.IPositionOverride
+  parent: Gasimo.Interacta
+  href: Gasimo.Interacta.IPositionOverride.html
+  name: IPositionOverride
+  nameWithType: IPositionOverride
+  fullName: Gasimo.Interacta.IPositionOverride
+- uid: Gasimo.Interacta.InteractaCore`1
+  commentId: T:Gasimo.Interacta.InteractaCore`1
+  href: Gasimo.Interacta.InteractaCore-1.html
+  name: InteractaCore<T>
+  nameWithType: InteractaCore<T>
+  fullName: Gasimo.Interacta.InteractaCore<T>
+  nameWithType.vb: InteractaCore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T)
+  name.vb: InteractaCore(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta.IInteractableBase`1
+  commentId: T:Gasimo.Interacta.IInteractableBase`1
+  href: Gasimo.Interacta.IInteractableBase-1.html
+  name: IInteractableBase<T>
+  nameWithType: IInteractableBase<T>
+  fullName: Gasimo.Interacta.IInteractableBase<T>
+  nameWithType.vb: IInteractableBase(Of T)
+  fullName.vb: Gasimo.Interacta.IInteractableBase(Of T)
+  name.vb: IInteractableBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+    href: Gasimo.Interacta.IInteractableBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.IInteractableBase`1
+    name: IInteractableBase
+    href: Gasimo.Interacta.IInteractableBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta.InteractaUICore`1
+  commentId: T:Gasimo.Interacta.InteractaUICore`1
+  href: Gasimo.Interacta.InteractaUICore-1.html
+  name: InteractaUICore<T>
+  nameWithType: InteractaUICore<T>
+  fullName: Gasimo.Interacta.InteractaUICore<T>
+  nameWithType.vb: InteractaUICore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaUICore(Of T)
+  name.vb: InteractaUICore(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaUICore`1
+    name: InteractaUICore
+    href: Gasimo.Interacta.InteractaUICore-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaUICore`1
+    name: InteractaUICore
+    href: Gasimo.Interacta.InteractaUICore-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html

@@ -1,0 +1,456 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.Samples.InteractaSamplePlayer
+  commentId: T:Gasimo.Interacta.Samples.InteractaSamplePlayer
+  id: InteractaSamplePlayer
+  parent: Gasimo.Interacta.Samples
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: InteractaSamplePlayer
+  nameWithType: InteractaSamplePlayer
+  fullName: Gasimo.Interacta.Samples.InteractaSamplePlayer
+  type: Class
+  source:
+    remote:
+      path: Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/InteractaSamplePlayer.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: InteractaSamplePlayer
+    path: ../Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/InteractaSamplePlayer.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.Interacta.Sample
+  namespace: Gasimo.Interacta.Samples
+  syntax:
+    content: 'public class InteractaSamplePlayer : InteractaCore<FirstPersonController>'
+    content.vb: Public Class InteractaSamplePlayer Inherits InteractaCore(Of FirstPersonController)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  inheritedMembers:
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.interactRange
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.discoveryRadius
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.InteractMask
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occlusionMask
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.mainCam
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.player
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.objects
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occluders
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.selectedObject
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.Start
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.FixedUpdate
+  - Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.DoInteract
+references:
+- uid: Gasimo.Interacta.Samples
+  commentId: N:Gasimo.Interacta.Samples
+  href: Gasimo.html
+  name: Gasimo.Interacta.Samples
+  nameWithType: Gasimo.Interacta.Samples
+  fullName: Gasimo.Interacta.Samples
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  commentId: T:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  parent: Gasimo.Interacta
+  definition: Gasimo.Interacta.InteractaCore`1
+  name: InteractaCore<FirstPersonController>
+  nameWithType: InteractaCore<FirstPersonController>
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>
+  nameWithType.vb: InteractaCore(Of FirstPersonController)
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController)
+  name.vb: InteractaCore(Of FirstPersonController)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+  - name: <
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: StarterAssets.FirstPersonController
+    name: FirstPersonController
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.interactRange
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.interactRange
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.interactRange
+  name: interactRange
+  nameWithType: InteractaCore<FirstPersonController>.interactRange
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.interactRange
+  nameWithType.vb: InteractaCore(Of FirstPersonController).interactRange
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).interactRange
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.discoveryRadius
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.discoveryRadius
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.discoveryRadius
+  name: discoveryRadius
+  nameWithType: InteractaCore<FirstPersonController>.discoveryRadius
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.discoveryRadius
+  nameWithType.vb: InteractaCore(Of FirstPersonController).discoveryRadius
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).discoveryRadius
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.InteractMask
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.InteractMask
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.InteractMask
+  name: InteractMask
+  nameWithType: InteractaCore<FirstPersonController>.InteractMask
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.InteractMask
+  nameWithType.vb: InteractaCore(Of FirstPersonController).InteractMask
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).InteractMask
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occlusionMask
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occlusionMask
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.occlusionMask
+  name: occlusionMask
+  nameWithType: InteractaCore<FirstPersonController>.occlusionMask
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.occlusionMask
+  nameWithType.vb: InteractaCore(Of FirstPersonController).occlusionMask
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).occlusionMask
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.mainCam
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.mainCam
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.mainCam
+  name: mainCam
+  nameWithType: InteractaCore<FirstPersonController>.mainCam
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.mainCam
+  nameWithType.vb: InteractaCore(Of FirstPersonController).mainCam
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).mainCam
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.player
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.player
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.player
+  name: player
+  nameWithType: InteractaCore<FirstPersonController>.player
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.player
+  nameWithType.vb: InteractaCore(Of FirstPersonController).player
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).player
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.objects
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.objects
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.objects
+  name: objects
+  nameWithType: InteractaCore<FirstPersonController>.objects
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.objects
+  nameWithType.vb: InteractaCore(Of FirstPersonController).objects
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).objects
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occluders
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.occluders
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.occluders
+  name: occluders
+  nameWithType: InteractaCore<FirstPersonController>.occluders
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.occluders
+  nameWithType.vb: InteractaCore(Of FirstPersonController).occluders
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).occluders
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.selectedObject
+  commentId: F:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.selectedObject
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.selectedObject
+  name: selectedObject
+  nameWithType: InteractaCore<FirstPersonController>.selectedObject
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.selectedObject
+  nameWithType.vb: InteractaCore(Of FirstPersonController).selectedObject
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).selectedObject
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.Start
+  commentId: M:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.Start
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.Start
+  name: Start()
+  nameWithType: InteractaCore<FirstPersonController>.Start()
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.Start()
+  nameWithType.vb: InteractaCore(Of FirstPersonController).Start()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).Start()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.Start
+    name: Start
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.Start
+    name: Start
+  - name: (
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.FixedUpdate
+  commentId: M:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.FixedUpdate
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.FixedUpdate
+  name: FixedUpdate()
+  nameWithType: InteractaCore<FirstPersonController>.FixedUpdate()
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.FixedUpdate()
+  nameWithType.vb: InteractaCore(Of FirstPersonController).FixedUpdate()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).FixedUpdate()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.FixedUpdate
+    name: FixedUpdate
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.FixedUpdate
+    name: FixedUpdate
+  - name: (
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.DoInteract
+  commentId: M:Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.DoInteract
+  parent: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}
+  definition: Gasimo.Interacta.InteractaCore`1.DoInteract
+  name: DoInteract()
+  nameWithType: InteractaCore<FirstPersonController>.DoInteract()
+  fullName: Gasimo.Interacta.InteractaCore<StarterAssets.FirstPersonController>.DoInteract()
+  nameWithType.vb: InteractaCore(Of FirstPersonController).DoInteract()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of StarterAssets.FirstPersonController).DoInteract()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.DoInteract
+    name: DoInteract
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore{StarterAssets.FirstPersonController}.DoInteract
+    name: DoInteract
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.Interacta.InteractaCore`1
+  commentId: T:Gasimo.Interacta.InteractaCore`1
+  href: Gasimo.Interacta.InteractaCore-1.html
+  name: InteractaCore<T>
+  nameWithType: InteractaCore<T>
+  fullName: Gasimo.Interacta.InteractaCore<T>
+  nameWithType.vb: InteractaCore(Of T)
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T)
+  name.vb: InteractaCore(Of T)
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1
+    name: InteractaCore
+    href: Gasimo.Interacta.InteractaCore-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.Interacta
+  commentId: N:Gasimo.Interacta
+  href: Gasimo.html
+  name: Gasimo.Interacta
+  nameWithType: Gasimo.Interacta
+  fullName: Gasimo.Interacta
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+- uid: Gasimo.Interacta.InteractaCore`1.interactRange
+  commentId: F:Gasimo.Interacta.InteractaCore`1.interactRange
+  name: interactRange
+  nameWithType: InteractaCore<T>.interactRange
+  fullName: Gasimo.Interacta.InteractaCore<T>.interactRange
+  nameWithType.vb: InteractaCore(Of T).interactRange
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).interactRange
+- uid: Gasimo.Interacta.InteractaCore`1.discoveryRadius
+  commentId: F:Gasimo.Interacta.InteractaCore`1.discoveryRadius
+  name: discoveryRadius
+  nameWithType: InteractaCore<T>.discoveryRadius
+  fullName: Gasimo.Interacta.InteractaCore<T>.discoveryRadius
+  nameWithType.vb: InteractaCore(Of T).discoveryRadius
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).discoveryRadius
+- uid: Gasimo.Interacta.InteractaCore`1.InteractMask
+  commentId: F:Gasimo.Interacta.InteractaCore`1.InteractMask
+  name: InteractMask
+  nameWithType: InteractaCore<T>.InteractMask
+  fullName: Gasimo.Interacta.InteractaCore<T>.InteractMask
+  nameWithType.vb: InteractaCore(Of T).InteractMask
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).InteractMask
+- uid: Gasimo.Interacta.InteractaCore`1.occlusionMask
+  commentId: F:Gasimo.Interacta.InteractaCore`1.occlusionMask
+  name: occlusionMask
+  nameWithType: InteractaCore<T>.occlusionMask
+  fullName: Gasimo.Interacta.InteractaCore<T>.occlusionMask
+  nameWithType.vb: InteractaCore(Of T).occlusionMask
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).occlusionMask
+- uid: Gasimo.Interacta.InteractaCore`1.mainCam
+  commentId: F:Gasimo.Interacta.InteractaCore`1.mainCam
+  name: mainCam
+  nameWithType: InteractaCore<T>.mainCam
+  fullName: Gasimo.Interacta.InteractaCore<T>.mainCam
+  nameWithType.vb: InteractaCore(Of T).mainCam
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).mainCam
+- uid: Gasimo.Interacta.InteractaCore`1.player
+  commentId: F:Gasimo.Interacta.InteractaCore`1.player
+  name: player
+  nameWithType: InteractaCore<T>.player
+  fullName: Gasimo.Interacta.InteractaCore<T>.player
+  nameWithType.vb: InteractaCore(Of T).player
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).player
+- uid: Gasimo.Interacta.InteractaCore`1.objects
+  commentId: F:Gasimo.Interacta.InteractaCore`1.objects
+  name: objects
+  nameWithType: InteractaCore<T>.objects
+  fullName: Gasimo.Interacta.InteractaCore<T>.objects
+  nameWithType.vb: InteractaCore(Of T).objects
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).objects
+- uid: Gasimo.Interacta.InteractaCore`1.occluders
+  commentId: F:Gasimo.Interacta.InteractaCore`1.occluders
+  name: occluders
+  nameWithType: InteractaCore<T>.occluders
+  fullName: Gasimo.Interacta.InteractaCore<T>.occluders
+  nameWithType.vb: InteractaCore(Of T).occluders
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).occluders
+- uid: Gasimo.Interacta.InteractaCore`1.selectedObject
+  commentId: F:Gasimo.Interacta.InteractaCore`1.selectedObject
+  name: selectedObject
+  nameWithType: InteractaCore<T>.selectedObject
+  fullName: Gasimo.Interacta.InteractaCore<T>.selectedObject
+  nameWithType.vb: InteractaCore(Of T).selectedObject
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).selectedObject
+- uid: Gasimo.Interacta.InteractaCore`1.Start
+  commentId: M:Gasimo.Interacta.InteractaCore`1.Start
+  name: Start()
+  nameWithType: InteractaCore<T>.Start()
+  fullName: Gasimo.Interacta.InteractaCore<T>.Start()
+  nameWithType.vb: InteractaCore(Of T).Start()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).Start()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1.Start
+    name: Start
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1.Start
+    name: Start
+  - name: (
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore`1.FixedUpdate
+  commentId: M:Gasimo.Interacta.InteractaCore`1.FixedUpdate
+  name: FixedUpdate()
+  nameWithType: InteractaCore<T>.FixedUpdate()
+  fullName: Gasimo.Interacta.InteractaCore<T>.FixedUpdate()
+  nameWithType.vb: InteractaCore(Of T).FixedUpdate()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).FixedUpdate()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1.FixedUpdate
+    name: FixedUpdate
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1.FixedUpdate
+    name: FixedUpdate
+  - name: (
+  - name: )
+- uid: Gasimo.Interacta.InteractaCore`1.DoInteract
+  commentId: M:Gasimo.Interacta.InteractaCore`1.DoInteract
+  name: DoInteract()
+  nameWithType: InteractaCore<T>.DoInteract()
+  fullName: Gasimo.Interacta.InteractaCore<T>.DoInteract()
+  nameWithType.vb: InteractaCore(Of T).DoInteract()
+  fullName.vb: Gasimo.Interacta.InteractaCore(Of T).DoInteract()
+  spec.csharp:
+  - uid: Gasimo.Interacta.InteractaCore`1.DoInteract
+    name: DoInteract
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.Interacta.InteractaCore`1.DoInteract
+    name: DoInteract
+  - name: (
+  - name: )

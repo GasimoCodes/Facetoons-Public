@@ -1,0 +1,174 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.Interacta.Samples.SampleUseButtonEvent
+  commentId: T:Gasimo.Interacta.Samples.SampleUseButtonEvent
+  id: SampleUseButtonEvent
+  parent: Gasimo.Interacta.Samples
+  children:
+  - Gasimo.Interacta.Samples.SampleUseButtonEvent.actionAsset
+  langs:
+  - csharp
+  - vb
+  name: SampleUseButtonEvent
+  nameWithType: SampleUseButtonEvent
+  fullName: Gasimo.Interacta.Samples.SampleUseButtonEvent
+  type: Class
+  source:
+    remote:
+      path: Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/SampleUseButtonEvent.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: SampleUseButtonEvent
+    path: ../Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/SampleUseButtonEvent.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.Interacta.Sample
+  namespace: Gasimo.Interacta.Samples
+  syntax:
+    content: 'public class SampleUseButtonEvent : MonoBehaviour'
+    content.vb: Public Class SampleUseButtonEvent Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+- uid: Gasimo.Interacta.Samples.SampleUseButtonEvent.actionAsset
+  commentId: F:Gasimo.Interacta.Samples.SampleUseButtonEvent.actionAsset
+  id: actionAsset
+  parent: Gasimo.Interacta.Samples.SampleUseButtonEvent
+  langs:
+  - csharp
+  - vb
+  name: actionAsset
+  nameWithType: SampleUseButtonEvent.actionAsset
+  fullName: Gasimo.Interacta.Samples.SampleUseButtonEvent.actionAsset
+  type: Field
+  source:
+    remote:
+      path: Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/SampleUseButtonEvent.cs
+      branch: main
+      repo: https://github.com/GasimoCodes/Interacta.git
+    id: actionAsset
+    path: ../Assets/Samples/Interacta/0.0.5/FPS Demo/Scripts/SampleUseButtonEvent.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.Interacta.Sample
+  namespace: Gasimo.Interacta.Samples
+  syntax:
+    content: public InputActionAsset actionAsset
+    return:
+      type: UnityEngine.InputSystem.InputActionAsset
+    content.vb: Public actionAsset As InputActionAsset
+references:
+- uid: Gasimo.Interacta.Samples
+  commentId: N:Gasimo.Interacta.Samples
+  href: Gasimo.html
+  name: Gasimo.Interacta.Samples
+  nameWithType: Gasimo.Interacta.Samples
+  fullName: Gasimo.Interacta.Samples
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.Interacta
+    name: Interacta
+    href: Gasimo.Interacta.html
+  - name: .
+  - uid: Gasimo.Interacta.Samples
+    name: Samples
+    href: Gasimo.Interacta.Samples.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.InputSystem.InputActionAsset
+  commentId: T:UnityEngine.InputSystem.InputActionAsset
+  parent: UnityEngine.InputSystem
+  isExternal: true
+  name: InputActionAsset
+  nameWithType: InputActionAsset
+  fullName: UnityEngine.InputSystem.InputActionAsset
+- uid: UnityEngine.InputSystem
+  commentId: N:UnityEngine.InputSystem
+  isExternal: true
+  name: UnityEngine.InputSystem
+  nameWithType: UnityEngine.InputSystem
+  fullName: UnityEngine.InputSystem
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.InputSystem
+    name: InputSystem
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.InputSystem
+    name: InputSystem
+    isExternal: true
