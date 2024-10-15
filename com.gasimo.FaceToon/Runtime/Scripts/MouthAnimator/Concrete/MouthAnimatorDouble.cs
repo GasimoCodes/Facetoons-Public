@@ -118,15 +118,33 @@ namespace Gasimo.FaceToon.Mouth
             spriteIndex = index;
         }
 
-        private void SetMouthSprite(bool flipped, bool useSideSprite)
-        {
-            // target.SetTexture(sprites[spriteIndex], useSideSprite);
-            target.SetFlipped(flipped);
-        }
-
         public override void SetMouthCollection(CA_FrameCollectionBase<MouthFrameMA> collection)
         {
-            
+            sprites = (FrameCollectionMouthMA)collection;
+            target.SetCollection(sprites.TextureArray);
         }
+
+
+        private void SetMouthSprite(bool flipped, bool useSideSprite)
+        {
+            target.SetFlipped(flipped);
+            translateIndex(spriteIndex, useSideSprite);
+            target.SetCollection(sprites.TextureArray);
+
+        }
+
+        void translateIndex(int index, bool isSide = false)
+        {
+            if (!isSide)
+            {
+                target.SetIndex(index * 2);
+            }
+            else
+            {
+                target.SetIndex(index * 2 + 1);
+            }
+        }
+
+
     }
 }

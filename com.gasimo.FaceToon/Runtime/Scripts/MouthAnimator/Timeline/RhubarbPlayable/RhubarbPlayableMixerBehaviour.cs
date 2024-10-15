@@ -9,11 +9,11 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
         RhubarbMouthShapes m_DefaultMouthShape = RhubarbMouthShapes.X;
         RhubarbMouthShapes m_AssignedMouthShape;
 
-        MouthAnimatorBase<CA_Frame> m_TrackBinding;
+        MouthAnimatorBase m_TrackBinding;
 
         public override void ProcessFrame(Playable playable, FrameData info, object playerData)
         {
-            m_TrackBinding = playerData as MouthAnimatorBase<CA_Frame>;
+            m_TrackBinding = playerData as MouthAnimatorBase;
 
             if (m_TrackBinding == null)
                 return;

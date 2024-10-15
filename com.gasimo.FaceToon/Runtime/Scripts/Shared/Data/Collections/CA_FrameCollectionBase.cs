@@ -123,11 +123,54 @@ namespace Gasimo.FaceToon
             UnityEditor.AssetDatabase.ImportAsset(path, UnityEditor.ImportAssetOptions.ForceUpdate);
 
         }
+
+        protected string TextureValidator(Texture2D texture, Vector2Int defaultSize, TextureFormat defaultFormat)
+        {
+            if (texture == null)
+            {
+                return "Texture is missing!";
+            }
+
+            if (texture == null)
+            {
+                return "Frame {0} is missing!";
+            }
+
+            if (texture == null)
+            {
+                return "Frame {0} has a missing texture!";
+            }
+
+            if (texture.format != defaultFormat)
+            {
+                return "Frame {0} has a different texture format than first frame!" + $" Found {texture.format}, expected {defaultFormat}.";
+            }
+
+            if (texture.width != defaultSize.x || texture.height != defaultSize.y)
+            {
+                return "Frame {0} has a different resolution than first frame! Found " + $"{texture.width}x{texture.height}, expected {defaultSize.x}x{defaultSize.y}.";
+            }
+
+            return null;
+        }
+
+
 #endif
 
 
         protected Texture2DArray bakedArray;
-        public Texture2DArray TextureArray { get => bakedArray; }
+        public Texture2DArray TextureArray {
+            get
+            {
+                if (bakedArray == null)
+                {
+                    Debug.LogError("TextureArray is null, please create or update the texture array.", this);
+                }
+                return bakedArray;
+            }
+        }
+
+
         protected List<string> expressionNames = new();
     }
 
@@ -138,9 +181,12 @@ namespace Gasimo.FaceToon
     public abstract class CA_FrameCollectionBase<T> : CA_FrameCollectionBase where T : CA_Frame
     {
 
+
+
 #if UNITY_EDITOR
+
         [SerializeField]
-        private List<T> frames = new(8);
+        protected List<T> frames = new(8);
 
         public override string CheckFramesValidity()
         {
@@ -156,24 +202,10 @@ namespace Gasimo.FaceToon
 
             for (int i = 0; i < frames.Count; i++)
             {
-                if (this.frames[i] == null)
+                string error = TextureValidator(frames[i], resolution, textureFormat);
+                if (error != null)
                 {
-                    return $"Frame {i} is missing!";
-                }
-
-                if (frames[i] == null)
-                {
-                    return $"Frame {i} has a missing texture!";
-                }
-
-                if (frames[i].format != textureFormat)
-                {
-                    return $"Frame {i} has a different texture format than first frame! Found {frames[i].format}, expected {textureFormat}.";
-                }
-
-                if (frames[i].width != resolution.x || frames[i].height != resolution.y)
-                {
-                    return $"Frame {i} has a different resolution than first frame! Found {frames[i].width}x{frames[i].height}, expected {resolution.x}x{resolution.y}.";
+                    return error;
                 }
             }
 

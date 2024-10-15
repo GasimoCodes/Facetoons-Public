@@ -27,23 +27,14 @@ namespace Gasimo.FaceToon.Mouth
             }
         }
 
-
-
-        public void SetTexture(MouthFrameMA frame, bool left = false)
+        public void SetIndex(int Index)
         {
-            if (!left)
-            {
-                mouthProjector.material.mainTexture = frame.texture;
-            }
-            else
-            {
-                mouthProjector.material.mainTexture = frame.side;
-            }
+            mouthProjector.material.SetInt("_Index", Index);
         }
 
-        public void SetTexture(Texture2DArray frame, bool left = false)
+        public void SetCollection(Texture2DArray frame)
         {
-            
+            mouthProjector.material.SetTexture("_MouthArray", frame);   
         }
     }
 }

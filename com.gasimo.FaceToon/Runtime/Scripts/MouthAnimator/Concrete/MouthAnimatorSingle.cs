@@ -26,7 +26,8 @@ namespace Gasimo.FaceToon.Mouth
 
         public override void SetSpriteIndex(int index)
         {
-            
+            mouthRenderer.SetIndex(index);
         }
+
     }
 }
