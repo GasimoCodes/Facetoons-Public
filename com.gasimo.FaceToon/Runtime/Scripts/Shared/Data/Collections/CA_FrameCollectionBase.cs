@@ -2,7 +2,6 @@ using Gasimo.FaceToon;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using TreeEditor;
 using UnityEngine;
 
 namespace Gasimo.FaceToon
@@ -44,19 +43,19 @@ namespace Gasimo.FaceToon
         /// Returns a list of frames to be compiled into a Texture2DArray
         /// </summary>
         /// <returns></returns>
-        public abstract List<Texture2D> GetFrames();
+        public abstract List<Texture2D> CollectFramesEditor();
         /// <summary>
         /// Returns a non-null string if there are any issues with the frames in the collection.
         /// </summary>
         /// <returns>String with error message</returns>
-        public abstract string CheckFramesValidity();
+        public abstract string CheckFramesValidityEditor();
 
         /// <summary>
         /// Create or update the Texture2DArray from the frames in the collection.
         /// </summary>
         public virtual void CreateUpdateTextureArray()
         {
-            string err = CheckFramesValidity();
+            string err = CheckFramesValidityEditor();
             if (err != null)
             {
                 // Show error dialog
@@ -64,7 +63,7 @@ namespace Gasimo.FaceToon
                 return;
             }
 
-            List<Texture2D> frames = GetFrames();
+            List<Texture2D> frames = CollectFramesEditor();
 
 
             int width = frames[0].width;
@@ -177,19 +176,20 @@ namespace Gasimo.FaceToon
     /// Base class for collection of T frames, use this class to create a collection of frames of type T with the ability to create and update a Texture2DArray from the frames.
     /// </summary>
     /// <typeparam name="T"></typeparam>
-    public abstract class CA_FrameCollectionBase<T> : CA_FrameCollectionBase where T : CA_Frame
+    public abstract class CA_FrameCollectionBase<T> : CA_FrameCollectionBase where T : CA_FrameBase
     {
 
 
 
-#if UNITY_EDITOR
+
 
         [SerializeField]
         protected List<T> frames = new(8);
 
-        public override string CheckFramesValidity()
+#if UNITY_EDITOR
+        public override string CheckFramesValidityEditor()
         {
-            List<Texture2D> frames = GetFrames();
+            List<Texture2D> frames = CollectFramesEditor();
 
             if (frames.Count == 0)
             {
@@ -211,13 +211,13 @@ namespace Gasimo.FaceToon
             return null;
         }
 
-        public override List<Texture2D> GetFrames()
+        public override List<Texture2D> CollectFramesEditor()
         {
             List<Texture2D> frames = new List<Texture2D>();
 
             foreach (var frame in this.frames)
             {
-                frames.Add(frame.texture);
+                frames.Add(frame.GetTextures()[0]);
             }
 
             return frames;

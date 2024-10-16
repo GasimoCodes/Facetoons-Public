@@ -19,7 +19,7 @@ namespace Gasimo.FaceToon.Mouth
         }
     }
 
-    public abstract class MouthAnimatorBase<T> : MouthAnimatorBase where T : CA_Frame
+    public abstract class MouthAnimatorBase<T> : MouthAnimatorBase where T : CA_FrameBase
     {
 
         private int currentIndex = 0;

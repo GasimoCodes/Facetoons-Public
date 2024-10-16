@@ -65,9 +65,9 @@ namespace Gasimo.FaceToon.Eyes
                     eyeSet.EyeCover = value.EyeCover;
                 }
 
-                eyeMaterial.SetTexture("_IrisTex", eyeSet.Iris.GetTexture());
-                eyeMaterial.SetTexture("_MainTexture_L", eyeSet.EmblemL.GetTexture());
-                eyeMaterial.SetTexture("_MainTexture_R", eyeSet.EmblemR.GetTexture());
+                eyeMaterial.SetTexture("_IrisTex", eyeSet.Iris.GetTextures()[0]);
+                eyeMaterial.SetTexture("_MainTexture_L", eyeSet.EmblemL.GetTextures()[0]);
+                eyeMaterial.SetTexture("_MainTexture_R", eyeSet.EmblemR.GetTextures()[0]);
 
                 eyeMaterial.SetTexture("_EyeCover", eyeSet.EyeCover.TextureArray);
             }

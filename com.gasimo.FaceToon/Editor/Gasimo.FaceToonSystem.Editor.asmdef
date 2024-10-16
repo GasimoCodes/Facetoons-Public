@@ -8,7 +8,9 @@
         "GUID:ac7d78dcde72f6545a8fd9d8c2356c58",
         "GUID:880609eb6151a3c49bf55f8604ac1af1"
     ],
-    "includePlatforms": [],
+    "includePlatforms": [
+        "Editor"
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,

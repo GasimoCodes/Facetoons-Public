@@ -209,13 +209,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 19001912}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.2895977, y: -0.6600742, z: 0.3077976, w: 0.62104434}
+  m_LocalRotation: {x: 0.90512294, y: -0.08948985, z: 0.341115, w: 0.23745456}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -93.49, z: 0}
+  m_LocalEulerAnglesHint: {x: 150.6, y: -41.3, z: 0}
 --- !u!114 &19001915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -544,7 +544,7 @@ MonoBehaviour:
     EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     Iris: {fileID: 11400000, guid: b58b68263692fd44f85b0b4b6f31906a, type: 2}
-  eyeClosedAmount: {x: 1, y: 1}
+  eyeClosedAmount: {x: 2, y: 2}
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -711,7 +711,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.21974891, z: 0, w: 0.9755565}
+  m_LocalRotation: {x: 0, y: 0.38253114, z: 0, w: 0.9239426}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -733,7 +733,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Camera: {fileID: 0}
   MouthRenderer: {fileID: 1496523655}
-  spriteIndex: 2
+  spriteIndex: 4
   sprites: {fileID: 11400000, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
   maxAngle: 60
   maxYContribution: 0.25

@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98a90c6bde72f374bb71cb5680036187, type: 3}
   m_Name: Neutral F
   m_EditorClassIdentifier: 
-  texture: {fileID: 2800000, guid: d2f706bcfdb16804a927b9626ddff1f8, type: 3}
+  front: {fileID: 2800000, guid: d2f706bcfdb16804a927b9626ddff1f8, type: 3}
   mouthOpen: 0
   side: {fileID: 2800000, guid: db79969c107430941b2d72551c654100, type: 3}

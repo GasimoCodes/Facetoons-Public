@@ -12,7 +12,7 @@ namespace Gasimo.FaceToon.Mouth
 
 
 #if UNITY_EDITOR
-        public override List<Texture2D> GetFrames()
+        public override List<Texture2D> CollectFramesEditor()
         {
             List<Texture2D> framesCollect = new List<Texture2D>();
 
@@ -24,8 +24,7 @@ namespace Gasimo.FaceToon.Mouth
                     continue;
                 }
 
-                framesCollect.Add(frame.texture);
-                framesCollect.Add(frame.side);
+                framesCollect.AddRange(frame.GetTextures());
             }
 
             return framesCollect;

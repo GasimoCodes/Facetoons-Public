@@ -111,7 +111,7 @@ namespace Gasimo.FaceToon.Editor
             {
                 // Texture array is not generated, hide preview and show the warning
 
-                string info = collectionBase.CheckFramesValidity();
+                string info = collectionBase.CheckFramesValidityEditor();
                 if (!string.IsNullOrEmpty(info))
                 {
                     infoBox.text = "TextureArray cannot be generated.\n" + info;

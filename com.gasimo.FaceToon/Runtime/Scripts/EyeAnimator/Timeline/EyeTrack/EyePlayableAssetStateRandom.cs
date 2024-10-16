@@ -74,8 +74,6 @@ namespace Gasimo.FaceToon.Timeline
 
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {
-                Debug.Log("ProcessFrame");
-
                 // Update state
                 stateInstance.OnStateUpdate(this, LookAtPositionTemplate);
                 base.ProcessFrame(playable, info, playerData);
