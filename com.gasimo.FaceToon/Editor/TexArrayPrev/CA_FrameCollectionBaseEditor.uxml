@@ -1,0 +1,16 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Packages/com.gasimo.facetoon/Editor/TexArrayPrev/CA_FrameCollectionBaseEditor.uss?fileID=7433441132597879392&amp;guid=1d564e3840458a041afd88c57c096e49&amp;type=3#CA_FrameCollectionBaseEditor" />
+    <engine:VisualElement name="TexArrayContainer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.2); border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-right-radius: 5px; border-bottom-left-radius: 5px; border-left-color: rgba(0, 0, 0, 0.64); border-right-color: rgba(0, 0, 0, 0.64); border-top-color: rgba(0, 0, 0, 0.64); border-bottom-color: rgba(0, 0, 0, 0.64); padding-top: 10px; padding-right: 12px; padding-bottom: 10px; padding-left: 12px; margin-top: 10px; margin-bottom: 10px;">
+        <engine:VisualElement name="TexArrayInfo" style="flex-grow: 1; flex-direction: row; margin-bottom: 4px; margin-top: 2px; margin-right: 4px; margin-left: 4px;">
+            <engine:VisualElement name="PreviewElement" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0.21); width: 80px; height: 80px; align-self: flex-start; align-items: auto; position: relative;" />
+            <engine:VisualElement style="padding-right: 12px; padding-bottom: 10px; padding-left: 12px;">
+                <engine:Label text="&lt;b&gt;ArrayTexture&lt;/b&gt;&#10;" name="NameLabel" style="-unity-font-style: bold; font-size: 18px; margin-bottom: 4px;" />
+                <engine:Label text="&lt;b&gt;Size&lt;/b&gt;: Not Initialized&#10;&lt;b&gt;Size&lt;/b&gt;: Not Initialized&#10;&lt;b&gt;Size&lt;/b&gt;: Not Initialized" name="InfoLabel" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+        <engine:VisualElement name="VisualElement" style="flex-direction: row;">
+            <engine:Button text="Bake TextureArray" name="RebakeButton" style="flex-grow: 100;" />
+            <engine:Button text="Remove" name="RemoveButton" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

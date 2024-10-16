@@ -56,9 +56,11 @@ namespace Gasimo.FaceToon
         /// </summary>
         public virtual void CreateUpdateTextureArray()
         {
-            if (CheckFramesValidity() != null)
+            string err = CheckFramesValidity();
+            if (err != null)
             {
-                Debug.LogError(CheckFramesValidity());
+                // Show error dialog
+                UnityEditor.EditorUtility.DisplayDialog("Cannot generate TextureArray", err, "OK");
                 return;
             }
 
@@ -80,11 +82,7 @@ namespace Gasimo.FaceToon
                 Texture2D tex = duplicateTexture(frames[i]);
                 tex.name = "MyTex " + i + " " + frames[i].name;
 
-                Debug.Log("IsReadable " + tex.isReadable);
-
                 expressionNames.Add(frames[i].name);
-                Debug.Log("Format " + tex.format);
-                Debug.Log("TarFormat " + bakedArray.format);
 
                 Color32[] pixelData = tex.GetPixels32();
                 bakedArray.SetPixels32(pixelData, i);
@@ -119,7 +117,7 @@ namespace Gasimo.FaceToon
 
             // Save
             path = UnityEditor.AssetDatabase.GetAssetPath(this);
-            Debug.Log("Path " + path);
+            Debug.Log("Texture baked into array at " + path);
             UnityEditor.AssetDatabase.ImportAsset(path, UnityEditor.ImportAssetOptions.ForceUpdate);
 
         }
@@ -128,7 +126,7 @@ namespace Gasimo.FaceToon
         {
             if (texture == null)
             {
-                return "Texture is missing!";
+                return "Texture {0} is missing!";
             }
 
             if (texture == null)
@@ -156,9 +154,10 @@ namespace Gasimo.FaceToon
 
 
 #endif
-
-
+        [EditorReadOnly]
+        [SerializeField]
         protected Texture2DArray bakedArray;
+
         public Texture2DArray TextureArray {
             get
             {
@@ -205,7 +204,7 @@ namespace Gasimo.FaceToon
                 string error = TextureValidator(frames[i], resolution, textureFormat);
                 if (error != null)
                 {
-                    return error;
+                    return string.Format(error, i);
                 }
             }
 

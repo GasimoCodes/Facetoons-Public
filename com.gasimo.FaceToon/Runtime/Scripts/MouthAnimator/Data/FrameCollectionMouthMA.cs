@@ -18,7 +18,12 @@ namespace Gasimo.FaceToon.Mouth
 
             foreach (var frame in this.frames)
             {
-                
+                if (frame == null)
+                {
+                    framesCollect.Add(null);
+                    continue;
+                }
+
                 framesCollect.Add(frame.texture);
                 framesCollect.Add(frame.side);
             }
