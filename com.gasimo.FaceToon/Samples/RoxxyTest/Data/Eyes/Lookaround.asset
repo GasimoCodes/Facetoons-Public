@@ -16,8 +16,7 @@ MonoBehaviour:
   minMaxLookTime: {x: 2, y: 5}
   minMaxLookDistanceChange: {x: -1, y: 1}
   eyeSet:
-    EyeCoverL: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
-    EyeCoverR: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+    EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}

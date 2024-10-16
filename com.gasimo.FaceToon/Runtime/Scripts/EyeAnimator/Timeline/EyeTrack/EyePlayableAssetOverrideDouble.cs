@@ -27,7 +27,7 @@ namespace Gasimo.FaceToon.Timeline
             // Override the properties
             public override Vector3 lookAtPosition => lookAtPosition_override;
             public override Vector2 eyeClosedAmount => new Vector2(eyeClosedAmount_override, eyeClosedAmount_override);
-            public override CA_EyeSet eyeSet => new CA_EyeSet { EmblemL = emblemFrame_override, EmblemR = emblemFrame_override, Iris = irisFrame_override, EyeCoverL = CoverFrameCollection_override, EyeCoverR = CoverFrameCollection_override };
+            public override CA_EyeSet eyeSet => new CA_EyeSet { EmblemL = emblemFrame_override, EmblemR = emblemFrame_override, Iris = irisFrame_override, EyeCover = CoverFrameCollection_override};
         }
 
         public EyePlayableAssetOverrideBehaviour overrideTemplate = new EyePlayableAssetOverrideBehaviour();

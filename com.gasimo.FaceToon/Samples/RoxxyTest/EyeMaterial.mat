@@ -61,16 +61,20 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _EyeCover:
+        m_Texture: {fileID: 5179375551212890792, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _EyeCover_L:
-        m_Texture: {fileID: 2800000, guid: dea9bd59a3aafd943b6fa61783b54c89, type: 3}
+        m_Texture: {fileID: 2800000, guid: e50915046f9464e458518248088063d7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EyeCover_R:
-        m_Texture: {fileID: 2800000, guid: dea9bd59a3aafd943b6fa61783b54c89, type: 3}
+        m_Texture: {fileID: 2800000, guid: e50915046f9464e458518248088063d7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _IrisTex:
-        m_Texture: {fileID: 2800000, guid: b62fde9d38164c14594c5a6868ff09ba, type: 3}
+        m_Texture: {fileID: 2800000, guid: f2b8e685fbf37944b86887e545f45fc7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -78,11 +82,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_L:
-        m_Texture: {fileID: 2800000, guid: 5ed8655801642824c9ce50cb5deda88e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 43b9f243a5d946a4d998208b3792c4e8, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_R:
-        m_Texture: {fileID: 2800000, guid: 5ed8655801642824c9ce50cb5deda88e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 43b9f243a5d946a4d998208b3792c4e8, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -139,6 +143,8 @@ Material:
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
+    - _EyeCoverIndexL: 2
+    - _EyeCoverIndexR: 2
     - _EyeEmission: 0.48
     - _EyeSeparation: 0
     - _GlossMapScale: 0

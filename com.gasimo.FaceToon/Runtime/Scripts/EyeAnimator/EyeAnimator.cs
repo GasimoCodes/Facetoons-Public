@@ -60,22 +60,16 @@ namespace Gasimo.FaceToon.Eyes
                     eyeSet.EmblemR = value.EmblemR;
                 }
 
-                if (value.EyeCoverL != null)
+                if (value.EyeCover != null)
                 {
-                    eyeSet.EyeCoverL = value.EyeCoverL;
-                }
-
-                if (value.EyeCoverR != null)
-                {
-                    eyeSet.EyeCoverR = value.EyeCoverR;
+                    eyeSet.EyeCover = value.EyeCover;
                 }
 
                 eyeMaterial.SetTexture("_IrisTex", eyeSet.Iris.GetTexture());
                 eyeMaterial.SetTexture("_MainTexture_L", eyeSet.EmblemL.GetTexture());
                 eyeMaterial.SetTexture("_MainTexture_R", eyeSet.EmblemR.GetTexture());
 
-                eyeMaterial.SetTexture("_EyeCover_L", eyeSet.EyeCoverL[eyeClosedAmount.x].GetTexture());
-                eyeMaterial.SetTexture("_EyeCover_R", eyeSet.EyeCoverR[eyeClosedAmount.y].GetTexture());
+                eyeMaterial.SetTexture("_EyeCover", eyeSet.EyeCover.TextureArray);
             }
         }
         Vector2 IEyeController.EyeClosedAmount
@@ -95,8 +89,8 @@ namespace Gasimo.FaceToon.Eyes
                 eyeClosedAmount.y = (int)value.y;
 
                 Update();
-                eyeMaterial.SetTexture("_EyeCover_L", eyeSet.EyeCoverL[eyeClosedAmount.x].GetTexture());
-                eyeMaterial.SetTexture("_EyeCover_R", eyeSet.EyeCoverR[eyeClosedAmount.y].GetTexture());
+                eyeMaterial.SetFloat("_EyeCoverIndexL", eyeClosedAmount.x);
+                eyeMaterial.SetFloat("_EyeCoverIndexR", eyeClosedAmount.y);
             }
         }
         Vector3 IEyeController.LookAtPosition

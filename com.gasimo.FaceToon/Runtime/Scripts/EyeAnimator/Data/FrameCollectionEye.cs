@@ -8,7 +8,5 @@ namespace Gasimo.FaceToon.Eyes
     public class FrameCollectionEye : CA_FrameCollectionBase<CA_EyeCoverFrame>
     {
 
-
-
     }
 }

@@ -11,8 +11,7 @@ namespace Gasimo.FaceToon.Eyes
     [System.Serializable]
     public class CA_EyeSet
     {
-        public FrameCollectionEye EyeCoverL;
-        public FrameCollectionEye EyeCoverR;
+        public FrameCollectionEye EyeCover;
         public CA_EyeEmblemFrame EmblemL;
         public CA_EyeEmblemFrame EmblemR;
         public CA_EyeIrisFrame Iris;

@@ -209,13 +209,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 19001912}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.2895977, y: -0.6600742, z: 0.3077976, w: 0.62104434}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 50, y: -93.49, z: 0}
 --- !u!114 &19001915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -538,14 +538,13 @@ MonoBehaviour:
   materialIndex: 2
   Renderer: {fileID: 2026190028}
   lookAt: {fileID: 0}
-  lookAtPosition: {x: 0.10028733, y: 1.9061289, z: 1.3039955}
+  lookAtPosition: {x: -39, y: -19.56, z: 131.7}
   eyeSet:
-    EyeCoverL: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
-    EyeCoverR: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+    EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     Iris: {fileID: 11400000, guid: b58b68263692fd44f85b0b4b6f31906a, type: 2}
-  eyeClosedAmount: {x: 5, y: 5}
+  eyeClosedAmount: {x: 1, y: 1}
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -712,7 +711,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.15045139, z: 0, w: 0.9886174}
+  m_LocalRotation: {x: 0, y: 0.21974891, z: 0, w: 0.9755565}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0

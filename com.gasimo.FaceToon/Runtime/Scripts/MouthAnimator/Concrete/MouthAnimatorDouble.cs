@@ -68,7 +68,13 @@ namespace Gasimo.FaceToon.Mouth
 #if UNITY_EDITOR
             if (!Application.isPlaying)
             {
-                Camera = UnityEditor.SceneView.lastActiveSceneView.camera;
+                Camera = UnityEditor.SceneView.lastActiveSceneView?.camera;
+
+                if(Camera == null)
+                {
+                    Camera = Camera.main;
+                }
+
                 if (target == null)
                 {
                     target = MouthRenderer.GetComponent<IMouthRenderer>();
