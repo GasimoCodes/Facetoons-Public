@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   minMaxBlinkTime: {x: 2, y: 5}
   minMaxLookTime: {x: 0.05, y: 0.05}
-  minMaxLookDistanceChange: {x: -0.01, y: 0.01}
+  minMaxLookDistanceChange: {x: -0.05, y: 0.05}
   eyeSet:
     EyeCoverL: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EyeCoverR: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}

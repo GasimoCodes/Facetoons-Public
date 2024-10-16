@@ -537,15 +537,15 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   materialIndex: 2
   Renderer: {fileID: 2026190028}
-  lookAt: {fileID: 2008193701}
-  lookAtPosition: {x: -54.126358, y: -32.333076, z: 119.88867}
+  lookAt: {fileID: 0}
+  lookAtPosition: {x: 0.10028733, y: 1.9061289, z: 1.3039955}
   eyeSet:
     EyeCoverL: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EyeCoverR: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
-    EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 2, y: 2}
+    EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    Iris: {fileID: 11400000, guid: b58b68263692fd44f85b0b4b6f31906a, type: 2}
+  eyeClosedAmount: {x: 5, y: 5}
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -611,8 +611,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: 1, y: 1}
-  m_UVBias: {x: 0, y: 0}
+  m_UVScale: {x: -1, y: 1}
+  m_UVBias: {x: 1, y: 0}
   m_DecalLayerMask: 1
   m_ScaleMode: 1
   m_Offset: {x: 0, y: 0, z: 0.08}
@@ -665,8 +665,10 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: -7905709356488369543, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
     value: {fileID: 758918246}
-  - key: {fileID: -3300522990207501669, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
+  - key: {fileID: -8280975231101033343, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
     value: {fileID: 300748713}
+  - key: {fileID: -5894873982675885998, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
+    value: {fileID: 1820054607}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &1710543554
@@ -710,7 +712,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.049025644, z: 0, w: 0.99879754}
+  m_LocalRotation: {x: 0, y: 0.15045139, z: 0, w: 0.9886174}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -732,7 +734,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Camera: {fileID: 0}
   MouthRenderer: {fileID: 1496523655}
-  spriteIndex: 4
+  spriteIndex: 2
   sprites: {fileID: 11400000, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
   maxAngle: 60
   maxYContribution: 0.25

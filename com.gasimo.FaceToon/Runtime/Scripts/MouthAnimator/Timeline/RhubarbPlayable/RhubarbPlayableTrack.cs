@@ -7,7 +7,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
     [TrackColor(0.855f, 0.8623f, 0.87f)]
     [TrackClipType(typeof(RhubarbPlayableClip))]
-    [TrackBindingType(typeof(MouthAnimatorBase<CA_Frame>))]
+    [TrackBindingType(typeof(MouthAnimatorBase))]
     public class RhubarbPlayableTrack : TrackAsset
     {
         public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
@@ -25,7 +25,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
         public override void GatherProperties(PlayableDirector director, IPropertyCollector driver)
         {
 #if UNITY_EDITOR
-            FrameCollectionMouthMA trackBinding = director.GetGenericBinding(this) as FrameCollectionMouthMA;
+            MouthAnimatorBase trackBinding = director.GetGenericBinding(this) as MouthAnimatorBase;
             if (trackBinding == null)
                 return;
 

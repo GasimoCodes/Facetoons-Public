@@ -37,7 +37,7 @@ namespace Gasimo.FaceToon.Timeline
                 binding.EyeSet = eyeSet;
                 binding.EyeClosedAmount = eyeClosedAmount;
 
-                if (lookAtPosition != null)
+                if (lookAtPosition != Vector3.zero)
                 {
                     binding.LookAtPosition = lookAtPosition;
                 }
@@ -79,51 +79,6 @@ namespace Gasimo.FaceToon.Timeline
                 defaultEyePosition = controller.LookAtPosition;
                 defaultEyeSet = controller.EyeSet;
                 firstFrameHappened = true;
-            }
-
-            // Initialize accumulators for blending
-            Vector2 blendedEyeClosedAmount = Vector2.zero;
-            Vector3 blendedLookAtPosition = Vector3.zero;
-            CA_EyeSet blendedEyeSet = null;
-            float totalWeight = 0f;
-
-            // Loop through all inputs (clips) on the track
-            int inputCount = playable.GetInputCount();
-            for (int i = 0; i < inputCount; i++)
-            {
-                float inputWeight = playable.GetInputWeight(i);
-                if (inputWeight > 0f)
-                {
-                    var inputPlayable = (ScriptPlayable<EyePlayableAssetBase.EyePlayableBehaviourBase>)playable.GetInput(i);
-                    var behaviour = inputPlayable.GetBehaviour();
-
-                    // Blend EyeClosedAmount and LookAtPosition with weighted values
-                    blendedEyeClosedAmount += behaviour.eyeClosedAmount * inputWeight;
-                    blendedLookAtPosition += behaviour.lookAtPosition * inputWeight;
-
-                    // If blending EyeSets, handle it (assuming simple override, or you can implement custom blending logic)
-                    if (blendedEyeSet == null || inputWeight > totalWeight)
-                    {
-                        blendedEyeSet = behaviour.eyeSet;
-                    }
-
-                    totalWeight += inputWeight;
-                }
-            }
-
-            // Apply the blended values to the binding
-            if (totalWeight > 0f)
-            {
-                controller.EyeClosedAmount = blendedEyeClosedAmount;
-                controller.LookAtPosition = blendedLookAtPosition;
-                controller.EyeSet = blendedEyeSet;
-            }
-            else
-            {
-                // Revert to default values when no clip is active
-                controller.EyeClosedAmount = defaultEyeCoverIndex;
-                controller.LookAtPosition = defaultEyePosition;
-                controller.EyeSet = defaultEyeSet;
             }
         }
 

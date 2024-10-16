@@ -13,7 +13,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
         private const string rhubarbPathKey = "Rhubarb_RhubarbPath";
 
         private PlayableDirector _timeline;
-        private MouthAnimatorBase<CA_Frame> _rhubarbSprite;
+        private MouthAnimatorBase _rhubarbSprite;
         private AudioSource _audioSource;
 
         private AudioClip _audioClip;
@@ -58,7 +58,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
                 EditorGUILayout.Separator();
 
                 _timeline = (PlayableDirector) EditorGUILayout.ObjectField("Timeline", _timeline, typeof(PlayableDirector), true);
-                _rhubarbSprite = (MouthAnimatorBase<CA_Frame>) EditorGUILayout.ObjectField("Rhubarb Sprite", _rhubarbSprite, typeof(MouthAnimatorBase<CA_Frame>), true);
+                _rhubarbSprite = (MouthAnimatorBase) EditorGUILayout.ObjectField("Rhubarb Sprite", _rhubarbSprite, typeof(MouthAnimatorBase), true);
                 _audioSource = (AudioSource) EditorGUILayout.ObjectField("Audio Source", _audioSource, typeof(AudioSource), true);
 
                 EditorGUILayout.Separator();
