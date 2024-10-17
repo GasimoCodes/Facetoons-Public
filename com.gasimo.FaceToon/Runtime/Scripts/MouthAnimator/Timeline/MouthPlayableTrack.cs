@@ -5,20 +5,21 @@ using UnityEngine;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
-    [TrackColor(0.855f, 0.8623f, 0.87f)]
-    [TrackClipType(typeof(RhubarbPlayableClip))]
+    [TrackColor(0.2f, 0.5f, 0.8f)]
+    [TrackClipType(typeof(MouthPlayableClipBase))]
     [TrackBindingType(typeof(MouthAnimatorBase))]
-    public class RhubarbPlayableTrack : TrackAsset
+    
+    public class MouthPlayableTrack : TrackAsset, ILayerable
     {
+        public Playable CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount)
+        {
+            return Playable.Null;
+        }
+
         public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
         {
-            foreach (var c in GetClips())
-            {
-                RhubarbPlayableClip clip = (RhubarbPlayableClip) c.asset;
-                c.displayName = clip.template.MouthShape.ToString();
-            }
 
-            return ScriptPlayable<RhubarbPlayabeMixerBehaviour>.Create(graph, inputCount);
+            return ScriptPlayable<MouthPlayabeMixerBehaviour>.Create(graph, inputCount);
         }
 
         // Please note this assumes only one component of type MouthShapeSetter on the same gameobject.

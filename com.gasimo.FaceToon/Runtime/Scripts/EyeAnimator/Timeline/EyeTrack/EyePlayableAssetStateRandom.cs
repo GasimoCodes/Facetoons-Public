@@ -14,7 +14,7 @@ namespace Gasimo.FaceToon.Timeline
     public class EyePlayableAssetStateRandom : EyePlayableAssetBase
     {
 
-        public override string trackName => overrideTemplate.clipName;
+        public override string TrackName => overrideTemplate.clipName;
 
         [Serializable]
         public class EyePlayableAssetStateRandomBehaviour : EyePlayableBehaviourBase, IEyeController
@@ -41,7 +41,7 @@ namespace Gasimo.FaceToon.Timeline
             }
 
 
-
+            [DraggablePointAttribute]
             public Vector3 LookAtPositionTemplate;
 
             // Set properties for the override

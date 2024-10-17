@@ -9,7 +9,7 @@ namespace Gasimo.FaceToon.Timeline
 {
     public abstract class EyePlayableAssetBase : PlayableAsset
     {
-        public virtual string trackName => "Eye Track";
+        public virtual string TrackName => "Eye Clip";
 
         /// <summary>
         /// Behaviour of the Eye Track. Sets Eye Sets.

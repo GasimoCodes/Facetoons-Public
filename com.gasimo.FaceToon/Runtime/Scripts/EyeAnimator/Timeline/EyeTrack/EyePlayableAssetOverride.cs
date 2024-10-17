@@ -10,12 +10,16 @@ namespace Gasimo.FaceToon.Timeline
 {
     public class EyePlayableAssetOverride : EyePlayableAssetBase
     {
+        public override string TrackName => "Eye Override (Per-Eye)";
+
         [System.Serializable]
         public class EyePlayableAssetOverrideBehaviour : EyePlayableBehaviourBase
         {
+
             [Header("Override")]
             public Vector2 eyeClosedAmount_override = Vector2.zero;
 
+            [DraggablePointAttribute]
             public Vector3 lookAtPosition_override;
 
             public CA_EyeSet eyeSet_override;

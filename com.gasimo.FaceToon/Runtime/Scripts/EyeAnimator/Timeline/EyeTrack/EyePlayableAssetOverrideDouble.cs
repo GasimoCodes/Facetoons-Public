@@ -14,7 +14,6 @@ namespace Gasimo.FaceToon.Timeline
         public class EyePlayableAssetOverrideBehaviour : EyePlayableBehaviourBase
         {
             [Header("Override Both Eyes")]
-            [Range(0, 8)]
             public int eyeClosedAmount_override = 0;
 
             public Vector3 lookAtPosition_override;

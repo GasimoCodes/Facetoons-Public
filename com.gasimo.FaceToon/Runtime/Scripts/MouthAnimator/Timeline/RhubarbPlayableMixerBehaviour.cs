@@ -4,10 +4,10 @@ using UnityEngine.Timeline;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
-    public class RhubarbPlayabeMixerBehaviour : PlayableBehaviour
+    public class MouthPlayabeMixerBehaviour : PlayableBehaviour
     {
-        RhubarbMouthShapes m_DefaultMouthShape = RhubarbMouthShapes.X;
-        RhubarbMouthShapes m_AssignedMouthShape;
+        int m_DefaultMouthShape = (int)RhubarbMouthShapes.X;
+        int m_AssignedMouthShape;
 
         MouthAnimatorBase m_TrackBinding;
 
@@ -27,14 +27,14 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
             for (int i = 0; i < inputCount; i++)
             {
                 float inputWeight = playable.GetInputWeight(i);
-                ScriptPlayable<RhubarbPlayableBehaviour> inputPlayable = (ScriptPlayable<RhubarbPlayableBehaviour>) playable.GetInput(i);
-                RhubarbPlayableBehaviour input = inputPlayable.GetBehaviour();
+                ScriptPlayable<MouthPlayableBehaviourBase> inputPlayable = (ScriptPlayable<MouthPlayableBehaviourBase>) playable.GetInput(i);
+                MouthPlayableBehaviourBase input = inputPlayable.GetBehaviour();
 
                 totalWeight += inputWeight;
 
                 if (inputWeight > greatestWeight)
                 {
-                    m_AssignedMouthShape = input.MouthShape;
+                    m_AssignedMouthShape = input.MouthIndex;
                     m_TrackBinding.SetSpriteIndex(m_AssignedMouthShape);
                     greatestWeight = inputWeight;
                 }

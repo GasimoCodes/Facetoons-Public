@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
+using static UnityEngine.GraphicsBuffer;
 
 namespace Gasimo.FaceToon
 {
@@ -15,5 +17,6 @@ namespace Gasimo.FaceToon
         /// </summary>
         /// <returns></returns>
         public abstract Texture2D[] GetTextures();
+
     }
 }

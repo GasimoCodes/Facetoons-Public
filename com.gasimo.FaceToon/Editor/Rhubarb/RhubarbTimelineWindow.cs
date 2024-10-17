@@ -157,7 +157,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
             Debug.Log("Creating Rhubarb");
 
             TimelineAsset timelineAsset = (TimelineAsset) _timeline.playableAsset;
-            RhubarbPlayableTrack track = timelineAsset.CreateTrack<RhubarbPlayableTrack>(null, "Rhubarb Track");
+            MouthPlayableTrack track = timelineAsset.CreateTrack<MouthPlayableTrack>(null, "Rhubarb Track");
             _timeline.SetGenericBinding(track, _rhubarbSprite);
             string audioPath = Path.Combine(Directory.GetCurrentDirectory(), AssetDatabase.GetAssetPath(_audioClip));
             var result = RhubarbEditorProcess.Auto(_rhubarbPath, audioPath, _isUseDialog ? _dialogText : null, _isMouthShapeG, _isMouthShapeH, _isMouthShapeX);
@@ -175,13 +175,13 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
                 RhubarbKeyframe keyframe = rhubarbTrack.keyframes[i];
                 RhubarbKeyframe nextKeyframe = rhubarbTrack.keyframes[i + 1];
                 
-                TimelineClip clip = track.CreateClip<RhubarbPlayableClip>();
+                TimelineClip clip = track.CreateClip<MouthShapeClip>();
 
                 Debug.Log("Phoneme: " + keyframe.phoneme);
 
                 clip.start = Rhubarb.FrameToTime(keyframe.frame);
                 clip.duration = Rhubarb.FrameToTime(nextKeyframe.frame - keyframe.frame);
-                ((RhubarbPlayableClip) clip.asset).template.MouthShape = keyframe.phoneme;
+                ((MouthShapeClip) clip.asset).templateOverride.MouthShape = keyframe.phoneme;
             }
         }
     }

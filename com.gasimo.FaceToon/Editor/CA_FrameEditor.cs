@@ -10,25 +10,23 @@ namespace Gasimo.FaceToon.Editor
     [CustomEditor(typeof(CA_FrameBase), true)]
     public class CA_FrameEditor : UnityEditor.Editor
     {
-        public override Texture2D RenderStaticPreview(string assetPath, Object[] subAssets, int width, int height)
+        public override Texture2D RenderStaticPreview(string assetPath, UnityEngine.Object[] subAssets, int width, int height)
         {
+            CA_FrameBase actor = target as CA_FrameBase;
 
-            if (subAssets.Length > 0)
+            if (actor == null || actor.GetTextures() == null || actor.GetTextures().Length == 0)
+                return null;
+
+            Texture2D previewTexture = null;
+
+            while (previewTexture == null)
             {
-                foreach (Object subAsset in subAssets)
-                {
-                    if (subAsset is CA_FrameBase)
-                    {
-                        /*
-                        if (((CA_FrameBase)subAsset).texture != null)
-                        {
-                            return AssetPreview.GetAssetPreview(((CA_Frame)subAsset).texture);
-                        }*/
-                    }
-                }
+                previewTexture = AssetPreview.GetAssetPreview(actor.GetTextures()[0]);
             }
 
-            return base.RenderStaticPreview(assetPath, subAssets, width, height);
+            Texture2D cache = new Texture2D(width, height);
+            EditorUtility.CopySerialized(previewTexture, cache);
+            return cache;
         }
     }
 }
