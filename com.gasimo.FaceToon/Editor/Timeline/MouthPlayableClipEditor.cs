@@ -2,7 +2,6 @@ using UnityEditor;
 using UnityEditor.Timeline;
 using UnityEngine;
 using UnityEngine.Timeline;
-using static UnityEngine.GraphicsBuffer;
 using Gasimo.FaceToon.Mouth.Rhubarb;
 
 namespace Gasimo.FaceToon.Editor
@@ -42,6 +41,7 @@ namespace Gasimo.FaceToon.Editor
         // This is used to keep the displayName of the clip matching the text of the PlayableAsset.
         public override void OnClipChanged(TimelineClip clip)
         {
+
             var textPlayableasset = clip.asset as MouthPlayableClipBase;
 
             if (textPlayableasset != null)

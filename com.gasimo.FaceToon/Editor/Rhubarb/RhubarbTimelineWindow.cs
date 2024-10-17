@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine.Timeline;
 using UnityEngine;
 using UnityEngine.Playables;
-using Gasimo.FaceToon;
+using Gasimo.FaceToon.Mouth.Rhubarb;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 {
@@ -12,10 +12,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
         private string _rhubarbPath;
         private const string rhubarbPathKey = "Rhubarb_RhubarbPath";
 
-        private PlayableDirector _timeline;
-        private MouthAnimatorBase _rhubarbSprite;
-        private AudioSource _audioSource;
-
+        public MouthPlayableTrack _timeline;
         private AudioClip _audioClip;
         private bool _isUseDialog;
         private string _dialogText;
@@ -24,10 +21,27 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
         private bool _isMouthShapeH = true;
         private bool _isMouthShapeX = true;
 
+        public MouthLipSyncPlayableBehaviour _lipSyncBehaviour;
+        public TimelineClip _originalClip;
+
         [MenuItem("Window/Sequencing/Rhubarb Timeline")]
-        private static void OpenWindow()
+        public static void OpenWindow()
         {
             GetWindow<RhubarbTimelineWindow>("Rhubarb Timeline");
+        }
+
+        public static void OpenWindow(MouthLipSyncPlayableBehaviour lipSyncBehaviour, TimelineClip originalClip, MouthPlayableTrack timeline)
+        {
+            RhubarbTimelineWindow window = GetWindow<RhubarbTimelineWindow>("Rhubarb Timeline");
+            window.Initialize(lipSyncBehaviour, originalClip, timeline);
+        }
+
+        private void Initialize(MouthLipSyncPlayableBehaviour lipSyncBehaviour, TimelineClip originalClip, MouthPlayableTrack timeline)
+        {
+            _lipSyncBehaviour = lipSyncBehaviour;
+            _originalClip = originalClip;
+            _timeline = timeline;
+            _audioClip = lipSyncBehaviour.AudioClip;
         }
 
         private void OnEnable()
@@ -57,14 +71,12 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 
                 EditorGUILayout.Separator();
 
-                _timeline = (PlayableDirector) EditorGUILayout.ObjectField("Timeline", _timeline, typeof(PlayableDirector), true);
-                _rhubarbSprite = (MouthAnimatorBase) EditorGUILayout.ObjectField("Rhubarb Sprite", _rhubarbSprite, typeof(MouthAnimatorBase), true);
-                _audioSource = (AudioSource) EditorGUILayout.ObjectField("Audio Source", _audioSource, typeof(AudioSource), true);
+                EditorGUILayout.ObjectField("Timeline", _timeline, typeof(PlayableDirector), true);
 
                 EditorGUILayout.Separator();
 
-                _audioClip = (AudioClip) EditorGUILayout.ObjectField("Audio Clip", _audioClip, typeof(AudioClip), false);
-                
+                _audioClip = (AudioClip)EditorGUILayout.ObjectField("Audio Clip", _audioClip, typeof(AudioClip), false);
+
                 _isUseDialog = EditorGUILayout.Toggle("Use Dialog", _isUseDialog);
                 if (_isUseDialog)
                 {
@@ -85,7 +97,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 
                 EditorGUILayout.Separator();
 
-                EditorGUI.BeginDisabledGroup(_timeline == null || _rhubarbSprite == null || _audioSource == null || _audioClip == null);
+                EditorGUI.BeginDisabledGroup(_timeline == null || _audioClip == null);
                 if (GUILayout.Button("Generate"))
                 {
                     if (_audioClip != null && !IsAudioClipWavOrOgg())
@@ -100,7 +112,8 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
                 }
 
                 EditorGUI.EndDisabledGroup();
-            } else
+            }
+            else
             {
                 if (GUILayout.Button("Locate Rhubarb"))
                 {
@@ -119,10 +132,10 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
         {
 #if UNITY_EDITOR_WIN
             _rhubarbPath = EditorUtility.OpenFilePanel("Open Rhubarb exe", "", "exe");
-    #endif
+#endif
 #if UNITY_EDITOR_OSX
             _rhubarbPath = EditorUtility.OpenFilePanel("Open Rhubarb", "", "");
-    #endif
+#endif
         }
 
         private bool IsRhubarbPathValid()
@@ -132,57 +145,61 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 
         private void Generate()
         {
-            Undo.RecordObject(_timeline, "Added track");
+            Undo.RecordObject(_timeline, "Generated Lipsync");
 
-            CreateAudio();
             CreateRhubarb();
 
             Undo.PerformRedo();
         }
 
-        private void CreateAudio()
-        {
-            TimelineAsset timelineAsset = (TimelineAsset) _timeline.playableAsset;
-            AudioTrack audioTrack = timelineAsset.CreateTrack<AudioTrack>(null, "Audio Track");
-            _timeline.SetGenericBinding(audioTrack, _audioSource);
-            TimelineClip clip = audioTrack.CreateClip<AudioPlayableAsset>();
-            AudioPlayableAsset asset = (AudioPlayableAsset) clip.asset;
-            asset.clip = _audioClip;
-            clip.duration = _audioClip.length;
-        }
-
         private void CreateRhubarb()
         {
-
             Debug.Log("Creating Rhubarb");
 
-            TimelineAsset timelineAsset = (TimelineAsset) _timeline.playableAsset;
-            MouthPlayableTrack track = timelineAsset.CreateTrack<MouthPlayableTrack>(null, "Rhubarb Track");
-            _timeline.SetGenericBinding(track, _rhubarbSprite);
+            if(_originalClip == null)
+            {
+                Debug.LogError("Original clip is null");
+                return;
+            }
+
+            MouthPlayableTrack track = _timeline;
+
+            if (track == null)
+            {
+                Debug.LogError("Original clip's parent track is not a MouthPlayableTrack");
+                return;
+            }
+
             string audioPath = Path.Combine(Directory.GetCurrentDirectory(), AssetDatabase.GetAssetPath(_audioClip));
             var result = RhubarbEditorProcess.Auto(_rhubarbPath, audioPath, _isUseDialog ? _dialogText : null, _isMouthShapeG, _isMouthShapeH, _isMouthShapeX);
-
 
             RhubarbTrack rhubarbTrack = result.Item1;
 
             if (result.Item2 != 0)
             {
-                EditorUtility.DisplayDialog("Rhubarb Lipsync Error Occured", result.Item3, "OK");
+                EditorUtility.DisplayDialog("Rhubarb Lipsync Error Occurred", result.Item3, "OK");
+                return;
             }
 
+            // Remove the original MouthLipSyncClip
+            track.DeleteClip(_originalClip);
+
+            // Create new MouthShapeClips
             for (int i = 0; i < rhubarbTrack.keyframes.Count - 1; i++)
             {
                 RhubarbKeyframe keyframe = rhubarbTrack.keyframes[i];
                 RhubarbKeyframe nextKeyframe = rhubarbTrack.keyframes[i + 1];
-                
+
                 TimelineClip clip = track.CreateClip<MouthShapeClip>();
 
                 Debug.Log("Phoneme: " + keyframe.phoneme);
 
-                clip.start = Rhubarb.FrameToTime(keyframe.frame);
+                clip.start = _originalClip.start + Rhubarb.FrameToTime(keyframe.frame);
                 clip.duration = Rhubarb.FrameToTime(nextKeyframe.frame - keyframe.frame);
-                ((MouthShapeClip) clip.asset).templateOverride.MouthShape = keyframe.phoneme;
+                ((MouthShapeClip)clip.asset).templateOverride.MouthShape = keyframe.phoneme;
             }
+
+            EditorUtility.SetDirty(_timeline.timelineAsset);
         }
     }
 }

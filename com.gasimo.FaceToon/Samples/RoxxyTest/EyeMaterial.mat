@@ -74,7 +74,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _IrisTex:
-        m_Texture: {fileID: 2800000, guid: f2b8e685fbf37944b86887e545f45fc7, type: 3}
+        m_Texture: {fileID: 2800000, guid: b62fde9d38164c14594c5a6868ff09ba, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -82,11 +82,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_L:
-        m_Texture: {fileID: 2800000, guid: 43b9f243a5d946a4d998208b3792c4e8, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5ed8655801642824c9ce50cb5deda88e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_R:
-        m_Texture: {fileID: 2800000, guid: 43b9f243a5d946a4d998208b3792c4e8, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5ed8655801642824c9ce50cb5deda88e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -174,7 +174,7 @@ Material:
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Eye_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Lineart_Color: {r: 0.5, g: 0.058962256, b: 0.058962256, a: 1}
-    - _LookDir: {r: -0.11236551, g: 0.062359404, b: 0, a: 0}
+    - _LookDir: {r: -0.07285052, g: 0.04560918, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
