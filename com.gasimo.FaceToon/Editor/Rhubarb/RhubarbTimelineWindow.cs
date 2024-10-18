@@ -56,17 +56,14 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 
         private void OnGUI()
         {
-            if (IsRhubarbPathValid())
+
+
+
+
+            if (!string.IsNullOrEmpty(RhubarbFTSettings.GetOrCreateSettings().rhubarbBinaryPath))
             {
                 EditorGUILayout.BeginHorizontal();
                 EditorGUILayout.LabelField("Rhubarb Path", _rhubarbPath);
-
-                if (GUILayout.Button("Edit", GUILayout.Width(50)))
-                {
-                    _rhubarbPath = null;
-                    LocateRhubarb();
-                }
-
                 EditorGUILayout.EndHorizontal();
 
                 EditorGUILayout.Separator();
@@ -117,7 +114,8 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
             {
                 if (GUILayout.Button("Locate Rhubarb"))
                 {
-                    LocateRhubarb();
+                    // Open up preferences
+                    SettingsService.OpenUserPreferences(RhubarbFTSettings.labelPath);
                 }
             }
         }
@@ -128,20 +126,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
             return audioPath.EndsWith(".wav") || audioPath.EndsWith(".ogg");
         }
 
-        private void LocateRhubarb()
-        {
-#if UNITY_EDITOR_WIN
-            _rhubarbPath = EditorUtility.OpenFilePanel("Open Rhubarb exe", "", "exe");
-#endif
-#if UNITY_EDITOR_OSX
-            _rhubarbPath = EditorUtility.OpenFilePanel("Open Rhubarb", "", "");
-#endif
-        }
-
-        private bool IsRhubarbPathValid()
-        {
-            return RhubarbEditorProcess.IsValid(_rhubarbPath);
-        }
+        
 
         private void Generate()
         {
