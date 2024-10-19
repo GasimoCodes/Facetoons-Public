@@ -10,10 +10,13 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
     {
         public abstract MouthPlayableBehaviourBase template { get; }
 
-        public ClipCaps clipCaps
+        public virtual ClipCaps clipCaps
         {
             get { return ClipCaps.Blending; }
         }
+
+
+
 
         public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
         {
@@ -39,7 +42,7 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
     [Serializable]
     public class MouthPlayableBehaviourBase : PlayableBehaviour
     {
-        public virtual FrameCollectionMouth Frames => null;
+        public virtual FT_FrameMouthCollection Frames => null;
         public virtual int MouthIndex => -1;
 
 

@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 98a90c6bde72f374bb71cb5680036187, type: 3}
+  m_Script: {fileID: 11500000, guid: 258623cf8d8f5024e8e13eb602c4ae64, type: 3}
   m_Name: Neutral A
   m_EditorClassIdentifier: 
   front: {fileID: 2800000, guid: 9f35ed95c9c846c4f98d30d407dca4af, type: 3}

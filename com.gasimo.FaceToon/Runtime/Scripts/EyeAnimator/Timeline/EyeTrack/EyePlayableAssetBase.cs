@@ -19,7 +19,7 @@ namespace Gasimo.FaceToon.Timeline
         {
             public virtual Vector2 eyeClosedAmount { get; }
             public virtual Vector3 lookAtPosition { get;}
-            public virtual CA_EyeSet eyeSet { get; }
+            public virtual FT_EyeSet eyeSet { get; }
 
 
             protected IEyeController binding;
@@ -61,7 +61,7 @@ namespace Gasimo.FaceToon.Timeline
         // Default values
         private Vector2 defaultEyeCoverIndex;
         private Vector3 defaultEyePosition;
-        private CA_EyeSet defaultEyeSet;
+        private FT_EyeSet defaultEyeSet;
         private bool firstFrameHappened = false;
 
         public override void ProcessFrame(Playable playable, FrameData info, object playerData)

@@ -4,6 +4,9 @@ using UnityEngine;
 
 namespace Gasimo.FaceToon.Mouth
 {
+    /// <summary>
+    /// Interface for the mouth animator to apply rhubarb mouth shapes
+    /// </summary>
     public interface IRhubarbMouth
     {
         /// <summary>

@@ -17,8 +17,8 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
     public class MouthCollectionBehaviour : MouthPlayableBehaviourBase
     {
         [SerializeField]
-        public FrameCollectionMouth frames;
-        public override FrameCollectionMouth Frames => frames;
+        public FT_FrameMouthCollection frames;
+        public override FT_FrameMouthCollection Frames => frames;
 
         // Dont override index
         public override int MouthIndex => -1;

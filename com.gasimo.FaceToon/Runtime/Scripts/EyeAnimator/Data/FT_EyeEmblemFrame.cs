@@ -1,0 +1,15 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Gasimo.FaceToon.Eyes
+{
+    /// <summary>
+    /// Contains the texture for the eye emblem. This is the emblem that is placed on top of the inner eye and iris.
+    /// </summary>
+    [CreateAssetMenu(fileName = "Eye Emblem", menuName = "Gasimo/Face Toons/Frames/Eye Emblem")]
+    public class FT_EyeEmblemFrame : FT_EyeFrameBase
+    {
+
+    }
+}

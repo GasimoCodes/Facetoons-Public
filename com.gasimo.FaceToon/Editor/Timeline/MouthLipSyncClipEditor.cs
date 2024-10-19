@@ -41,7 +41,7 @@ namespace Gasimo.FaceToon.Editor
             base.DrawBackground(clip, region);
         }
 
-        public async void RenderAudioWave(AudioClip clip)
+        public void RenderAudioWave(AudioClip clip)
         {
 
             if (clip == null)

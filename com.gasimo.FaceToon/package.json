@@ -17,6 +17,11 @@
     "url": "https://gasimo.dev/"
   },
   "samples": [
+    {
+      "displayName": "Face Toon Sample",
+      "description": "A sample scene to demonstrate the Face Toon System",
+      "path": "Samples/RoxxyTest"
+    }
   ],
   "hideInEditor": false
 }

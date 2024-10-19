@@ -4,6 +4,9 @@ using UnityEngine.Rendering.Universal;
 
 namespace Gasimo.FaceToon.Mouth
 {
+    /// <summary>
+    /// Version of <see cref="IMouthRenderer"/> that uses a <see cref="DecalProjector"/> to render the mouth. Used by <see cref="MouthAnimatorBase"/>.
+    /// </summary>
     [RequireComponent(typeof(DecalProjector))]
     public class MouthDecalRenderer : MonoBehaviour, IMouthRenderer
     {
@@ -25,6 +28,7 @@ namespace Gasimo.FaceToon.Mouth
                 mouthProjector.uvBias = new Vector2(1, 0);
             }
         }
+
 
         public void SetIndex(int Index)
         {

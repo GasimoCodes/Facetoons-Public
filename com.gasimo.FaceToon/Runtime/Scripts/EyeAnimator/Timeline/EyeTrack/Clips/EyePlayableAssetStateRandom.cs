@@ -1,0 +1,123 @@
+using Gasimo.FaceToon.Eyes;
+using Gasimo.FaceToon.Eyes.States;
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Playables;
+using UnityEngine.Timeline;
+
+
+namespace Gasimo.FaceToon.Timeline
+{
+    [TrackColor(0.7f, 0.5f, 0.8f)]
+    public class EyePlayableAssetStateRandom : EyePlayableAssetBase
+    {
+
+        public override string TrackName => overrideTemplate.clipName;
+
+        [Serializable]
+        public class EyePlayableAssetStateRandomBehaviour : EyePlayableBehaviourBase, IEyeController
+        {
+            [SerializeField]
+            private EyeAnimatorStateBase stateBase;
+
+            private EyeAnimatorStateBase stateInstance;
+
+            public string clipName
+            {
+                get
+                {
+                    if (stateBase == null)
+                    {
+                        return "No State";
+                    }
+                    else
+                    {
+                        return stateBase.name;
+                    }
+
+                }
+            }
+
+            public Vector3 LookAtPositionTemplate;
+
+            // Set properties for the override
+            private Vector2 eyeClosedAmount_override;
+            private Vector3 lookAtPosition_override;
+            private FT_EyeSet eyeSet_override;
+
+
+
+            // Override the properties
+            public override Vector3 lookAtPosition => lookAtPosition_override;
+            public override Vector2 eyeClosedAmount => eyeClosedAmount_override;
+            public override FT_EyeSet eyeSet => eyeSet_override;
+
+
+            /// <summary>
+            /// Mapping for the eye set
+            /// </summary>
+            Vector2 IEyeController.EyeClosedAmount { get => eyeClosedAmount_override; set => eyeClosedAmount_override = value; }
+            public Vector3 LookAtPosition
+            {
+                get => lookAtPosition_override;
+                set
+                {
+                    lookAtPosition_override = value;
+                }
+            }
+            public FT_EyeSet EyeSet { get => eyeSet_override; set => eyeSet_override = value; }
+
+
+            public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+            {
+                // Update state
+                stateInstance.OnStateUpdate(this, LookAtPositionTemplate);
+                base.ProcessFrame(playable, info, playerData);
+            }
+
+            public override void OnBehaviourPlay(Playable playable, FrameData info)
+            {
+                stateInstance.OnStateEnter(this);
+            }
+
+            public override void OnPlayableCreate(Playable playable)
+            {
+                // Create copy of scriptableObject state to prevent changes to the original
+                if (stateBase != null)
+                {
+                    stateInstance = Instantiate(stateBase);
+                }
+
+                base.OnPlayableCreate(playable);
+            }
+
+            public override void OnPlayableDestroy(Playable playable)
+            {
+                base.OnPlayableDestroy(playable);
+                DestroyImmediate(stateInstance);
+            }
+
+            public void ForceUpdate()
+            {
+
+            }
+
+
+        }
+
+        public EyePlayableAssetStateRandomBehaviour overrideTemplate = new EyePlayableAssetStateRandomBehaviour();
+
+
+        public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
+        {
+            var playable = ScriptPlayable<EyePlayableAssetStateRandomBehaviour>.Create(graph, overrideTemplate);
+            return playable;
+        }
+
+
+
+
+    }
+}

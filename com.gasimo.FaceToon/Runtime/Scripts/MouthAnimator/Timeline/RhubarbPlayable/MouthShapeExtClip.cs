@@ -22,10 +22,10 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
     public class MouthShapExtendedePlayableBehaviour : MouthPlayableBehaviourBase
     {
         public int MouthIndexOverride;
-        public FrameCollectionMouth FramesOverride;
+        public FT_FrameMouthCollection FramesOverride;
 
         public override int MouthIndex => MouthIndexOverride;
-        public override FrameCollectionMouth Frames => FramesOverride;
+        public override FT_FrameMouthCollection Frames => FramesOverride;
 
         public override string ClipName
         {

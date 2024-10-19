@@ -27,7 +27,7 @@ namespace Gasimo.FaceToon.Eyes.States
         public Vector2 minMaxLookDistanceChange = new Vector2(-1, 1);
 
         [SerializeField]
-        private CA_EyeSet eyeSet;
+        private FT_EyeSet eyeSet;
 
         public int blinkIndex = 4;
 

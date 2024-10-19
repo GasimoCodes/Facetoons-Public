@@ -7,8 +7,11 @@ using UnityEditor;
 
 namespace Gasimo.FaceToon.Mouth
 {
+    /// <summary>
+    /// Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.
+    /// </summary>
     [ExecuteInEditMode]
-    public class MouthAnimatorDouble : MouthAnimatorBase<MouthFrameMA>
+    public class MouthAnimatorDouble : MouthAnimatorBase<FT_FrameMouthMA>
     {
         [Header("References")]
         public Camera Camera;
@@ -17,7 +20,7 @@ namespace Gasimo.FaceToon.Mouth
         [Header("Sprite Settings")]
         [Range(0, 32)]
         public int spriteIndex;
-        public FrameCollectionMouthMA sprites;
+        public FT_FrameMouthMACollection sprites;
 
         [Header("Angle Settings")]
         public int maxAngle = 60;
@@ -53,6 +56,9 @@ namespace Gasimo.FaceToon.Mouth
             UpdateMouthSprite();
         }
 
+        /// <summary>
+        /// Pulls the necessary components and initializes the mouth animator.
+        /// </summary>
         private void InitializeComponents()
         {
             Camera = Camera.main;
@@ -63,6 +69,9 @@ namespace Gasimo.FaceToon.Mouth
             }
         }
 
+        /// <summary>
+        /// Gets the currently used camera for the mouth animator. Used in editor mode.
+        /// </summary>
         private void UpdateCamera()
         {
 #if UNITY_EDITOR
@@ -83,6 +92,9 @@ namespace Gasimo.FaceToon.Mouth
 #endif
         }
 
+        /// <summary>
+        /// Updates the mouth orientation based on the camera angle.
+        /// </summary>
         private void UpdateMouthOrientation()
         {
             transform.LookAt(new Vector3(Camera.transform.position.x, transform.position.y, Camera.transform.position.z), Vector3.up);
@@ -94,6 +106,9 @@ namespace Gasimo.FaceToon.Mouth
             transform.localEulerAngles = new Vector3(0, angleY, 0);
         }
 
+        /// <summary>
+        /// Forces the <see cref="target"/>  to update with a new sprite index based on cached camera angle.
+        /// </summary>
         private void UpdateMouthSprite()
         {
             if (angleY < -frontMouthMaxAngle)
@@ -124,9 +139,9 @@ namespace Gasimo.FaceToon.Mouth
             spriteIndex = index;
         }
 
-        public override void SetMouthCollection(CA_FrameCollectionBase<MouthFrameMA> collection)
+        public override void SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA> collection)
         {
-            sprites = (FrameCollectionMouthMA)collection;
+            sprites = (FT_FrameMouthMACollection)collection;
             target.SetCollection(sprites.TextureArray);
         }
 

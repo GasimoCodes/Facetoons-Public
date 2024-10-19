@@ -9,10 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd30f3cab4d5188469fc3a1122b8d229, type: 3}
+  m_Script: {fileID: 11500000, guid: 150a2d90d74a24943862a5e0faab2baf, type: 3}
   m_Name: Neutral
   m_EditorClassIdentifier: 
-  bakedArray: {fileID: 5316899434703023514}
+  bakedArray: {fileID: 7832887095307469412}
   frames:
   - {fileID: 11400000, guid: dd2282dece3a3a34784ec5e9a87ce2ca, type: 2}
   - {fileID: 11400000, guid: f92cfb8b1d9c1ba489a1e78c5bf4721e, type: 2}
@@ -23,7 +23,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2a9ffab7346d6cd4dbd6ca03bd256723, type: 2}
   - {fileID: 11400000, guid: 7885f122d96c28242a47615629808fb7, type: 2}
   - {fileID: 11400000, guid: 643c8e831baced443b8cea4d7af6e067, type: 2}
---- !u!187 &5316899434703023514
+--- !u!187 &7832887095307469412
 Texture2DArray:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -46,7 +46,7 @@ Texture2DArray:
   m_TextureSettings:
     serializedVersion: 2
     m_FilterMode: 1
-    m_Aniso: 0
+    m_Aniso: 1
     m_MipBias: 0
     m_WrapU: 0
     m_WrapV: 0

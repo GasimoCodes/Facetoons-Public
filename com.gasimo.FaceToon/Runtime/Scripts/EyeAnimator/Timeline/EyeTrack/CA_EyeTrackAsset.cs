@@ -8,7 +8,7 @@ namespace Gasimo.FaceToon.Timeline
 {
     [TrackColor(0.2f, 0.5f, 0.5f)]
     [TrackClipType(typeof(EyePlayableAssetBase))]
-    [TrackBindingType(typeof(FaceToon.Eyes.EyeAnimator))]
+    [TrackBindingType(typeof(FaceToon.Eyes.EyeAnimatorBase))]
     
     public class CA_EyeTrackAsset : TrackAsset, ILayerable
     {

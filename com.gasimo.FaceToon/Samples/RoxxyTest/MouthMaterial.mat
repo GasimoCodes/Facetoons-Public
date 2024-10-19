@@ -69,7 +69,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MouthArray:
-        m_Texture: {fileID: 5316899434703023514, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
+        m_Texture: {fileID: 7832887095307469412, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
@@ -130,7 +130,7 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _Index: 3
+    - _Index: 5
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005

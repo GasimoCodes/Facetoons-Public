@@ -2,7 +2,10 @@ using UnityEngine;
 
 namespace Gasimo.FaceToon.Mouth
 {
-    public class MouthAnimatorSingle : MouthAnimatorBase<CA_MouthFrame>
+    /// <summary>
+    /// Basic mouth animator that uses a single texture frame variants for mouth expressions.
+    /// </summary>
+    public class MouthAnimatorSingle : MouthAnimatorBase<FT_FrameMouth>
     {
 
         [SerializeField]
@@ -12,15 +15,20 @@ namespace Gasimo.FaceToon.Mouth
         private void Awake()
         {
             mouthRenderer = mouthRendererGO.GetComponent<IMouthRenderer>();
+
+            if (mouthRenderer == null)
+            {
+                Debug.LogError("MouthRenderer not found on GameObject", this);
+            }
         }
 
-        public override void SetMouthCollection(CA_FrameCollectionBase<CA_MouthFrame> collection)
+        public override void SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouth> collection)
         {
             // If collection is single-angle mouth, cast and use
-            if (collection is FrameCollectionMouth singleAngle)
+            if (collection is FT_FrameMouthCollection singleAngle)
             {
                 // Set the mouth collection
-                
+                mouthRenderer.SetCollection(singleAngle.TextureArray);
             }
         }
 

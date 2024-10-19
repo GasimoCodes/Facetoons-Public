@@ -22,7 +22,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 0
+    m_Start: 3
     m_ClipIn: 0
     m_Asset: {fileID: -6944171249483489170}
     m_Duration: 5.316666666666666
@@ -193,7 +193,7 @@ MonoBehaviour:
   - {fileID: 408367255085105950}
   m_Clips:
   - m_Version: 1
-    m_Start: 0
+    m_Start: 3
     m_ClipIn: 0
     m_Asset: {fileID: -7045558752067784222}
     m_Duration: 1.4833333333333334
@@ -244,16 +244,49 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: Lookaround
   - m_Version: 1
-    m_Start: 1.5333333333333334
+    m_Start: 4.483333333333334
     m_ClipIn: 0
     m_Asset: {fileID: 3552648445271645776}
-    m_Duration: 0.9299999475479126
+    m_Duration: 1.0866665999094645
     m_TimeScale: 1
     m_ParentTrack: {fileID: -7905709356488369543}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
     m_BlendOutDuration: -1
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Distress
+  - m_Version: 1
+    m_Start: 13.07333327134451
+    m_ClipIn: 0
+    m_Asset: {fileID: 1187803976202812884}
+    m_Duration: 15.376666728655497
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -7905709356488369543}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: -1
+    m_BlendOutDuration: 1.0166666666666728
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -293,108 +326,21 @@ MonoBehaviour:
     m_PreExtrapolationMode: 0
     m_PostExtrapolationTime: 0
     m_PreExtrapolationTime: 0
-    m_DisplayName: Distress
-  - m_Version: 1
-    m_Start: 10.073333271344502
-    m_ClipIn: 0
-    m_Asset: {fileID: 1187803976202812884}
-    m_Duration: 15.376666728655497
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: -7905709356488369543}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: -1
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
     m_DisplayName: Lookaround
   - m_Version: 1
-    m_Start: 28.15
+    m_Start: 27.433333333333334
     m_ClipIn: 0
-    m_Asset: {fileID: -6451663041396663601}
+    m_Asset: {fileID: 1856777273253824135}
     m_Duration: 5
     m_TimeScale: 1
     m_ParentTrack: {fileID: -7905709356488369543}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: -1
+    m_BlendInDuration: 1.0166666666666728
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -431,7 +377,7 @@ MonoBehaviour:
     m_PreExtrapolationMode: 0
     m_PostExtrapolationTime: 0
     m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Clip
+    m_DisplayName: 'Eye Follow: c_index3.r'
   m_Markers:
     m_Objects: []
 --- !u!114 &-7416646515287741711
@@ -471,7 +417,7 @@ MonoBehaviour:
   - {fileID: -9189234140804951971}
   m_Clips:
   - m_Version: 1
-    m_Start: 0
+    m_Start: 3
     m_ClipIn: 0
     m_Asset: {fileID: -2155545672263609637}
     m_Duration: 0.29999998211860657
@@ -480,7 +426,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: -1
+    m_BlendOutDuration: 0
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -507,25 +453,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -540,7 +468,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 0.29999998211860657
+    m_Start: 3.2999999821186057
     m_ClipIn: 0
     m_Asset: {fileID: -7077911908953255801}
     m_Duration: 0.04999999701976776
@@ -548,29 +476,11 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: -1
+    m_BlendInDuration: 0
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -609,7 +519,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: E
   - m_Version: 1
-    m_Start: 0.3499999940395355
+    m_Start: 3.3499999940395346
     m_ClipIn: 0
     m_Asset: {fileID: -1641468474213230919}
     m_Duration: 0.17000000178813934
@@ -678,7 +588,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 0.5199999809265137
+    m_Start: 3.519999980926513
     m_ClipIn: 0
     m_Asset: {fileID: 8378374897596644452}
     m_Duration: 0.07999999821186066
@@ -690,40 +600,25 @@ MonoBehaviour:
     m_BlendOutDuration: 0.000000014901161193847656
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: B
-  - m_Version: 1
-    m_Start: 0.5999999642372131
-    m_ClipIn: 0
-    m_Asset: {fileID: -8786062845666155126}
-    m_Duration: 0.3199999928474426
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: -7326607644886578838}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0.000000014901161193847656
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -748,6 +643,57 @@ MonoBehaviour:
         weightedMode: 0
         inWeight: 0
         outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: B
+  - m_Version: 1
+    m_Start: 3.5999999642372122
+    m_ClipIn: 0
+    m_Asset: {fileID: -8786062845666155126}
+    m_Duration: 0.3199999928474426
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -7326607644886578838}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0.000000014901161193847656
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -762,7 +708,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 0.9199999570846558
+    m_Start: 3.9199999570846544
     m_ClipIn: 0
     m_Asset: {fileID: -9070486190812113197}
     m_Duration: 0.23999999463558197
@@ -770,29 +716,11 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: -1
+    m_BlendInDuration: 0
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -831,7 +759,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 1.159999966621399
+    m_Start: 4.159999966621399
     m_ClipIn: 0
     m_Asset: {fileID: 5297656680479260833}
     m_Duration: 0.14000000059604645
@@ -882,7 +810,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 1.2999999523162842
+    m_Start: 4.299999952316284
     m_ClipIn: 0
     m_Asset: {fileID: -7174383081010102390}
     m_Duration: 0.20999999344348907
@@ -894,25 +822,7 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -951,7 +861,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 1.5099999904632568
+    m_Start: 4.509999990463259
     m_ClipIn: 0
     m_Asset: {fileID: -2358324874961362266}
     m_Duration: 0.12999999523162842
@@ -987,25 +897,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -1020,7 +912,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 1.6399999856948853
+    m_Start: 4.639999985694887
     m_ClipIn: 0
     m_Asset: {fileID: -4059982043324932352}
     m_Duration: 0.07000000029802322
@@ -1032,25 +924,7 @@ MonoBehaviour:
     m_BlendOutDuration: 0.00000006705522537231445
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -1071,7 +945,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: E
   - m_Version: 1
-    m_Start: 1.709999918937683
+    m_Start: 4.709999918937685
     m_ClipIn: 0
     m_Asset: {fileID: 3140944548719507879}
     m_Duration: 0.14000000059604645
@@ -1104,7 +978,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 1.8499999046325684
+    m_Start: 4.84999990463257
     m_ClipIn: 0
     m_Asset: {fileID: 6882117128269806067}
     m_Duration: 0.07000000029802322
@@ -1155,7 +1029,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 1.9199999570846558
+    m_Start: 4.9199999570846575
     m_ClipIn: 0
     m_Asset: {fileID: 5199270953826483041}
     m_Duration: 0.12999999523162842
@@ -1224,7 +1098,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 2.569999933242798
+    m_Start: 5.569999933242798
     m_ClipIn: 0
     m_Asset: {fileID: -4649882035875886446}
     m_Duration: 0.05999999865889549
@@ -1232,7 +1106,7 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: -1
+    m_BlendInDuration: 0
     m_BlendOutDuration: 0.00000005587935447692871
     m_MixInCurve:
       serializedVersion: 2
@@ -1257,7 +1131,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: F
   - m_Version: 1
-    m_Start: 2.629999876022339
+    m_Start: 5.629999876022339
     m_ClipIn: 0
     m_Asset: {fileID: -1127802090022447578}
     m_Duration: 0.10999999940395355
@@ -1308,7 +1182,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 2.740000009536743
+    m_Start: 5.740000009536743
     m_ClipIn: 0
     m_Asset: {fileID: -1701120447354171097}
     m_Duration: 0.07000000029802322
@@ -1359,7 +1233,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 2.809999942779541
+    m_Start: 5.809999942779541
     m_ClipIn: 0
     m_Asset: {fileID: -2753483050874907089}
     m_Duration: 0.14000000059604645
@@ -1410,7 +1284,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: G
   - m_Version: 1
-    m_Start: 2.950000047683716
+    m_Start: 5.950000047683716
     m_ClipIn: 0
     m_Asset: {fileID: 9038925202695868907}
     m_Duration: 0.07000000029802322
@@ -1461,7 +1335,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 3.0199999809265137
+    m_Start: 6.019999980926514
     m_ClipIn: 0
     m_Asset: {fileID: -4103171038166662513}
     m_Duration: 0.14000000059604645
@@ -1473,49 +1347,13 @@ MonoBehaviour:
     m_BlendOutDuration: 0.0000001341104507446289
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -1530,7 +1368,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 3.1599998474121094
+    m_Start: 6.159999847412109
     m_ClipIn: 0
     m_Asset: {fileID: -5386428722267601565}
     m_Duration: 0.3499999940395355
@@ -1581,7 +1419,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 3.509999990463257
+    m_Start: 6.509999990463257
     m_ClipIn: 0
     m_Asset: {fileID: -249566143634739522}
     m_Duration: 0.14000000059604645
@@ -1590,7 +1428,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: 0.0000001341104507446289
+    m_BlendOutDuration: 0.00000013411045252098575
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -1632,7 +1470,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: E
   - m_Version: 1
-    m_Start: 3.6499998569488525
+    m_Start: 6.649999856948851
     m_ClipIn: 0
     m_Asset: {fileID: 1586568859991341338}
     m_Duration: 0.14000000059604645
@@ -1640,29 +1478,11 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: 0.0000001341104507446289
+    m_BlendInDuration: 0.00000013411045252098575
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -1701,7 +1521,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: F
   - m_Version: 1
-    m_Start: 3.7899999618530273
+    m_Start: 6.789999961853026
     m_ClipIn: 0
     m_Asset: {fileID: -5133429441867126791}
     m_Duration: 0.20999999344348907
@@ -1770,7 +1590,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: E
   - m_Version: 1
-    m_Start: 4
+    m_Start: 6.999999999999998
     m_ClipIn: 0
     m_Asset: {fileID: -8375825467154522284}
     m_Duration: 0.12999999523162842
@@ -1839,7 +1659,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: F
   - m_Version: 1
-    m_Start: 4.130000114440918
+    m_Start: 7.130000114440916
     m_ClipIn: 0
     m_Asset: {fileID: -7416646515287741711}
     m_Duration: 0.2199999988079071
@@ -1875,25 +1695,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -1908,7 +1710,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: E
   - m_Version: 1
-    m_Start: 4.349999904632568
+    m_Start: 7.349999904632567
     m_ClipIn: 0
     m_Asset: {fileID: -304583988046697239}
     m_Duration: 0.25
@@ -1959,7 +1761,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 4.599999904632568
+    m_Start: 7.599999904632567
     m_ClipIn: 0
     m_Asset: {fileID: -1089129797797769065}
     m_Duration: 0.07000000029802322
@@ -2028,7 +1830,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 4.670000076293945
+    m_Start: 7.6700000762939435
     m_ClipIn: 0
     m_Asset: {fileID: -1331646205980109578}
     m_Duration: 0.38999998569488525
@@ -2037,7 +1839,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: 0.00000011920928955078125
+    m_BlendOutDuration: 0.00000011920928777442441
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -2064,25 +1866,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -2097,7 +1881,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 5.059999942779541
+    m_Start: 8.059999942779541
     m_ClipIn: 0
     m_Asset: {fileID: -1271883245065990794}
     m_Duration: 0.03999999910593033
@@ -2105,53 +1889,17 @@ MonoBehaviour:
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: 0.00000011920928955078125
+    m_BlendInDuration: 0.00000011920928777442441
     m_BlendOutDuration: 0.00000003725290298461914
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -2166,7 +1914,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 5.099999904632568
+    m_Start: 8.099999904632568
     m_ClipIn: 0
     m_Asset: {fileID: -7087100342119855680}
     m_Duration: 0.6299999952316284
@@ -2178,25 +1926,7 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -2235,7 +1965,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 5.730000019073486
+    m_Start: 8.73000001907349
     m_ClipIn: 0
     m_Asset: {fileID: 3622287332855357807}
     m_Duration: 0.12999999523162842
@@ -2286,7 +2016,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 5.859999656677246
+    m_Start: 8.85999965667725
     m_ClipIn: 0
     m_Asset: {fileID: 520308601477552378}
     m_Duration: 0.05999999865889549
@@ -2337,7 +2067,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: G
   - m_Version: 1
-    m_Start: 5.920000076293945
+    m_Start: 8.920000076293949
     m_ClipIn: 0
     m_Asset: {fileID: -55833161736251614}
     m_Duration: 0.5
@@ -2406,7 +2136,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 6.420000076293945
+    m_Start: 9.420000076293949
     m_ClipIn: 0
     m_Asset: {fileID: 4694128278794283725}
     m_Duration: 0.3400000035762787
@@ -2457,7 +2187,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 6.759999752044678
+    m_Start: 9.759999752044681
     m_ClipIn: 0
     m_Asset: {fileID: 8842218898228814147}
     m_Duration: 0.1599999964237213
@@ -2469,7 +2199,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -2508,7 +2256,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 6.920000076293945
+    m_Start: 9.920000076293952
     m_ClipIn: 0
     m_Asset: {fileID: 2150691697731760927}
     m_Duration: 0.05999999865889549
@@ -2559,7 +2307,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 6.980000019073486
+    m_Start: 9.980000019073493
     m_ClipIn: 0
     m_Asset: {fileID: -7254097554334261007}
     m_Duration: 0.07999999821186066
@@ -2592,7 +2340,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: D
   - m_Version: 1
-    m_Start: 7.059999942779541
+    m_Start: 10.059999942779548
     m_ClipIn: 0
     m_Asset: {fileID: 1527292687388830089}
     m_Duration: 0.12999999523162842
@@ -2643,7 +2391,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 7.190000057220459
+    m_Start: 10.190000057220463
     m_ClipIn: 0
     m_Asset: {fileID: -6865405294802346104}
     m_Duration: 0.14999999105930328
@@ -2694,7 +2442,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: F
   - m_Version: 1
-    m_Start: 7.339999675750732
+    m_Start: 10.339999675750736
     m_ClipIn: 0
     m_Asset: {fileID: 3390713768764859479}
     m_Duration: 0.21000003814697266
@@ -2745,7 +2493,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 7.549999713897705
+    m_Start: 10.549999713897709
     m_ClipIn: 0
     m_Asset: {fileID: 7035348722861977439}
     m_Duration: 0.07000000029802322
@@ -2814,7 +2562,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: F
   - m_Version: 1
-    m_Start: 7.619999885559082
+    m_Start: 10.61999988555909
     m_ClipIn: 0
     m_Asset: {fileID: 8439704167010255483}
     m_Duration: 0.07000000029802322
@@ -2883,7 +2631,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 7.690000057220459
+    m_Start: 10.690000057220466
     m_ClipIn: 0
     m_Asset: {fileID: 1938812928733575446}
     m_Duration: 0.26999998092651367
@@ -2952,7 +2700,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 7.960000038146973
+    m_Start: 10.96000003814698
     m_ClipIn: 0
     m_Asset: {fileID: -8176247989233025031}
     m_Duration: 0.22999998927116394
@@ -3003,7 +2751,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 8.1899995803833
+    m_Start: 11.189999580383308
     m_ClipIn: 0
     m_Asset: {fileID: 2371566357838441533}
     m_Duration: 0.1899999976158142
@@ -3054,7 +2802,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 8.380000114440918
+    m_Start: 11.380000114440925
     m_ClipIn: 0
     m_Asset: {fileID: -7186014780072195304}
     m_Duration: 0.05999999865889549
@@ -3105,7 +2853,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: D
   - m_Version: 1
-    m_Start: 8.4399995803833
+    m_Start: 11.439999580383308
     m_ClipIn: 0
     m_Asset: {fileID: -5962464490851713206}
     m_Duration: 0.07999999821186066
@@ -3138,7 +2886,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 8.519999504089355
+    m_Start: 11.519999504089363
     m_ClipIn: 0
     m_Asset: {fileID: -5298651257296059684}
     m_Duration: 0.07000000029802322
@@ -3189,7 +2937,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 8.59000015258789
+    m_Start: 11.590000152587898
     m_ClipIn: 0
     m_Asset: {fileID: -2651867311023193858}
     m_Duration: 0.07000000029802322
@@ -3240,7 +2988,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: D
   - m_Version: 1
-    m_Start: 8.65999984741211
+    m_Start: 11.659999847412116
     m_ClipIn: 0
     m_Asset: {fileID: -650356110337465233}
     m_Duration: 0.26999998092651367
@@ -3273,7 +3021,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 8.929999351501465
+    m_Start: 11.929999351501472
     m_ClipIn: 0
     m_Asset: {fileID: 7719707655506190261}
     m_Duration: 0.28999999165534973
@@ -3324,7 +3072,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: B
   - m_Version: 1
-    m_Start: 9.220000267028809
+    m_Start: 12.220000267028816
     m_ClipIn: 0
     m_Asset: {fileID: -509486105897670090}
     m_Duration: 0.12999999523162842
@@ -3375,7 +3123,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: C
   - m_Version: 1
-    m_Start: 9.34999942779541
+    m_Start: 12.349999427795417
     m_ClipIn: 0
     m_Asset: {fileID: -2901366223765729283}
     m_Duration: 0.12999999523162842
@@ -3408,7 +3156,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 9.479999423027039
+    m_Start: 12.479999423027046
     m_ClipIn: 0
     m_Asset: {fileID: 6608718258232256835}
     m_Duration: 0.4200005769729618
@@ -3459,7 +3207,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: 12 (NeutralSimple)
   - m_Version: 1
-    m_Start: 2.049999952316284
+    m_Start: 5.049999952316286
     m_ClipIn: 0
     m_Asset: {fileID: -1118261537353815145}
     m_Duration: 0.5199999809265137
@@ -3468,7 +3216,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: -1
+    m_BlendOutDuration: 0
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -3510,16 +3258,16 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: X
   - m_Version: 1
-    m_Start: 10.85
+    m_Start: 13.850000000000009
     m_ClipIn: 0
     m_Asset: {fileID: -192421460306002829}
-    m_Duration: 9.499958038330078
+    m_Duration: 9.49995803833008
     m_TimeScale: 1
     m_ParentTrack: {fileID: -7326607644886578838}
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
-    m_BlendInDuration: -1
-    m_BlendOutDuration: -1
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
     m_MixInCurve:
       serializedVersion: 2
       m_Curve:
@@ -3674,7 +3422,7 @@ MonoBehaviour:
   m_Name: EyePlayableAssetOverride(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
   m_EditorClassIdentifier: 
   overrideTemplate:
-    eyeClosedAmount_override: {x: 2, y: 2}
+    eyeClosedAmount_override: {x: 1, y: 1}
     lookAtPosition_override: {x: -39, y: -19.56, z: 131.7}
     eyeSet_override:
       EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
@@ -3695,24 +3443,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   templateOverride:
     MouthShape: 5
---- !u!114 &-6451663041396663601
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b12d0d6d36666a4a8380e97350818e9, type: 3}
-  m_Name: EyePlayableAssetOverrideDouble
-  m_EditorClassIdentifier: 
-  overrideTemplate:
-    eyeClosedAmount_override: -1
-    lookAtPosition_override: {x: 0, y: 0, z: 0}
-    irisFrame_override: {fileID: 0}
-    CoverFrameCollection_override: {fileID: 0}
-    emblemFrame_override: {fileID: 0}
 --- !u!114 &-5962464490851713206
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -3819,7 +3549,7 @@ MonoBehaviour:
   m_Name: EyePlayableAssetOverride(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
   m_EditorClassIdentifier: 
   overrideTemplate:
-    eyeClosedAmount_override: {x: 1, y: 1}
+    eyeClosedAmount_override: {x: 1, y: 2.56}
     lookAtPosition_override: {x: -0.35, y: 1.87, z: 2.06}
     eyeSet_override:
       EyeCover: {fileID: 0}
@@ -4152,7 +3882,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 2.9148883639524383
+    m_Start: 5.914888363952439
     m_ClipIn: 0
     m_Asset: {fileID: 6669546751959500886}
     m_Duration: 1.3684448263297453
@@ -4161,417 +3891,6 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 1.1599999517202377
-    m_ClipIn: 0
-    m_Asset: {fileID: -8078174633593066662}
-    m_Duration: 0.32333338161309566
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0.14000000059604645
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 2.569999933242798
-    m_ClipIn: 0
-    m_Asset: {fileID: 6110913515170337143}
-    m_Duration: 0.3448884307096405
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: -1
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 4.283333190282184
-    m_ClipIn: 0
-    m_Asset: {fileID: 6056659376627969872}
-    m_Duration: 1.4466668287913027
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: -1
-    m_BlendOutDuration: 0.1800000190734865
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 0.32333338161309566
-    m_ClipIn: 0
-    m_Asset: {fileID: -6933597642590889136}
-    m_Duration: 0.9766665707031885
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: -1
-    m_BlendOutDuration: 0.14000000059604645
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 5.55
-    m_ClipIn: 0
-    m_Asset: {fileID: -8247517695904057521}
-    m_Duration: 1.666666666666667
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0.1800000190734865
-    m_BlendOutDuration: 0.02666672865549735
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 10.0733332713445
-    m_ClipIn: 0
-    m_Asset: {fileID: -4596086074191709166}
-    m_Duration: 15.376669999999999
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0
-    m_BlendOutDuration: -1
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Eye Override (Per-Eye)
-  - m_Version: 1
-    m_Start: 7.189999938011169
-    m_ClipIn: 0
-    m_Asset: {fileID: 1696176855877288197}
-    m_Duration: 2.883333333333333
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 408367255085105950}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0.02666672865549735
     m_BlendOutDuration: 0
     m_MixInCurve:
       serializedVersion: 2
@@ -4614,7 +3933,310 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: Eye Override (Per-Eye)
   - m_Version: 1
-    m_Start: 0
+    m_Start: 4.159999951720238
+    m_ClipIn: 0
+    m_Asset: {fileID: -8078174633593066662}
+    m_Duration: 0.32333338161309566
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0.14000000059604556
+    m_BlendOutDuration: -1
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 5.569999933242798
+    m_ClipIn: 0
+    m_Asset: {fileID: 6110913515170337143}
+    m_Duration: 0.3448884307096405
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: -1
+    m_BlendOutDuration: -1
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 7.283333190282182
+    m_ClipIn: 0
+    m_Asset: {fileID: 6056659376627969872}
+    m_Duration: 1.4466668287913027
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0.18000001907348384
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 3.3233333816130948
+    m_ClipIn: 0
+    m_Asset: {fileID: -6933597642590889136}
+    m_Duration: 0.9766665707031885
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0.14000000059604556
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 8.55
+    m_ClipIn: 0
+    m_Asset: {fileID: -8247517695904057521}
+    m_Duration: 1.666666666666667
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0.18000001907348384
+    m_BlendOutDuration: 0.026666728655495575
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 13.07333327134451
+    m_ClipIn: 0
+    m_Asset: {fileID: -4596086074191709166}
+    m_Duration: 15.376669999999999
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: -1
+    m_BlendOutDuration: -1
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 10.189999938011173
+    m_ClipIn: 0
+    m_Asset: {fileID: 1696176855877288197}
+    m_Duration: 2.883333333333333
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 408367255085105950}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0.026666728655495575
+    m_BlendOutDuration: -1
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Eye Override (Per-Eye)
+  - m_Version: 1
+    m_Start: 3
     m_ClipIn: 0
     m_Asset: {fileID: 734307756915764152}
     m_Duration: 0.32333338161309566
@@ -4623,7 +4245,7 @@ MonoBehaviour:
     m_EaseInDuration: 0
     m_EaseOutDuration: 0
     m_BlendInDuration: -1
-    m_BlendOutDuration: -1
+    m_BlendOutDuration: 0
     m_MixInCurve:
       serializedVersion: 2
       m_Curve: []
@@ -4675,7 +4297,7 @@ MonoBehaviour:
   m_Name: EyePlayableAssetOverride(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
   m_EditorClassIdentifier: 
   overrideTemplate:
-    eyeClosedAmount_override: {x: 5, y: 5}
+    eyeClosedAmount_override: {x: 6, y: 6}
     lookAtPosition_override: {x: 0, y: 0, z: 0}
     eyeSet_override:
       EyeCover: {fileID: 0}
@@ -4696,7 +4318,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   overrideTemplate:
     stateBase: {fileID: 11400000, guid: 33cbed4c279f20042ad59caba17d4219, type: 2}
-    LookAtPositionTemplate: {x: 0.09, y: 1.93, z: 1.34}
+    LookAtPositionTemplate: {x: 0.1, y: 1.93, z: 1.34}
 --- !u!114 &1527292687388830089
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -4745,6 +4367,23 @@ MonoBehaviour:
       EmblemL: {fileID: 0}
       EmblemR: {fileID: 0}
       Iris: {fileID: 0}
+--- !u!114 &1856777273253824135
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16c54ce80964c114da32704b7aaecaa9, type: 3}
+  m_Name: EyePlayableAssetFollowObject
+  m_EditorClassIdentifier: 
+  FollowObject:
+    exposedName: b1bb5c24db84bcf42ac23425223df45b
+    defaultValue: {fileID: 0}
+  overrideTemplate:
+    FollowObject: {fileID: 0}
 --- !u!114 &1938812928733575446
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -4908,7 +4547,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 0
+    m_Start: 3
     m_ClipIn: 0
     m_Asset: {fileID: 6403487003846849421}
     m_Duration: 9.549958038330077

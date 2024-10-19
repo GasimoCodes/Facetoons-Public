@@ -13,6 +13,11 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb
     public class MouthLipSyncClip : MouthPlayableClipBase
     {
 
+        public override ClipCaps clipCaps
+        {
+            get { return ClipCaps.None; }
+        }
+
         public MouthLipSyncPlayableBehaviour templateOverride = new MouthLipSyncPlayableBehaviour();
         public override MouthPlayableBehaviourBase template => templateOverride;
 
