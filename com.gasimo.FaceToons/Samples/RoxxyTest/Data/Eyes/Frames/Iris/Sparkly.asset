@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58a05797961d6e248a10d6753246f0dc, type: 3}
   m_Name: Sparkly
   m_EditorClassIdentifier: 
-  texture: {fileID: 2800000, guid: 33d9b583eceae6d45948aac95c046b01, type: 3}
+  texture: {fileID: 2800000, guid: 553f04dcf67e9d449823bf4defa7b0bc, type: 3}

@@ -1,0 +1,16 @@
+{
+    "name": "Gasimo.FaceToons.MouthAnimator.URP",
+    "rootNamespace": "",
+    "references": [
+        "GUID:01e26d22babaa214d929b879e5f685f3"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14712b1740163954a8a0a36272b065bf, type: 3}
   m_Name: Base
   m_EditorClassIdentifier: 
-  texture: {fileID: 2800000, guid: 82c888cce040323489e02857f16b7dca, type: 3}
+  texture: {fileID: 2800000, guid: aeaad1d36f56f8c4abd0e5af4313b36d, type: 3}
