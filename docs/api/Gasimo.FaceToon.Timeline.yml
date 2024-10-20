@@ -1,0 +1,216 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Timeline
+  commentId: N:Gasimo.FaceToon.Timeline
+  id: Gasimo.FaceToon.Timeline
+  children:
+  - Gasimo.FaceToon.Timeline.CA_EyeTrackAsset
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+  - Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  - Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Timeline
+  nameWithType: Gasimo.FaceToon.Timeline
+  fullName: Gasimo.FaceToon.Timeline
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+references:
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.html
+  name: EyePlayableAssetOverrideDouble
+  nameWithType: EyePlayableAssetOverrideDouble
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.html
+  name: EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  nameWithType: EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+    name: EyePlayableAssetOverrideDouble
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+    name: EyePlayableAssetOverrideDouble
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.html
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.html
+  name: EyePlayableAssetBase
+  nameWithType: EyePlayableAssetBase
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.html
+  name: EyePlayableAssetBase.EyePlayableBehaviourBase
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+- uid: Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour
+  href: Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour.html
+  name: EyePlayableMixerBehaviour
+  nameWithType: EyePlayableMixerBehaviour
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.html
+  name: EyePlayableAssetOverride
+  nameWithType: EyePlayableAssetOverride
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.html
+  name: EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  nameWithType: EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+    name: EyePlayableAssetOverride
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+    name: EyePlayableAssetOverride
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.html
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.html
+  name: EyePlayableAssetStateRandom
+  nameWithType: EyePlayableAssetStateRandom
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.html
+  name: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+    name: EyePlayableAssetStateRandom
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+    name: EyePlayableAssetStateRandomBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+    name: EyePlayableAssetStateRandom
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+    name: EyePlayableAssetStateRandomBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.html
+  name: EyePlayableAssetFollowObject
+  nameWithType: EyePlayableAssetFollowObject
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+- uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  commentId: T:Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  parent: Gasimo.FaceToon.Timeline
+  href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.html
+  name: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  nameWithType: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  fullName: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+    name: EyePlayableAssetFollowObject
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+    name: EyePlayableAssetFollowObject
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideBehaviour
+    href: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.html
+- uid: Gasimo.FaceToon.Timeline.CA_EyeTrackAsset
+  commentId: T:Gasimo.FaceToon.Timeline.CA_EyeTrackAsset
+  href: Gasimo.FaceToon.Timeline.CA_EyeTrackAsset.html
+  name: CA_EyeTrackAsset
+  nameWithType: CA_EyeTrackAsset
+  fullName: Gasimo.FaceToon.Timeline.CA_EyeTrackAsset
+- uid: Gasimo.FaceToon.Timeline
+  commentId: N:Gasimo.FaceToon.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Timeline
+  nameWithType: Gasimo.FaceToon.Timeline
+  fullName: Gasimo.FaceToon.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline
+    name: Timeline
+    href: Gasimo.FaceToon.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Timeline
+    name: Timeline
+    href: Gasimo.FaceToon.Timeline.html

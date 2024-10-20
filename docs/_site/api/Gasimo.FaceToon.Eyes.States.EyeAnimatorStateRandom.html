@@ -1,0 +1,380 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Class EyeAnimatorStateRandom | FaceToons </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Class EyeAnimatorStateRandom | FaceToons ">
+    
+    <meta name="description" content="Drives the eye animator state machine with random eye movements and blinks.">
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="FaceToons">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom">
+
+
+
+  <h1 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom" class="text-break">Class EyeAnimatorStateRandom</h1>
+  <div class="markdown level0 summary"><p>Drives the eye animator state machine with random eye movements and blinks.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+    <div class="level1"><span class="xref">Object</span></div>
+    <div class="level2"><span class="xref">ScriptableObject</span></div>
+    <div class="level3"><a class="xref" href="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html">EyeAnimatorStateBase</a></div>
+    <div class="level4"><span class="xref">EyeAnimatorStateRandom</span></div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="Gasimo.html">Gasimo</a>.<a class="xref" href="Gasimo.FaceToon.html">FaceToon</a>.<a class="xref" href="Gasimo.FaceToon.Eyes.html">Eyes</a>.<a class="xref" href="Gasimo.FaceToon.Eyes.States.html">States</a></h6>
+  <h6><strong>Assembly</strong>: Gasimo.FaceToon.Eyes.dll</h6>
+  <h5 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Serializable]
+[CreateAssetMenu(fileName = &quot;EyeAnimatorStateRandom&quot;, menuName = &quot;Gasimo/Face Toons/States/Eyes/Random&quot;)]
+public class EyeAnimatorStateRandom : EyeAnimatorStateBase</code></pre>
+  </div>
+  <h3 id="fields">Fields
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_blinkIndex.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.blinkIndex%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L32">View Source</a>
+  </span>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_blinkIndex" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.blinkIndex">blinkIndex</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int blinkIndex</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxBlinkTime.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxBlinkTime%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L19">View Source</a>
+  </span>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxBlinkTime" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxBlinkTime">minMaxBlinkTime</h4>
+  <div class="markdown level1 summary"><p>How often the eyes will blink.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 minMaxBlinkTime</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxLookDistanceChange.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxLookDistanceChange%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L27">View Source</a>
+  </span>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxLookDistanceChange" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxLookDistanceChange">minMaxLookDistanceChange</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 minMaxLookDistanceChange</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxLookTime.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxLookTime%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L25">View Source</a>
+  </span>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_minMaxLookTime" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.minMaxLookTime">minMaxLookTime</h4>
+  <div class="markdown level1 summary"><p>How often the eyes will look around.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[SerializeField]
+public Vector2 minMaxLookTime</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+</h3>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateEnter_Gasimo_FaceToon_Eyes_IEyeController_.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L41">View Source</a>
+  </span>
+  <a id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateEnter_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateEnter*"></a>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateEnter_Gasimo_FaceToon_Eyes_IEyeController_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)">OnStateEnter(IEyeController)</h4>
+  <div class="markdown level1 summary"><p>Set eye set</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStateEnter(IEyeController eyeAnimator)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Gasimo.FaceToon.Eyes.IEyeController.html">IEyeController</a></td>
+        <td><span class="parametername">eyeAnimator</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateEnter_Gasimo_FaceToon_Eyes_IEyeController_">EyeAnimatorStateBase.OnStateEnter(IEyeController)</a></div>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateExit_Gasimo_FaceToon_Eyes_IEyeController_.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L50">View Source</a>
+  </span>
+  <a id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateExit_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateExit*"></a>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateExit_Gasimo_FaceToon_Eyes_IEyeController_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)">OnStateExit(IEyeController)</h4>
+  <div class="markdown level1 summary"><p>When the state is exited.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStateExit(IEyeController eyeAnimator)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Gasimo.FaceToon.Eyes.IEyeController.html">IEyeController</a></td>
+        <td><span class="parametername">eyeAnimator</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateExit_Gasimo_FaceToon_Eyes_IEyeController_">EyeAnimatorStateBase.OnStateExit(IEyeController)</a></div>
+  <span class="small pull-right mobile-hide">
+    <span class="divider">|</span>
+    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateUpdate_Gasimo_FaceToon_Eyes_IEyeController_UnityEngine_Vector3_.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController%2CUnityEngine.Vector3)%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">Edit this page</a>
+  </span>
+  <span class="small pull-right mobile-hide">
+    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L54">View Source</a>
+  </span>
+  <a id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateUpdate_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateUpdate*"></a>
+  <h4 id="Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom_OnStateUpdate_Gasimo_FaceToon_Eyes_IEyeController_UnityEngine_Vector3_" data-uid="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController,UnityEngine.Vector3)">OnStateUpdate(IEyeController, Vector3)</h4>
+  <div class="markdown level1 summary"><p>When the state is updated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnStateUpdate(IEyeController eyeAnimator, Vector3 lookAtPosition)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="Gasimo.FaceToon.Eyes.IEyeController.html">IEyeController</a></td>
+        <td><span class="parametername">eyeAnimator</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><span class="parametername">lookAtPosition</span></td>
+        <td><p>Desired LookAt position</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateUpdate_Gasimo_FaceToon_Eyes_IEyeController_UnityEngine_Vector3_">EyeAnimatorStateBase.OnStateUpdate(IEyeController, Vector3)</a></div>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                  <li>
+                    <a href="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToon_Eyes_States_EyeAnimatorStateRandom.md&amp;value=---%0Auid%3A%20Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A" class="contribution-link">Edit this page</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateRandom.cs/#L11" class="contribution-link">View Source</a>
+                  </li>
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      
+      <span>Generated by <strong>DocFX</strong></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Eyes
+  commentId: N:Gasimo.FaceToon.Eyes
+  id: Gasimo.FaceToon.Eyes
+  children:
+  - Gasimo.FaceToon.Eyes.EyeAnimator
+  - Gasimo.FaceToon.Eyes.EyeAnimatorBase
+  - Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+  - Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+  - Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  - Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  - Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  - Gasimo.FaceToon.Eyes.FT_EyeSet
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+  - Gasimo.FaceToon.Eyes.IEyeController
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Eyes
+  nameWithType: Gasimo.FaceToon.Eyes
+  fullName: Gasimo.FaceToon.Eyes
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+references:
+- uid: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection.html
+  name: FT_EyeCoverCollection
+  nameWithType: FT_EyeCoverCollection
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+- uid: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+  href: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame.html
+  name: FT_EyeCoverFrame
+  nameWithType: FT_EyeCoverFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame.html
+  name: FT_EyeIrisFrame
+  nameWithType: FT_EyeIrisFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame.html
+  name: FT_EyeEmblemFrame
+  nameWithType: FT_EyeEmblemFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+- uid: Gasimo.FaceToon.Eyes.IEyeController
+  commentId: T:Gasimo.FaceToon.Eyes.IEyeController
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.IEyeController.html
+  name: IEyeController
+  nameWithType: IEyeController
+  fullName: Gasimo.FaceToon.Eyes.IEyeController
+- uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html
+  name: FT_EyeFrameBase
+  nameWithType: FT_EyeFrameBase
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+- uid: Gasimo.FaceToon.Eyes.EyeAnimator
+  commentId: T:Gasimo.FaceToon.Eyes.EyeAnimator
+  href: Gasimo.FaceToon.Eyes.EyeAnimator.html
+  name: EyeAnimator
+  nameWithType: EyeAnimator
+  fullName: Gasimo.FaceToon.Eyes.EyeAnimator
+- uid: Gasimo.FaceToon.Eyes.EyeAnimatorBase
+  commentId: T:Gasimo.FaceToon.Eyes.EyeAnimatorBase
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.EyeAnimatorBase.html
+  name: EyeAnimatorBase
+  nameWithType: EyeAnimatorBase
+  fullName: Gasimo.FaceToon.Eyes.EyeAnimatorBase
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeSet.html
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeSet.html
+  name: FT_EyeSet.FT_EyeSetAsset
+  nameWithType: FT_EyeSet.FT_EyeSetAsset
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToon.Eyes.FT_EyeSet.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+    name: FT_EyeSetAsset
+    href: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset.html
+  spec.vb:
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToon.Eyes.FT_EyeSet.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+    name: FT_EyeSetAsset
+    href: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset.html
+- uid: Gasimo.FaceToon.Eyes
+  commentId: N:Gasimo.FaceToon.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes
+  nameWithType: Gasimo.FaceToon.Eyes
+  fullName: Gasimo.FaceToon.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html

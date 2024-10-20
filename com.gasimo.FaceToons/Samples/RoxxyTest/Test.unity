@@ -538,13 +538,13 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   Renderer: {fileID: 2026190028}
   materialIndex: 2
-  lookAtPosition: {x: -16.203136, y: -13.475741, z: -12.346346}
+  lookAtPosition: {x: -39, y: -19.56, z: 131.7}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 5, y: 5}
+  eyeClosedAmount: {x: 1, y: 1}
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -592,8 +592,8 @@ Transform:
   m_GameObject: {fileID: 1496523654}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0.1409}
-  m_LocalScale: {x: 0.3, y: 0.3, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.1312}
+  m_LocalScale: {x: 0.29242802, y: 0.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1820054606}
@@ -719,7 +719,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.4971869, z: 0, w: 0.86764354}
+  m_LocalRotation: {x: 0, y: 0.120468065, z: 0, w: 0.9927172}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0

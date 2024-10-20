@@ -1,0 +1,175 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToon.Mouth.Rhubarb
+  id: Gasimo.FaceToon.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour
+  - Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToon.Mouth.Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+references:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb.html
+  name: Rhubarb
+  nameWithType: Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html
+  name: RhubarbKeyframe
+  nameWithType: RhubarbKeyframe
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html
+  name: MouthPlayableClipBase
+  nameWithType: MouthPlayableClipBase
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase.html
+  name: MouthPlayableBehaviourBase
+  nameWithType: MouthPlayableBehaviourBase
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip.html
+  name: MouthCollectionClip
+  nameWithType: MouthCollectionClip
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour.html
+  name: MouthCollectionBehaviour
+  nameWithType: MouthCollectionBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip.html
+  name: MouthLipSyncClip
+  nameWithType: MouthLipSyncClip
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour.html
+  name: MouthLipSyncPlayableBehaviour
+  nameWithType: MouthLipSyncPlayableBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip.html
+  name: MouthShapeClip
+  nameWithType: MouthShapeClip
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour.html
+  name: MouthShapePlayableBehaviour
+  nameWithType: MouthShapePlayableBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour.html
+  name: MouthPlayabeMixerBehaviour
+  nameWithType: MouthPlayabeMixerBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack.html
+  name: MouthPlayableTrack
+  nameWithType: MouthPlayableTrack
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.html
+  name: MouthShapeExtClip
+  nameWithType: MouthShapeExtClip
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour.html
+  name: MouthShapExtendedePlayableBehaviour
+  nameWithType: MouthShapExtendedePlayableBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.html
+  name: RhubarbData
+  nameWithType: RhubarbData
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToon.Mouth.Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html

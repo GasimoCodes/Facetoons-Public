@@ -1,0 +1,65 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Editor
+  commentId: N:Gasimo.FaceToon.Editor
+  id: Gasimo.FaceToon.Editor
+  children:
+  - Gasimo.FaceToon.Editor.EyePlayableClipEditor
+  - Gasimo.FaceToon.Editor.FT_FrameCollectionEditor
+  - Gasimo.FaceToon.Editor.FT_FrameEditor
+  - Gasimo.FaceToon.Editor.LipSyncTrackEditor
+  - Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor
+  - Gasimo.FaceToon.Editor.MouthLipSyncClipEditor
+  - Gasimo.FaceToon.Editor.MouthPlayableClipEditor
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Editor
+  nameWithType: Gasimo.FaceToon.Editor
+  fullName: Gasimo.FaceToon.Editor
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Editor
+references:
+- uid: Gasimo.FaceToon.Editor.EyePlayableClipEditor
+  commentId: T:Gasimo.FaceToon.Editor.EyePlayableClipEditor
+  href: Gasimo.FaceToon.Editor.EyePlayableClipEditor.html
+  name: EyePlayableClipEditor
+  nameWithType: EyePlayableClipEditor
+  fullName: Gasimo.FaceToon.Editor.EyePlayableClipEditor
+- uid: Gasimo.FaceToon.Editor.MouthPlayableClipEditor
+  commentId: T:Gasimo.FaceToon.Editor.MouthPlayableClipEditor
+  href: Gasimo.FaceToon.Editor.MouthPlayableClipEditor.html
+  name: MouthPlayableClipEditor
+  nameWithType: MouthPlayableClipEditor
+  fullName: Gasimo.FaceToon.Editor.MouthPlayableClipEditor
+- uid: Gasimo.FaceToon.Editor.FT_FrameEditor
+  commentId: T:Gasimo.FaceToon.Editor.FT_FrameEditor
+  href: Gasimo.FaceToon.Editor.FT_FrameEditor.html
+  name: FT_FrameEditor
+  nameWithType: FT_FrameEditor
+  fullName: Gasimo.FaceToon.Editor.FT_FrameEditor
+- uid: Gasimo.FaceToon.Editor.MouthLipSyncClipEditor
+  commentId: T:Gasimo.FaceToon.Editor.MouthLipSyncClipEditor
+  href: Gasimo.FaceToon.Editor.MouthLipSyncClipEditor.html
+  name: MouthLipSyncClipEditor
+  nameWithType: MouthLipSyncClipEditor
+  fullName: Gasimo.FaceToon.Editor.MouthLipSyncClipEditor
+- uid: Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor
+  commentId: T:Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor
+  href: Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor.html
+  name: MouthLipSyncAssetEditor
+  nameWithType: MouthLipSyncAssetEditor
+  fullName: Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor
+- uid: Gasimo.FaceToon.Editor.FT_FrameCollectionEditor
+  commentId: T:Gasimo.FaceToon.Editor.FT_FrameCollectionEditor
+  href: Gasimo.FaceToon.Editor.FT_FrameCollectionEditor.html
+  name: FT_FrameCollectionEditor
+  nameWithType: FT_FrameCollectionEditor
+  fullName: Gasimo.FaceToon.Editor.FT_FrameCollectionEditor
+- uid: Gasimo.FaceToon.Editor.LipSyncTrackEditor
+  commentId: T:Gasimo.FaceToon.Editor.LipSyncTrackEditor
+  href: Gasimo.FaceToon.Editor.LipSyncTrackEditor.html
+  name: LipSyncTrackEditor
+  nameWithType: LipSyncTrackEditor
+  fullName: Gasimo.FaceToon.Editor.LipSyncTrackEditor

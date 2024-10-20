@@ -1,8 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
-using static UnityEngine.GraphicsBuffer;
 
 namespace Gasimo.FaceToon
 {
@@ -10,6 +6,7 @@ namespace Gasimo.FaceToon
     /// <summary>
     /// Base class for the frame ScriptableObject. Contains a method for getting the texture.
     /// </summary>
+    [System.Serializable]
     public abstract class FT_FrameBase : ScriptableObject
     {
         /// <summary>

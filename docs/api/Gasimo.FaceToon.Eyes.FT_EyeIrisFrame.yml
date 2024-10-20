@@ -1,0 +1,200 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  id: FT_EyeIrisFrame
+  parent: Gasimo.FaceToon.Eyes
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: FT_EyeIrisFrame
+  nameWithType: FT_EyeIrisFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeIrisFrame.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_EyeIrisFrame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeIrisFrame.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  summary: Contains the texture for the eye iris. This layer is rendered on below the <xref href="Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame" data-throw-if-not-resolved="false"></xref> and <xref href="Gasimo.FaceToon.Eyes.FT_EyeCoverFrame" data-throw-if-not-resolved="false"></xref>
+  example: []
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "Eye Iris", menuName = "Gasimo/Face Toons/Frames/Eye Iris")]
+
+      public class FT_EyeIrisFrame : FT_EyeFrameBase
+    content.vb: >-
+      <CreateAssetMenu(fileName:="Eye Iris", menuName:="Gasimo/Face Toons/Frames/Eye Iris")>
+
+      Public Class FT_EyeIrisFrame Inherits FT_EyeFrameBase
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - Gasimo.FaceToon.FT_FrameBase
+  - Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  inheritedMembers:
+  - Gasimo.FaceToon.Eyes.FT_EyeFrameBase.texture
+  - Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: Eye Iris
+    - name: menuName
+      type: System.String
+      value: Gasimo/Face Toons/Frames/Eye Iris
+references:
+- uid: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame.html
+  name: FT_EyeEmblemFrame
+  nameWithType: FT_EyeEmblemFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+  href: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame.html
+  name: FT_EyeCoverFrame
+  nameWithType: FT_EyeCoverFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+- uid: Gasimo.FaceToon.Eyes
+  commentId: N:Gasimo.FaceToon.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes
+  nameWithType: Gasimo.FaceToon.Eyes
+  fullName: Gasimo.FaceToon.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: Gasimo.FaceToon.FT_FrameBase
+  commentId: T:Gasimo.FaceToon.FT_FrameBase
+  parent: Gasimo.FaceToon
+  href: Gasimo.FaceToon.FT_FrameBase.html
+  name: FT_FrameBase
+  nameWithType: FT_FrameBase
+  fullName: Gasimo.FaceToon.FT_FrameBase
+- uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html
+  name: FT_EyeFrameBase
+  nameWithType: FT_EyeFrameBase
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+- uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.texture
+  commentId: F:Gasimo.FaceToon.Eyes.FT_EyeFrameBase.texture
+  parent: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html#Gasimo_FaceToon_Eyes_FT_EyeFrameBase_texture
+  name: texture
+  nameWithType: FT_EyeFrameBase.texture
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.texture
+- uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures
+  commentId: M:Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures
+  parent: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+  href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html#Gasimo_FaceToon_Eyes_FT_EyeFrameBase_GetTextures
+  name: GetTextures()
+  nameWithType: FT_EyeFrameBase.GetTextures()
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures()
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures
+    name: GetTextures
+    href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html#Gasimo_FaceToon_Eyes_FT_EyeFrameBase_GetTextures
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.GetTextures
+    name: GetTextures
+    href: Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html#Gasimo_FaceToon_Eyes_FT_EyeFrameBase_GetTextures
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToon
+  commentId: N:Gasimo.FaceToon
+  href: Gasimo.html
+  name: Gasimo.FaceToon
+  nameWithType: Gasimo.FaceToon
+  fullName: Gasimo.FaceToon
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html

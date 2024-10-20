@@ -1,29 +1,155 @@
 ### YamlMime:TableOfContent
 items:
-- uid: Gasimo.Interacta
-  name: Gasimo.Interacta
+- uid: Gasimo.FaceToon
+  name: Gasimo.FaceToon
   items:
-  - uid: Gasimo.Interacta.IInteractableBase`1
-    name: IInteractableBase<T>
-  - uid: Gasimo.Interacta.IPositionOverride
-    name: IPositionOverride
-  - uid: Gasimo.Interacta.InteractaCore`1
-    name: InteractaCore<T>
-  - uid: Gasimo.Interacta.InteractaUICore`1
-    name: InteractaUICore<T>
-- uid: Gasimo.Interacta.Samples
-  name: Gasimo.Interacta.Samples
+  - uid: Gasimo.FaceToon.EditorReadOnlyAttribute
+    name: EditorReadOnlyAttribute
+  - uid: Gasimo.FaceToon.FT_FrameBase
+    name: FT_FrameBase
+  - uid: Gasimo.FaceToon.FT_FrameCollectionBase
+    name: FT_FrameCollectionBase
+  - uid: Gasimo.FaceToon.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase<T>
+  - uid: Gasimo.FaceToon.FT_FrameMouth
+    name: FT_FrameMouth
+- uid: Gasimo.FaceToon.Editor
+  name: Gasimo.FaceToon.Editor
   items:
-  - uid: Gasimo.Interacta.Samples.IInteractable
-    name: IInteractable
-  - uid: Gasimo.Interacta.Samples.InteractEvent
-    name: InteractEvent
-  - uid: Gasimo.Interacta.Samples.InteractLight
-    name: InteractLight
-  - uid: Gasimo.Interacta.Samples.InteractaSamplePlayer
-    name: InteractaSamplePlayer
-  - uid: Gasimo.Interacta.Samples.InteractaUI
-    name: InteractaUI
-  - uid: Gasimo.Interacta.Samples.SampleUseButtonEvent
-    name: SampleUseButtonEvent
+  - uid: Gasimo.FaceToon.Editor.EyePlayableClipEditor
+    name: EyePlayableClipEditor
+  - uid: Gasimo.FaceToon.Editor.FT_FrameCollectionEditor
+    name: FT_FrameCollectionEditor
+  - uid: Gasimo.FaceToon.Editor.FT_FrameEditor
+    name: FT_FrameEditor
+  - uid: Gasimo.FaceToon.Editor.LipSyncTrackEditor
+    name: LipSyncTrackEditor
+  - uid: Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor
+    name: MouthLipSyncAssetEditor
+  - uid: Gasimo.FaceToon.Editor.MouthLipSyncClipEditor
+    name: MouthLipSyncClipEditor
+  - uid: Gasimo.FaceToon.Editor.MouthPlayableClipEditor
+    name: MouthPlayableClipEditor
+- uid: Gasimo.FaceToon.Eyes
+  name: Gasimo.FaceToon.Eyes
+  items:
+  - uid: Gasimo.FaceToon.Eyes.EyeAnimator
+    name: EyeAnimator
+  - uid: Gasimo.FaceToon.Eyes.EyeAnimatorBase
+    name: EyeAnimatorBase
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+    name: FT_EyeCoverCollection
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
+    name: FT_EyeCoverFrame
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+    name: FT_EyeEmblemFrame
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeFrameBase
+    name: FT_EyeFrameBase
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+    name: FT_EyeIrisFrame
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+    name: FT_EyeSet
+  - uid: Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset
+    name: FT_EyeSet.FT_EyeSetAsset
+  - uid: Gasimo.FaceToon.Eyes.IEyeController
+    name: IEyeController
+- uid: Gasimo.FaceToon.Eyes.States
+  name: Gasimo.FaceToon.Eyes.States
+  items:
+  - uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+    name: EyeAnimatorStateBase
+  - uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+    name: EyeAnimatorStateRandom
+- uid: Gasimo.FaceToon.Mouth
+  name: Gasimo.FaceToon.Mouth
+  items:
+  - uid: Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
+    name: FT_FrameMouthCollection
+  - uid: Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+  - uid: Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+    name: FT_FrameMouthMACollection
+  - uid: Gasimo.FaceToon.Mouth.IMouthRenderer
+    name: IMouthRenderer
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+    name: MouthAnimatorBase
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase<T>
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorDouble
+    name: MouthAnimatorDouble
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorSingle
+    name: MouthAnimatorSingle
+  - uid: Gasimo.FaceToon.Mouth.MouthDecalRenderer
+    name: MouthDecalRenderer
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  items:
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour
+    name: MouthCollectionBehaviour
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip
+    name: MouthCollectionClip
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip
+    name: MouthLipSyncClip
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour
+    name: MouthLipSyncPlayableBehaviour
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour
+    name: MouthPlayabeMixerBehaviour
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+    name: MouthPlayableBehaviourBase
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+    name: MouthPlayableClipBase
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack
+    name: MouthPlayableTrack
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+    name: MouthShapExtendedePlayableBehaviour
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip
+    name: MouthShapeClip
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+    name: MouthShapeExtClip
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour
+    name: MouthShapePlayableBehaviour
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb
+    name: Rhubarb
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+    name: RhubarbData
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+    name: RhubarbKeyframe
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+    name: RhubarbMouthShapes
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.Editor
+  name: Gasimo.FaceToon.Mouth.Rhubarb.Editor
+  items:
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbEditorProcess
+    name: RhubarbEditorProcess
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbFTSettings
+    name: RhubarbFTSettings
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbTimelineWindow
+    name: RhubarbTimelineWindow
+- uid: Gasimo.FaceToon.Timeline
+  name: Gasimo.FaceToon.Timeline
+  items:
+  - uid: Gasimo.FaceToon.Timeline.CA_EyeTrackAsset
+    name: CA_EyeTrackAsset
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableAssetBase.EyePlayableBehaviourBase
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject
+    name: EyePlayableAssetFollowObject
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride
+    name: EyePlayableAssetOverride
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble
+    name: EyePlayableAssetOverrideDouble
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+    name: EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom
+    name: EyePlayableAssetStateRandom
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+    name: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  - uid: Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour
+    name: EyePlayableMixerBehaviour
 memberLayout: SamePage

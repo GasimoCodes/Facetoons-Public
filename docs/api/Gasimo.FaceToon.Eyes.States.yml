@@ -1,0 +1,69 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Eyes.States
+  commentId: N:Gasimo.FaceToon.Eyes.States
+  id: Gasimo.FaceToon.Eyes.States
+  children:
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Eyes.States
+  nameWithType: Gasimo.FaceToon.Eyes.States
+  fullName: Gasimo.FaceToon.Eyes.States
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+references:
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+  commentId: T:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+  href: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.html
+  name: EyeAnimatorStateRandom
+  nameWithType: EyeAnimatorStateRandom
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  commentId: T:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  parent: Gasimo.FaceToon.Eyes.States
+  href: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html
+  name: EyeAnimatorStateBase
+  nameWithType: EyeAnimatorStateBase
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+- uid: Gasimo.FaceToon.Eyes.States
+  commentId: N:Gasimo.FaceToon.Eyes.States
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes.States
+  nameWithType: Gasimo.FaceToon.Eyes.States
+  fullName: Gasimo.FaceToon.Eyes.States
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.States
+    name: States
+    href: Gasimo.FaceToon.Eyes.States.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.States
+    name: States
+    href: Gasimo.FaceToon.Eyes.States.html

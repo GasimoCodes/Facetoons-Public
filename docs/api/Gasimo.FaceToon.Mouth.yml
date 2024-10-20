@@ -1,0 +1,132 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth
+  commentId: N:Gasimo.FaceToon.Mouth
+  id: Gasimo.FaceToon.Mouth
+  children:
+  - Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
+  - Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+  - Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+  - Gasimo.FaceToon.Mouth.IMouthRenderer
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+  - Gasimo.FaceToon.Mouth.MouthAnimatorDouble
+  - Gasimo.FaceToon.Mouth.MouthAnimatorSingle
+  - Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon.Mouth
+  nameWithType: Gasimo.FaceToon.Mouth
+  fullName: Gasimo.FaceToon.Mouth
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+references:
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorSingle
+  commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorSingle
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorSingle.html
+  name: MouthAnimatorSingle
+  nameWithType: MouthAnimatorSingle
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorSingle
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  parent: Gasimo.FaceToon.Mouth
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorBase.html
+  name: MouthAnimatorBase
+  nameWithType: MouthAnimatorBase
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+  commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorBase-1.html
+  name: MouthAnimatorBase<T>
+  nameWithType: MouthAnimatorBase<T>
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase<T>
+  nameWithType.vb: MouthAnimatorBase(Of T)
+  fullName.vb: Gasimo.FaceToon.Mouth.MouthAnimatorBase(Of T)
+  name.vb: MouthAnimatorBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToon.Mouth.MouthAnimatorBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToon.Mouth.MouthAnimatorBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  commentId: T:Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  href: Gasimo.FaceToon.Mouth.MouthDecalRenderer.html
+  name: MouthDecalRenderer
+  nameWithType: MouthDecalRenderer
+  fullName: Gasimo.FaceToon.Mouth.MouthDecalRenderer
+- uid: Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
+  commentId: T:Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
+  parent: Gasimo.FaceToon.Mouth
+  href: Gasimo.FaceToon.Mouth.FT_FrameMouthCollection.html
+  name: FT_FrameMouthCollection
+  nameWithType: FT_FrameMouthCollection
+  fullName: Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
+- uid: Gasimo.FaceToon.Mouth.IMouthRenderer
+  commentId: T:Gasimo.FaceToon.Mouth.IMouthRenderer
+  parent: Gasimo.FaceToon.Mouth
+  href: Gasimo.FaceToon.Mouth.IMouthRenderer.html
+  name: IMouthRenderer
+  nameWithType: IMouthRenderer
+  fullName: Gasimo.FaceToon.Mouth.IMouthRenderer
+- uid: Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+  commentId: T:Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+  href: Gasimo.FaceToon.Mouth.FT_FrameMouthMA.html
+  name: FT_FrameMouthMA
+  nameWithType: FT_FrameMouthMA
+  fullName: Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorDouble
+  commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorDouble
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorDouble.html
+  name: MouthAnimatorDouble
+  nameWithType: MouthAnimatorDouble
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorDouble
+- uid: Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+  commentId: T:Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+  parent: Gasimo.FaceToon.Mouth
+  href: Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection.html
+  name: FT_FrameMouthMACollection
+  nameWithType: FT_FrameMouthMACollection
+  fullName: Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+- uid: Gasimo.FaceToon.Mouth
+  commentId: N:Gasimo.FaceToon.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth
+  nameWithType: Gasimo.FaceToon.Mouth
+  fullName: Gasimo.FaceToon.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
