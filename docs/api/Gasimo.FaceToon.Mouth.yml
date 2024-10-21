@@ -13,6 +13,7 @@ items:
   - Gasimo.FaceToon.Mouth.MouthAnimatorDouble
   - Gasimo.FaceToon.Mouth.MouthAnimatorSingle
   - Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  - Gasimo.FaceToon.Mouth.MouthMaterialRenderer
   langs:
   - csharp
   - vb
@@ -61,12 +62,6 @@ references:
   - name: " "
   - name: T
   - name: )
-- uid: Gasimo.FaceToon.Mouth.MouthDecalRenderer
-  commentId: T:Gasimo.FaceToon.Mouth.MouthDecalRenderer
-  href: Gasimo.FaceToon.Mouth.MouthDecalRenderer.html
-  name: MouthDecalRenderer
-  nameWithType: MouthDecalRenderer
-  fullName: Gasimo.FaceToon.Mouth.MouthDecalRenderer
 - uid: Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
   commentId: T:Gasimo.FaceToon.Mouth.FT_FrameMouthCollection
   parent: Gasimo.FaceToon.Mouth
@@ -87,6 +82,12 @@ references:
   name: FT_FrameMouthMA
   nameWithType: FT_FrameMouthMA
   fullName: Gasimo.FaceToon.Mouth.FT_FrameMouthMA
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+  commentId: T:Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+  href: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html
+  name: MouthMaterialRenderer
+  nameWithType: MouthMaterialRenderer
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer
 - uid: Gasimo.FaceToon.Mouth.MouthAnimatorDouble
   commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorDouble
   href: Gasimo.FaceToon.Mouth.MouthAnimatorDouble.html
@@ -100,6 +101,12 @@ references:
   name: FT_FrameMouthMACollection
   nameWithType: FT_FrameMouthMACollection
   fullName: Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection
+- uid: Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  commentId: T:Gasimo.FaceToon.Mouth.MouthDecalRenderer
+  href: Gasimo.FaceToon.Mouth.MouthDecalRenderer.html
+  name: MouthDecalRenderer
+  nameWithType: MouthDecalRenderer
+  fullName: Gasimo.FaceToon.Mouth.MouthDecalRenderer
 - uid: Gasimo.FaceToon.Mouth
   commentId: N:Gasimo.FaceToon.Mouth
   href: Gasimo.html

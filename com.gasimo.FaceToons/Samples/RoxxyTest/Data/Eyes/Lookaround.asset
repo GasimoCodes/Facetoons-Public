@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 535b89a3dacf92141a0ec1c31a72cb96, type: 3}
   m_Name: Lookaround
   m_EditorClassIdentifier: 
-  minMaxBlinkTime: {x: 5, y: 12}
+  minMaxBlinkTime: {x: 2, y: 4}
   minMaxLookTime: {x: 2, y: 5}
   minMaxLookDistanceChange: {x: -1, y: 1}
   eyeSet:
@@ -20,4 +20,4 @@ MonoBehaviour:
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  blinkIndex: 4
+  blinkIndex: 6

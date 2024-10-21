@@ -1,8 +1,9 @@
 {
     "name": "Gasimo.FaceToons.MouthAnimator.URP",
-    "rootNamespace": "",
+    "rootNamespace": "Gasimo.FaceToons.MouthAnimator.URP",
     "references": [
-        "GUID:01e26d22babaa214d929b879e5f685f3"
+        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "GUID:cf32164daf1aff5498daff5c2044aa84"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
@@ -10,7 +11,15 @@
     "overrideReferences": false,
     "precompiledReferences": [],
     "autoReferenced": true,
-    "defineConstraints": [],
-    "versionDefines": [],
+    "defineConstraints": [
+        "FT_URP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "16.0",
+            "define": "FT_URP"
+        }
+    ],
     "noEngineReferences": false
 }

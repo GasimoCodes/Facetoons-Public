@@ -1181,6 +1181,57 @@ references:
   isSpec: "True"
   fullName: Gasimo.FaceToon.Mouth.MouthDecalRenderer.SetIndex
   nameWithType: MouthDecalRenderer.SetIndex
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+  name: MouthMaterialRenderer
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html
+  commentId: T:Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+  nameWithType: MouthMaterialRenderer
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection(UnityEngine.Texture2DArray)
+  name: SetCollection(Texture2DArray)
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetCollection_UnityEngine_Texture2DArray_
+  commentId: M:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection(UnityEngine.Texture2DArray)
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection(UnityEngine.Texture2DArray)
+  nameWithType: MouthMaterialRenderer.SetCollection(Texture2DArray)
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection*
+  name: SetCollection
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetCollection_
+  commentId: Overload:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection
+  isSpec: "True"
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetCollection
+  nameWithType: MouthMaterialRenderer.SetCollection
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped(System.Boolean)
+  name: SetFlipped(bool)
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetFlipped_System_Boolean_
+  commentId: M:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped(System.Boolean)
+  name.vb: SetFlipped(Boolean)
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped(bool)
+  fullName.vb: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped(Boolean)
+  nameWithType: MouthMaterialRenderer.SetFlipped(bool)
+  nameWithType.vb: MouthMaterialRenderer.SetFlipped(Boolean)
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped*
+  name: SetFlipped
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetFlipped_
+  commentId: Overload:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped
+  isSpec: "True"
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetFlipped
+  nameWithType: MouthMaterialRenderer.SetFlipped
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex(System.Int32)
+  name: SetIndex(int)
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetIndex_System_Int32_
+  commentId: M:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex(System.Int32)
+  name.vb: SetIndex(Integer)
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex(int)
+  fullName.vb: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex(Integer)
+  nameWithType: MouthMaterialRenderer.SetIndex(int)
+  nameWithType.vb: MouthMaterialRenderer.SetIndex(Integer)
+- uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex*
+  name: SetIndex
+  href: api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html#Gasimo_FaceToon_Mouth_MouthMaterialRenderer_SetIndex_
+  commentId: Overload:Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex
+  isSpec: "True"
+  fullName: Gasimo.FaceToon.Mouth.MouthMaterialRenderer.SetIndex
+  nameWithType: MouthMaterialRenderer.SetIndex
 - uid: Gasimo.FaceToon.Mouth.Rhubarb
   name: Gasimo.FaceToon.Mouth.Rhubarb
   href: api/Gasimo.FaceToon.Mouth.Rhubarb.html

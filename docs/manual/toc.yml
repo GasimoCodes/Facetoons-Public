@@ -1,12 +1,8 @@
 items:
-- name: Getting Started
-  href: gettingstarted.md
-- name: Integrating Interacta with your Framework
-  href: advancedsetup.md
-  items:
-  - name: Customizing UI
-    href: customui.md
-- name: Troubleshooting
-  href: troubleshoot.md
+- href: GettingStarted/index.md
+  name: Getting Started
+- href: CreatingAssets/index.md
+  name: Creating Assets
+- href: troubleshoot.md
 
   

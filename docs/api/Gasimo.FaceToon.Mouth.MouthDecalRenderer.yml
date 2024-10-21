@@ -17,14 +17,14 @@ items:
   type: Class
   source:
     remote:
-      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
       branch: master
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: MouthDecalRenderer
-    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
     startLine: 9
   assemblies:
-  - Gasimo.FaceToon.Mouth
+  - Gasimo.FaceToons.MouthAnimator.URP
   namespace: Gasimo.FaceToon.Mouth
   summary: Version of <xref href="Gasimo.FaceToon.Mouth.IMouthRenderer" data-throw-if-not-resolved="false"></xref> that uses a <xref href="UnityEngine.Rendering.Universal.DecalProjector" data-throw-if-not-resolved="false"></xref> to render the mouth. Used by <xref href="Gasimo.FaceToon.Mouth.MouthAnimatorBase" data-throw-if-not-resolved="false"></xref>.
   example: []
@@ -58,14 +58,14 @@ items:
   type: Method
   source:
     remote:
-      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
       branch: master
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: SetFlipped
-    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
     startLine: 15
   assemblies:
-  - Gasimo.FaceToon.Mouth
+  - Gasimo.FaceToons.MouthAnimator.URP
   namespace: Gasimo.FaceToon.Mouth
   summary: Set the mouth to be flipped or not.
   remarks: Used for characters that have view-angle dependent mouth sprites or similar such as <xref href="Gasimo.FaceToon.Mouth.MouthAnimatorDouble" data-throw-if-not-resolved="false"></xref>.
@@ -96,14 +96,14 @@ items:
   type: Method
   source:
     remote:
-      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
       branch: master
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: SetIndex
-    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
     startLine: 32
   assemblies:
-  - Gasimo.FaceToon.Mouth
+  - Gasimo.FaceToons.MouthAnimator.URP
   namespace: Gasimo.FaceToon.Mouth
   summary: Selects the **texture** to be displayed on this renderer from the <xref href="UnityEngine.Texture2DArray" data-throw-if-not-resolved="false"></xref> collection and applies it.
   example: []
@@ -133,14 +133,14 @@ items:
   type: Method
   source:
     remote:
-      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
       branch: master
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: SetCollection
-    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthDecalRenderer.cs
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
     startLine: 37
   assemblies:
-  - Gasimo.FaceToon.Mouth
+  - Gasimo.FaceToons.MouthAnimator.URP
   namespace: Gasimo.FaceToon.Mouth
   summary: Set the mouth collection to be used on this renderer.
   example: []

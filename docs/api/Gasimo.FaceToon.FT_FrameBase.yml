@@ -20,15 +20,21 @@ items:
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: FT_FrameBase
     path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
-    startLine: 12
+    startLine: 8
   assemblies:
   - Gasimo.FaceToon
   namespace: Gasimo.FaceToon
   summary: Base class for the frame ScriptableObject. Contains a method for getting the texture.
   example: []
   syntax:
-    content: 'public abstract class FT_FrameBase : ScriptableObject'
-    content.vb: Public MustInherit Class FT_FrameBase Inherits ScriptableObject
+    content: >-
+      [Serializable]
+
+      public abstract class FT_FrameBase : ScriptableObject
+    content.vb: >-
+      <Serializable>
+
+      Public MustInherit Class FT_FrameBase Inherits ScriptableObject
   inheritance:
   - System.Object
   - UnityEngine.Object
@@ -37,6 +43,10 @@ items:
   - Gasimo.FaceToon.Eyes.FT_EyeCoverFrame
   - Gasimo.FaceToon.Eyes.FT_EyeFrameBase
   - Gasimo.FaceToon.FT_FrameMouth
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
 - uid: Gasimo.FaceToon.FT_FrameBase.GetTextures
   commentId: M:Gasimo.FaceToon.FT_FrameBase.GetTextures
   id: GetTextures
@@ -55,7 +65,7 @@ items:
       repo: https://github.com/GasimoCodes/Face-Toons.git
     id: GetTextures
     path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
-    startLine: 18
+    startLine: 15
   assemblies:
   - Gasimo.FaceToon
   namespace: Gasimo.FaceToon

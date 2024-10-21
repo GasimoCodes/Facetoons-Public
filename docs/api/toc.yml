@@ -81,6 +81,8 @@ items:
     name: MouthAnimatorSingle
   - uid: Gasimo.FaceToon.Mouth.MouthDecalRenderer
     name: MouthDecalRenderer
+  - uid: Gasimo.FaceToon.Mouth.MouthMaterialRenderer
+    name: MouthMaterialRenderer
 - uid: Gasimo.FaceToon.Mouth.Rhubarb
   name: Gasimo.FaceToon.Mouth.Rhubarb
   items:

@@ -1,2 +1,2 @@
 
-{"items":[{"name":"Getting Started","href":"gettingstarted.html","topicHref":"gettingstarted.html"},{"name":"Integrating Interacta with your Framework","href":"advancedsetup.html","topicHref":"advancedsetup.html","items":[{"name":"Customizing UI","href":"customui.html","topicHref":"customui.html"}]},{"name":"Troubleshooting","href":"troubleshoot.html","topicHref":"troubleshoot.html"}],"pdf":false}
+{"items":[{"name":"Getting Started","href":"GettingStarted/index.html","topicHref":"GettingStarted/index.html"},{"name":"Creating Assets","href":"CreatingAssets/index.html","topicHref":"CreatingAssets/index.html"},{"name":"Troubleshooting","href":"troubleshoot.html","topicHref":"troubleshoot.html"}],"pdf":false}

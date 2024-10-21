@@ -372,6 +372,16 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbEditorProcess.yml",
       "output": {
         ".html": {
@@ -745,70 +755,10 @@
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/Property 1=Default.svg",
-      "output": {
-        "resource": {
-          "relative_path": "images/Property 1=Default.svg"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
-      "source_relative_path": "images/Screens/Import.png",
-      "output": {
-        "resource": {
-          "relative_path": "images/Screens/Import.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
-      "source_relative_path": "images/Screens/Interacta.png",
-      "output": {
-        "resource": {
-          "relative_path": "images/Screens/Interacta.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
-      "source_relative_path": "images/Screens/Scene.png",
-      "output": {
-        "resource": {
-          "relative_path": "images/Screens/Scene.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
-      "source_relative_path": "images/Screens/UI.png",
-      "output": {
-        "resource": {
-          "relative_path": "images/Screens/UI.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
       "source_relative_path": "images/logo.png",
       "output": {
         "resource": {
           "relative_path": "images/logo.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
-      "source_relative_path": "images/logo.svg",
-      "output": {
-        "resource": {
-          "relative_path": "images/logo.svg"
         }
       },
       "version": ""
@@ -825,30 +775,40 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/advancedsetup.md",
+      "source_relative_path": "manual/CreatingAssets/index.md",
       "output": {
         ".html": {
-          "relative_path": "manual/advancedsetup.html"
+          "relative_path": "manual/CreatingAssets/index.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/customui.md",
+      "source_relative_path": "manual/CreatingAssets/modelcreation.md",
       "output": {
         ".html": {
-          "relative_path": "manual/customui.html"
+          "relative_path": "manual/CreatingAssets/modelcreation.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/gettingstarted.md",
+      "source_relative_path": "manual/CreatingAssets/texturecreation.md",
       "output": {
         ".html": {
-          "relative_path": "manual/gettingstarted.html"
+          "relative_path": "manual/CreatingAssets/texturecreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/GettingStarted/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/GettingStarted/index.html"
         }
       },
       "version": ""
