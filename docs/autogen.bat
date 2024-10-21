@@ -1,3 +1,3 @@
-DocFxTocGenerator -d .\docs -vsi
+DocFxTocGenerator -d .\manual -vs
 docfx build --serve
 pause

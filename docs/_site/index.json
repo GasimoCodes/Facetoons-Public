@@ -369,23 +369,23 @@
     "title": "Welcome to Face Toons docs! | FaceToons",
     "keywords": "Welcome to Face Toons docs! FaceToons provides easy to use tools & shaders to animate both simple and advanced sprite-based stylized faces. Demo | Documentation | Asset Store | Issue Tracker Features Eye Shader Eye Animation Tools Mouth Rendering Mouth Animation Tools"
   },
-  "manual/CreatingAssets/index.html": {
-    "href": "manual/CreatingAssets/index.html",
+  "manual/Creating Assets/index.html": {
+    "href": "manual/Creating Assets/index.html",
     "title": "Quick Setup with Demo Scene | FaceToons",
     "keywords": "Quick Setup with Demo Scene While Interacta is designed for use with custom player controllers, we provide a ready-to-use sample scene and implementation code tailored for the StarterAssets FPS Kit. This demo showcases Interacta's features and serves as a guide for integrating Interacta into your own workflow or as a foundation for new First Person Projects. For a comprehensive guide on integrating Interacta with third-party assets, please refer to \"Integrating Interacta for your Framework\". Importing the sample: Open the Package Manager in Unity Navigate to Interacta > Samples > FPS Demo Import the sample The Playground demo is now imported to your Assets/Samples/Interacta/.../FPS Demo/"
   },
-  "manual/CreatingAssets/modelcreation.html": {
-    "href": "manual/CreatingAssets/modelcreation.html",
+  "manual/Creating Assets/modelcreation.html": {
+    "href": "manual/Creating Assets/modelcreation.html",
     "title": "Authoring the Model | FaceToons",
     "keywords": "Authoring the Model Create the right eye: Start by creating a smooth surface for the right eye, avoiding deformations. Ensure the UVs are properly set. Create the left eye: Mirror the right eye to create the left eye. FaceToons assumes that the left eye's UVs are identical but mirrored compared to the right eye. Vertex coloring: Paint the left eye's surface with a red vertex color channel value of 1. This tells FaceToons to unflip the iris and eye texture UVs for the left eye."
   },
-  "manual/CreatingAssets/texturecreation.html": {
-    "href": "manual/CreatingAssets/texturecreation.html",
+  "manual/Creating Assets/texturecreation.html": {
+    "href": "manual/Creating Assets/texturecreation.html",
     "title": "Authoring Textures | FaceToons",
     "keywords": "Authoring Textures The standard FaceToon eye rig consists of three main layers: Iris (Inner Eye): The iris is the inner part of the eye. It can be as simple as a center dot with transparency (in which case, the background uses a solid color defined in the shader) or a full eye (in which case, the background uses the color from the texture). Emblem (Eye Surroundings): This layer contains the skin and other features surrounding the eye. It overlays the iris and should leave transparent areas where the eye (color and iris) needs to remain visible. Cover (Eyelids & Accessories): The cover layer is rendered on top of everything. It is primarily used for eyelids and accessories (like glasses), ensuring they stay visible above the eyes at all times. Reusability: If you plan to reuse eyelids or accessories across multiple characters, consider storing them as separate textures, atlases, sheets, or geometry. This reduces the number of unique EyeCover textures required, though this is less of a concern if each character has its own set. Recommended Practices: Dilation, Alpha Channels, and Image Editors Some vector and image editors (e.g., Toon Boom Harmony, Illustrator, Photoshop) save alpha channels undilated, which may cause issues in games. Compressing or mipmapping these textures can introduce unwanted artifacts, such as tiny white seams near the texture edges where alpha is close to zero. Problem These white seams become visible in the eye shader due to the way textures are handled in games, not a limitation of the FaceToons shader itself. While the shader provides an alpha cutoff property to mitigate the issue, it can result in jagged edges or pixelation. Solution To prevent this, allow the texture color to dilate (expand) into fully transparent areas. This eliminates white outlines and ensures smooth transitions between iris, emblem, and cover layers. Tools like Substance Painter perform this dilation automatically. However, some programs do not. The solution varies by software, but tools are available to mass-dilate textures automatically. To-Do Add detailed guides and workflows for working with alpha channels and solving these issues across different programs."
   },
-  "manual/GettingStarted/index.html": {
-    "href": "manual/GettingStarted/index.html",
+  "manual/Getting Started/index.html": {
+    "href": "manual/Getting Started/index.html",
     "title": "Quick Overview of | FaceToons",
     "keywords": "Quick Overview of While Interacta is designed for use with custom player controllers, we provide a ready-to-use sample scene and implementation code tailored for the StarterAssets FPS Kit. This demo showcases Interacta's features and serves as a guide for integrating Interacta into your own workflow or as a foundation for new First Person Projects. For a comprehensive guide on integrating Interacta with third-party assets, please refer to \"Integrating Interacta for your Framework\". Importing the sample: Open the Package Manager in Unity Navigate to Interacta > Samples > FPS Demo Import the sample The Playground demo is now imported to your Assets/Samples/Interacta/.../FPS Demo/"
   },

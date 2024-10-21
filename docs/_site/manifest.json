@@ -775,40 +775,40 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/CreatingAssets/index.md",
+      "source_relative_path": "manual/Creating Assets/index.md",
       "output": {
         ".html": {
-          "relative_path": "manual/CreatingAssets/index.html"
+          "relative_path": "manual/Creating Assets/index.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/CreatingAssets/modelcreation.md",
+      "source_relative_path": "manual/Creating Assets/modelcreation.md",
       "output": {
         ".html": {
-          "relative_path": "manual/CreatingAssets/modelcreation.html"
+          "relative_path": "manual/Creating Assets/modelcreation.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/CreatingAssets/texturecreation.md",
+      "source_relative_path": "manual/Creating Assets/texturecreation.md",
       "output": {
         ".html": {
-          "relative_path": "manual/CreatingAssets/texturecreation.html"
+          "relative_path": "manual/Creating Assets/texturecreation.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/GettingStarted/index.md",
+      "source_relative_path": "manual/Getting Started/index.md",
       "output": {
         ".html": {
-          "relative_path": "manual/GettingStarted/index.html"
+          "relative_path": "manual/Getting Started/index.html"
         }
       },
       "version": ""

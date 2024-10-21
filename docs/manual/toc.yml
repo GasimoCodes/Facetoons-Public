@@ -1,8 +1,18 @@
+# This is an automatically generated file
 items:
-- href: GettingStarted/index.md
-  name: Getting Started
-- href: CreatingAssets/index.md
-  name: Creating Assets
-- href: troubleshoot.md
-
-  
+- name: Getting Started
+  href: Getting Started/index.md
+  items:
+  - name: Getting Started
+    href: Getting Started/index.md
+- name: Creating Assets
+  href: Creating Assets/index.md
+  items:
+  - name: Creating Assets
+    href: Creating Assets/index.md
+  - name: Authoring Textures
+    href: Creating Assets/texturecreation.md
+  - name: Authoring the Model
+    href: Creating Assets/modelcreation.md
+- name: Troubleshooting
+  href: troubleshoot.md
