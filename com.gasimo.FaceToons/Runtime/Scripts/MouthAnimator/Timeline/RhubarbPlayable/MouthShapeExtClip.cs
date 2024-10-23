@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -9,6 +10,7 @@ using UnityEngine.UIElements;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
+    [DisplayName("Mouth Clip/Shape Extended Clip")]
     public class MouthShapeExtClip : MouthPlayableClipBase
     {
 

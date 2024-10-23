@@ -755,6 +755,26 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/DiagramLayering.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/DiagramLayering.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/DiagramPadding.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/DiagramPadding.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/logo.png",
       "output": {
         "resource": {
@@ -799,6 +819,16 @@
       "output": {
         ".html": {
           "relative_path": "manual/Creating Assets/texturecreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Getting Started/concepts.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Getting Started/concepts.html"
         }
       },
       "version": ""

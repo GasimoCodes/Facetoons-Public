@@ -3,6 +3,7 @@ using Gasimo.FaceToon.Eyes.States;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
@@ -10,7 +11,7 @@ using UnityEngine.Timeline;
 
 namespace Gasimo.FaceToon.Timeline
 {
-    [TrackColor(0.7f, 0.5f, 0.8f)]
+    [DisplayName("Eye State Machine/State Machine Clip")]
     public class EyePlayableAssetStateRandom : EyePlayableAssetBase
     {
 

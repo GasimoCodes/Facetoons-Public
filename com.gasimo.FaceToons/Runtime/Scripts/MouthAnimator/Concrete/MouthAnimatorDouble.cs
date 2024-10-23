@@ -27,6 +27,8 @@ namespace Gasimo.FaceToon.Mouth
         public float maxYContribution = 0.25f;
         public float frontMouthMaxAngle = 5;
 
+        [ReadOnly]
+        [SerializeField]
         private IMouthRenderer target;
         private float angleY;
 

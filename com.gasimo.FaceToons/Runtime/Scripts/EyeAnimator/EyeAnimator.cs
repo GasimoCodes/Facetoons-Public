@@ -106,7 +106,8 @@ namespace Gasimo.FaceToon.Eyes
         const float maxEyeRotation = 0.4f;
 
 
-        [EditorReadOnly]
+        [ReadOnly]
+        [SerializeField]
         private Material eyeMaterial;
 
 

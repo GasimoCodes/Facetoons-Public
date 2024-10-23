@@ -1,9 +1,11 @@
 ﻿using System;
 using UnityEngine;
 using Gasimo.FaceToon.Mouth;
+using System.ComponentModel;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
+    [DisplayName("Mouth Clip/Collection Clip")]
     public class MouthCollectionClip : MouthPlayableClipBase
     {
 

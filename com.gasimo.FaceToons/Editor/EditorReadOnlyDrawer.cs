@@ -1,10 +1,51 @@
-using UnityEngine;
-using UnityEditor;
 using Gasimo.FaceToon;
+using UnityEditor;
+using UnityEngine;
 
+namespace Gasimo.FaceToon.Editor
+{
+    [CustomPropertyDrawer(typeof(ReadOnlyAttribute))]
+    public class ReadOnlyDrawer : PropertyDrawer
+    {
 
-#if UNITY_EDITOR
+        public override float GetPropertyHeight(SerializedProperty property, GUIContent label)
+        {
+            return EditorGUI.GetPropertyHeight(property, label, true);
+        }
 
-#endif
+        public override void OnGUI(Rect position, SerializedProperty property, GUIContent label)
+        {
+            using (var scope = new EditorGUI.DisabledGroupScope(true))
+            {
+                EditorGUI.PropertyField(position, property, label, true);
+            }
+        }
 
+    }
 
+    [CustomPropertyDrawer(typeof(BeginReadOnlyGroupAttribute))]
+    public class BeginReadOnlyGroupDrawer : DecoratorDrawer
+    {
+
+        public override float GetHeight() { return 0; }
+
+        public override void OnGUI(Rect position)
+        {
+            EditorGUI.BeginDisabledGroup(true);
+        }
+
+    }
+
+    [CustomPropertyDrawer(typeof(EndReadOnlyGroupAttribute))]
+    public class EndReadOnlyGroupDrawer : DecoratorDrawer
+    {
+
+        public override float GetHeight() { return 0; }
+
+        public override void OnGUI(Rect position)
+        {
+            EditorGUI.EndDisabledGroup();
+        }
+
+    }
+}

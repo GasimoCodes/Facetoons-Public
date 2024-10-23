@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
@@ -9,8 +10,8 @@ namespace Gasimo.FaceToon.Timeline
     [TrackColor(0.2f, 0.5f, 0.5f)]
     [TrackClipType(typeof(EyePlayableAssetBase))]
     [TrackBindingType(typeof(FaceToon.Eyes.EyeAnimatorBase))]
-    
-    public class CA_EyeTrackAsset : TrackAsset, ILayerable
+    [DisplayName("FaceToons/Eye Track")]
+    public class EyeTrackAsset : TrackAsset, ILayerable
     {
         public Playable CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount)
         {

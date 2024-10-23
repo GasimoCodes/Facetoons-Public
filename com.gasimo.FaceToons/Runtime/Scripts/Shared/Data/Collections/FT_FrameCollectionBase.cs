@@ -157,7 +157,7 @@ namespace Gasimo.FaceToon
 
 
 #endif
-        [EditorReadOnly]
+        [ReadOnly]
         [SerializeField]
         [Tooltip("Texture array containing all the frames in the collection. Read-only. Please use the custom inspector to regenerate this field.")]
         protected Texture2DArray bakedArray;
@@ -218,6 +218,8 @@ namespace Gasimo.FaceToon
 
             foreach (var frame in this.frames)
             {
+                if(frame == null) continue;
+
                 frames.Add(frame.GetTextures()[0]);
             }
 

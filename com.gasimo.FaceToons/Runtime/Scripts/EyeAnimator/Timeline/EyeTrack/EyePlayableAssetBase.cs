@@ -24,6 +24,8 @@ namespace Gasimo.FaceToon.Timeline
 
             protected IEyeController binding;
 
+            
+
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {
 
@@ -91,7 +93,7 @@ namespace Gasimo.FaceToon.Timeline
             if (!trackBinding)
                 return;
 
-            Debug.Log($"Resetting eye track values: {defaultEyeCoverIndex}");
+            // Debug.Log($"Resetting eye track values: {defaultEyeCoverIndex}");
 
             IEyeController controller = trackBinding;
 

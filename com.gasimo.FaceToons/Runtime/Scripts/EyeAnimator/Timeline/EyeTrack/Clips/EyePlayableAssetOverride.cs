@@ -1,6 +1,7 @@
 using Gasimo.FaceToon.Eyes;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
@@ -8,6 +9,7 @@ using UnityEngine.Timeline;
 
 namespace Gasimo.FaceToon.Timeline
 {
+    [DisplayName("Eye Override/Per-Eye Clip")]
     public class EyePlayableAssetOverride : EyePlayableAssetBase
     {
         public override string TrackName => "Eye Override (Per-Eye)";

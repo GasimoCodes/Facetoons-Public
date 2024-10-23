@@ -538,13 +538,14 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   Renderer: {fileID: 2026190028}
   materialIndex: 2
-  lookAtPosition: {x: -39, y: -19.56, z: 131.7}
+  lookAtPosition: {x: 0, y: 2.04, z: 1.87}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
-    EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 1, y: 1}
+    EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    Iris: {fileID: 11400000, guid: b58b68263692fd44f85b0b4b6f31906a, type: 2}
+  eyeClosedAmount: {x: 3, y: 3}
+  eyeMaterial: {fileID: 2100000, guid: 6cb32c91265d5cc4099b3782dbe8ac12, type: 2}
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -554,7 +555,7 @@ Transform:
   m_GameObject: {fileID: 758918245}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0061, y: 0.232, z: 0.2183}
+  m_LocalPosition: {x: -0.006, y: 0.293, z: 0.218}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -615,8 +616,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: -1, y: 1}
-  m_UVBias: {x: 1, y: 0}
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
   m_DecalLayerMask: 1
   m_ScaleMode: 1
   m_Offset: {x: 0, y: 0, z: 0.08}
@@ -669,8 +670,6 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: -7905709356488369543, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
     value: {fileID: 758918246}
-  - key: {fileID: -5894873982675885998, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
-    value: {fileID: 1820054607}
   - key: {fileID: 5654336122237351695, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
     value: {fileID: 300748713}
   - key: {fileID: -7326607644886578838, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
@@ -719,7 +718,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.120468065, z: 0, w: 0.9927172}
+  m_LocalRotation: {x: 0, y: 0.0026799901, z: 0, w: 0.9999964}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0

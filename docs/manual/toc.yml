@@ -5,6 +5,8 @@ items:
   items:
   - name: Getting Started
     href: Getting Started/index.md
+  - name: Basic Concepts
+    href: Getting Started/concepts.md
 - name: Creating Assets
   href: Creating Assets/index.md
   items:

@@ -92,21 +92,18 @@ The cover layer is rendered on top of everything. It is primarily used for eyeli
 <p><strong>Reusability</strong>: If you plan to reuse eyelids or accessories across multiple characters, consider storing them as separate textures, atlases, sheets, or geometry. This reduces the number of unique EyeCover textures required, though this is less of a concern if each character has its own set.</p>
 </li>
 </ol>
-<h3 id="recommended-practices-dilation-alpha-channels-and-image-editors">Recommended Practices: Dilation, Alpha Channels, and Image Editors</h3>
+<p><img src="../../images/DiagramLayering.png" alt="Diagram"></p>
+<h3 id="recommended-practices-dilation--edge-padding">Recommended Practices: Dilation / edge padding</h3>
 <p>Some vector and image editors (e.g., Toon Boom Harmony, Illustrator, Photoshop) save alpha channels undilated, which may cause issues in games. Compressing or mipmapping these textures can introduce unwanted artifacts, such as tiny white seams near the texture edges where alpha is close to zero.</p>
+<p><img src="../../images/DiagramPadding.png" alt="Texture Padding"></p>
 <h4 id="problem">Problem</h4>
 <ul>
 <li>These white seams become visible in the eye shader due to the way textures are handled in games, not a limitation of the FaceToons shader itself.</li>
-<li>While the shader provides an alpha cutoff property to mitigate the issue, it can result in jagged edges or pixelation.</li>
 </ul>
 <h4 id="solution">Solution</h4>
 <ul>
-<li>To prevent this, allow the texture color to dilate (expand) into fully transparent areas. This eliminates white outlines and ensures smooth transitions between iris, emblem, and cover layers.</li>
+<li>To prevent this, allow the texture color to dilate (expand) into transparent areas. This eliminates white outlines and ensures smooth transitions between iris, emblem, and cover layers.</li>
 <li>Tools like Substance Painter perform this dilation automatically. However, some programs do not. The solution varies by software, but tools are available to mass-dilate textures automatically.</li>
-</ul>
-<h3 id="to-do">To-Do</h3>
-<ul>
-<li>Add detailed guides and workflows for working with alpha channels and solving these issues across different programs.</li>
 </ul>
 
 </article>

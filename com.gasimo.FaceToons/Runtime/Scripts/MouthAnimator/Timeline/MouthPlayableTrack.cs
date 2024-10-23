@@ -2,13 +2,14 @@ using Gasimo.FaceToon.Mouth.Rhubarb;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
 using UnityEngine;
+using System.ComponentModel;
 
 namespace Gasimo.FaceToon.Mouth.Rhubarb
 {
     [TrackColor(0.2f, 0.5f, 0.8f)]
     [TrackClipType(typeof(MouthPlayableClipBase))]
     [TrackBindingType(typeof(MouthAnimatorBase))]
-    
+    [DisplayName("FaceToons/Mouth Track")]
     public class MouthPlayableTrack : TrackAsset, ILayerable
     {
         public Playable CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount)
