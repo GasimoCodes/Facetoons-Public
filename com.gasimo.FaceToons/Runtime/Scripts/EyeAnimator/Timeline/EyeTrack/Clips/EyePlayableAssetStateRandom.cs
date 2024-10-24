@@ -31,7 +31,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
                 {
                     if (stateBase == null)
                     {
-                        return "<color=gray>No State";
+                        return "<color=gray>No State</color>";
                     }
                     else
                     {
