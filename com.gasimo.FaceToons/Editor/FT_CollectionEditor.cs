@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine.UIElements;
 using UnityEditor.UIElements;
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
     [CustomEditor(typeof(FT_FrameCollectionBase), true)]
     public class FT_FrameCollectionEditor : UnityEditor.Editor

@@ -5,11 +5,11 @@ using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
 
-namespace Gasimo.FaceToon.Timeline
+namespace Gasimo.FaceToons.Eyes.Timeline
 {
     [TrackColor(0.2f, 0.5f, 0.5f)]
     [TrackClipType(typeof(EyePlayableAssetBase))]
-    [TrackBindingType(typeof(FaceToon.Eyes.EyeAnimatorBase))]
+    [TrackBindingType(typeof(FaceToons.Eyes.EyeAnimatorBase))]
     [DisplayName("FaceToons/Eye Track")]
     public class EyeTrackAsset : TrackAsset, ILayerable
     {

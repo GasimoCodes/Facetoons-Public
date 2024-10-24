@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes
+namespace Gasimo.FaceToons.Eyes
 {
     /// <summary>
     /// Base class for Eye Animators. Implement this class to create a custom eye animator.

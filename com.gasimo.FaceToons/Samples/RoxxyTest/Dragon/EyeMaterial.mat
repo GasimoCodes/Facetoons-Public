@@ -62,7 +62,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EyeCover:
-        m_Texture: {fileID: 4606118244290507735, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
+        m_Texture: {fileID: 1005803791788901288, guid: 594cd9642e08c324084bb43022735b9c, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EyeCover_L:
@@ -74,7 +74,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _IrisTex:
-        m_Texture: {fileID: 2800000, guid: c81f162322ccfe14d91275947756a2b7, type: 3}
+        m_Texture: {fileID: 2800000, guid: 2b6f779d1490a7d4ab07e6f3eed8bd37, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -82,11 +82,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_L:
-        m_Texture: {fileID: 2800000, guid: aeaad1d36f56f8c4abd0e5af4313b36d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 4bfb5d6318fd2b54784efda5c6438b38, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture_R:
-        m_Texture: {fileID: 2800000, guid: aeaad1d36f56f8c4abd0e5af4313b36d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 4bfb5d6318fd2b54784efda5c6438b38, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -146,20 +146,23 @@ Material:
     - _EnvironmentReflections: 1
     - _EyeCoverIndexL: 1
     - _EyeCoverIndexR: 1
-    - _EyeEmission: 0.92
-    - _EyeSeparation: 0
+    - _EyeEmission: 2.02
+    - _EyeSeparation: 0.1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _IrisDepth: 45.35
-    - _IrisRotation: 0
+    - _InnerSmoothness: 0
+    - _IrisDepth: 68.1
+    - _IrisRotation: -0.36
+    - _Iris_Depth: 40
+    - _Iris_Rotation: 0
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.5
+    - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _Specular_Offset: 0.87
@@ -171,11 +174,13 @@ Material:
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color_Skin: {r: 0.945098, g: 0.945098, b: 0.945098, a: 1}
+    - _ColorSkin: {r: 1, g: 1, b: 1, a: 1}
+    - _Color_Skin: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Eye_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EyeColor: {r: 0.9245283, g: 0.8634647, b: 0.065414704, a: 1}
+    - _Eye_Color: {r: 0.3295123, g: 0.8396226, b: 0.20198467, a: 1}
     - _Lineart_Color: {r: 0.5, g: 0.058962256, b: 0.058962256, a: 1}
-    - _LookDir: {r: -0.17693096, g: -0.066499464, b: 0, a: 0}
+    - _LookDir: {r: 0.054300714, g: 0.043537434, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

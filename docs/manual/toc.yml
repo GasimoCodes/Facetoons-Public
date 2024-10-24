@@ -7,11 +7,19 @@ items:
     href: Getting Started/index.md
   - name: Basic Concepts
     href: Getting Started/concepts.md
-- name: Creating Assets
-  href: Creating Assets/index.md
+- name: Eyes
+  href: Eyes/eyeanimator.md
   items:
-  - name: Creating Assets
-    href: Creating Assets/index.md
+  - name: Eye Animator
+    href: Eyes/eyeanimator.md
+  - name: Eye Shader
+    href: Eyes/eyeshader.md
+  - name: Eye State Machine Component
+    href: Eyes/eyestatemachine.md
+- name: Mouth
+- name: Creating Assets
+  href: Creating Assets/texturecreation.md
+  items:
   - name: Authoring Textures
     href: Creating Assets/texturecreation.md
   - name: Authoring the Model

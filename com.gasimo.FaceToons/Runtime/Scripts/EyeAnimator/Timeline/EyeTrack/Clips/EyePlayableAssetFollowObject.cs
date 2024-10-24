@@ -1,4 +1,4 @@
-using Gasimo.FaceToon.Eyes;
+using Gasimo.FaceToons.Eyes;
 using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -7,7 +7,7 @@ using UnityEngine.Playables;
 using UnityEngine.Timeline;
 
 
-namespace Gasimo.FaceToon.Timeline
+namespace Gasimo.FaceToons.Eyes.Timeline
 {
     [DisplayName("Eye LookAt/Follow Object Clip")]
     public class EyePlayableAssetFollowObject : EyePlayableAssetBase

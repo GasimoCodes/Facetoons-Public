@@ -1,10 +1,10 @@
-using Gasimo.FaceToon.Mouth.Rhubarb;
+using Gasimo.FaceToons.Mouth.Timeline;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
 using UnityEngine;
 using System.ComponentModel;
 
-namespace Gasimo.FaceToon.Mouth.Rhubarb
+namespace Gasimo.FaceToons.Mouth.Timeline
 {
     [TrackColor(0.2f, 0.5f, 0.8f)]
     [TrackClipType(typeof(MouthPlayableClipBase))]

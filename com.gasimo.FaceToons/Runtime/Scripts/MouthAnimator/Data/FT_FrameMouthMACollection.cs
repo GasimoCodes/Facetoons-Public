@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Collection of multi-angle mouth frames.

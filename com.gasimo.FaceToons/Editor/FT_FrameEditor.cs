@@ -2,10 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-using Gasimo.FaceToon;
+using Gasimo.FaceToons;
 using System.Threading;
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
 
     [CustomEditor(typeof(FT_FrameBase), true)]

@@ -3,8 +3,9 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using UnityEngine;
+using Gasimo.FaceToons.Mouth.Rhubarb;
 
-namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
+namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
     /// <summary>
     /// Editor process which launches the Rhubarb executable and parses the output.

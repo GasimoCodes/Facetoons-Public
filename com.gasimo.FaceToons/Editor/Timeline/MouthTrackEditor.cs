@@ -4,9 +4,9 @@ using UnityEditor.Timeline;
 using UnityEngine.Playables;
 using System.Collections.Generic;
 using UnityEditor;
-using Gasimo.FaceToon.Mouth.Rhubarb;
+using Gasimo.FaceToons.Mouth.Timeline;
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
 
     [CustomTimelineEditor(typeof(MouthPlayableTrack))]

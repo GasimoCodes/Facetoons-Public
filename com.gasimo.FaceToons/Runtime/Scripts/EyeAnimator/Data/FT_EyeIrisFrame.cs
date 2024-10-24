@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes
+namespace Gasimo.FaceToons.Eyes
 {
     /// <summary>
     /// Contains the texture for the eye iris. This layer is rendered on below the <see cref="FT_EyeEmblemFrame"/> and <see cref="FT_EyeCoverFrame"/>

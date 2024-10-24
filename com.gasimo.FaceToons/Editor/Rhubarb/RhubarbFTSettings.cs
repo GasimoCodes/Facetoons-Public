@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using UnityEditorInternal;
 using System.Runtime.CompilerServices;
 
-namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
+namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
     /// <summary>
     /// Editor settings for Rhubarb Lip Sync, contains paths to Rhubarb executable.

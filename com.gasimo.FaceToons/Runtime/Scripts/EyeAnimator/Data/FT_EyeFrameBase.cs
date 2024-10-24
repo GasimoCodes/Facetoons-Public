@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes
+namespace Gasimo.FaceToons.Eyes
 {
     /// <summary>
     /// Base class for eye frames. Contains one texture.

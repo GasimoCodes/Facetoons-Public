@@ -3,7 +3,7 @@ using System.Threading.Tasks;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
-namespace Gasimo.FaceToon.Eyes.States
+namespace Gasimo.FaceToons.Eyes.States
 {
     /// <summary>
     /// Drives the eye animator state machine with random eye movements and blinks.

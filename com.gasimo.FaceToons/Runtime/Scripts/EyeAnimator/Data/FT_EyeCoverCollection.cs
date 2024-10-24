@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes
+namespace Gasimo.FaceToons.Eyes
 {
     /// <summary>
     /// Asset which contains the texture for the eye cover (eyelid/accessories) and are rendered on top of <see cref="FT_EyeIrisFrame"/> and <see cref="FT_EyeEmblemFrame"/>

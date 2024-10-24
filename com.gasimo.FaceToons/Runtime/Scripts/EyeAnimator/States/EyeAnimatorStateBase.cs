@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes.States
+namespace Gasimo.FaceToons.Eyes.States
 {
     /// <summary>
     /// Drives the eye animator state machine. Implement this to create new Eye Animator States to be used by either the timeline or 

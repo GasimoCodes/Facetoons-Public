@@ -1,7 +1,6 @@
-using Gasimo.FaceToon.Mouth.Rhubarb;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Base class for mouth animators. Contains methods to set the sprite index and the mouth collection.

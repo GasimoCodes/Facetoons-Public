@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon
+namespace Gasimo.FaceToons
 {
 
     /// <summary>

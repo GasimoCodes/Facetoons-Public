@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     public class MouthMaterialRenderer : MonoBehaviour, IMouthRenderer
     {

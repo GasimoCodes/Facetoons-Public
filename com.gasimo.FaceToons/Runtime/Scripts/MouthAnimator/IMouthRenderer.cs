@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Interface for mouth renderers. Defines common methods for applying mouth textures. Used by <see cref="MouthAnimatorBase"/>.

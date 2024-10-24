@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
-using Gasimo.FaceToon.Eyes;
+using Gasimo.FaceToons.Eyes;
 
-namespace Gasimo.FaceToon.Timeline
+namespace Gasimo.FaceToons.Eyes.Timeline
 {
     public abstract class EyePlayableAssetBase : PlayableAsset
     {

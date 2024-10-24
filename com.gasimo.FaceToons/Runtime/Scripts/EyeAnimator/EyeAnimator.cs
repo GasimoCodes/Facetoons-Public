@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Eyes
+namespace Gasimo.FaceToons.Eyes
 {
     /// <summary>
     /// Full implementation of the EyeAnimatorBase for use with the FaceToon Shader and Unity Materials.
@@ -113,6 +113,7 @@ namespace Gasimo.FaceToon.Eyes
 
         private void OnValidate()
         {
+            UpdateMaterial();
             ForceUpdate();
         }
 
@@ -159,7 +160,6 @@ namespace Gasimo.FaceToon.Eyes
 
         public override void ForceUpdate()
         {
-            UpdateMaterial();
             Update();
         }
 
@@ -168,6 +168,7 @@ namespace Gasimo.FaceToon.Eyes
             Update();
             Gizmos.color = Color.red;
             Gizmos.DrawLine(EyeObjectReference.position, lookAtPosition);
+            UpdateMaterial();
         }
         private void OnDrawGizmos()
         {

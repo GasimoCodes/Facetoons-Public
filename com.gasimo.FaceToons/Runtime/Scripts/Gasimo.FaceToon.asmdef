@@ -1,6 +1,6 @@
 {
-    "name": "Gasimo.FaceToon",
-    "rootNamespace": "Gasimo.CharacterAnimator",
+    "name": "Gasimo.FaceToons",
+    "rootNamespace": "Gasimo.FaceToons",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],

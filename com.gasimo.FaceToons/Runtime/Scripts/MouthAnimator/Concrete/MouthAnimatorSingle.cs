@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Basic mouth animator that uses a single texture frame variants for mouth expressions.

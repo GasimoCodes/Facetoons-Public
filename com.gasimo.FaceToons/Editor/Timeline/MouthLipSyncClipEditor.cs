@@ -2,13 +2,13 @@ using UnityEditor;
 using UnityEditor.Timeline;
 using UnityEngine;
 using UnityEngine.Timeline;
-using Gasimo.FaceToon.Mouth.Rhubarb;
+using Gasimo.FaceToons.Mouth.Timeline;
 using UnityEngine.UIElements;
 using UnityEditor.UIElements;
-using Gasimo.FaceToon.Mouth.Rhubarb.Editor;
+using Gasimo.FaceToons.Mouth.Timeline.Editor;
 using System.Collections.Generic;
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
     /// <summary>
     /// Custom Editor for the Timeline clip. Takes care of replacing the clip name and assigning duration property.

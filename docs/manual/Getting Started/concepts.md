@@ -29,5 +29,9 @@ A frame represents a single pose for a particular layer, along with any associat
 ### Collection
 A collection groups frames of the same type by expression (angry blinks, mouth shapes for whispering...). Since these frames are frequently switched, they are optimized by baking them into a single TextureArray.
 
+![Diagram](../../images/DiagramLayering.png)
+
 ### Set
 A set is a preset containing a combination of frames and collections for a particular mood. For example, an eye set might include frames for constructing the left and right eyes, along with a collection for blinks.
+
+![EyeSet](../../images/EyeSetSample.png)

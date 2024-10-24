@@ -1,11 +1,11 @@
 using UnityEngine;
-using Gasimo.FaceToon.Mouth;
+using Gasimo.FaceToons.Mouth;
 
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon
+namespace Gasimo.FaceToons
 {
     /// <summary>
     /// Display a field as read-only in the inspector.

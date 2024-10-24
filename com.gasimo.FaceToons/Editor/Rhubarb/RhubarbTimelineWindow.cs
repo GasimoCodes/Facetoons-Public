@@ -3,9 +3,10 @@ using UnityEditor;
 using UnityEngine.Timeline;
 using UnityEngine;
 using UnityEngine.Playables;
-using Gasimo.FaceToon.Mouth.Rhubarb;
+using Gasimo.FaceToons.Mouth.Timeline;
+using Gasimo.FaceToons.Mouth.Rhubarb;
 
-namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
+namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
     /// <summary>
     /// Window to setup the Rhubarb lipsync generation.
@@ -186,8 +187,8 @@ namespace Gasimo.FaceToon.Mouth.Rhubarb.Editor
 
                 Debug.Log("Phoneme: " + keyframe.phoneme);
 
-                clip.start = _originalClip.start + Rhubarb.FrameToTime(keyframe.frame);
-                clip.duration = Rhubarb.FrameToTime(nextKeyframe.frame - keyframe.frame);
+                clip.start = _originalClip.start + Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(keyframe.frame);
+                clip.duration = Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(nextKeyframe.frame - keyframe.frame);
                 ((MouthShapeClip)clip.asset).templateOverride.MouthShape = keyframe.phoneme;
             }
 

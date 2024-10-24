@@ -1,5 +1,5 @@
-using Gasimo.FaceToon.Eyes;
-using Gasimo.FaceToon.Eyes.States;
+using Gasimo.FaceToons.Eyes;
+using Gasimo.FaceToons.Eyes.States;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -9,7 +9,7 @@ using UnityEngine.Playables;
 using UnityEngine.Timeline;
 
 
-namespace Gasimo.FaceToon.Timeline
+namespace Gasimo.FaceToons.Eyes.Timeline
 {
     [DisplayName("Eye State Machine/State Machine Clip")]
     public class EyePlayableAssetStateRandom : EyePlayableAssetBase

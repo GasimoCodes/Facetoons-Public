@@ -775,6 +775,126 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/EyeAnimatorReference.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeAnimatorReference.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeSetSample.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeSetSample.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeStateMachine.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeStateMachine.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Face Toons.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Face Toons.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/FaceToons.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FaceToons.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/depth.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/depth.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/innercolor.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/innercolor.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/inneremission.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/inneremission.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/iris.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/iris.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/rotation.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/rotation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/separation.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/separation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ToonShaderRef.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ToonShaderRef.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/logo.png",
       "output": {
         "resource": {
@@ -795,16 +915,6 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/Creating Assets/index.md",
-      "output": {
-        ".html": {
-          "relative_path": "manual/Creating Assets/index.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
       "source_relative_path": "manual/Creating Assets/modelcreation.md",
       "output": {
         ".html": {
@@ -819,6 +929,36 @@
       "output": {
         ".html": {
           "relative_path": "manual/Creating Assets/texturecreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyeanimator.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyeanimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyeshader.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyeshader.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyestatemachine.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyestatemachine.html"
         }
       },
       "version": ""

@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Version of <see cref="IMouthRenderer"/> that uses a <see cref="DecalProjector"/> to render the mouth. Used by <see cref="MouthAnimatorBase"/>.

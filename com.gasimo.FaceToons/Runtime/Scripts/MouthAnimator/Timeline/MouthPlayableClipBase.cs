@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
 
-namespace Gasimo.FaceToon.Mouth.Rhubarb
+namespace Gasimo.FaceToons.Mouth.Timeline
 {
     [Serializable]
     public abstract class MouthPlayableClipBase : PlayableAsset, ITimelineClipAsset

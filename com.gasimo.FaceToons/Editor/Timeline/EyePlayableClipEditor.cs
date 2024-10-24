@@ -1,5 +1,5 @@
-using Gasimo.FaceToon.Eyes;
-using Gasimo.FaceToon.Timeline;
+using Gasimo.FaceToons.Eyes;
+using Gasimo.FaceToons.Eyes.Timeline;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
@@ -8,7 +8,7 @@ using UnityEngine;
 using UnityEngine.Timeline;
 
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
 
     /// <summary>

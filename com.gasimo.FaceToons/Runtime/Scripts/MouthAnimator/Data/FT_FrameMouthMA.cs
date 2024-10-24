@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Mouth
+namespace Gasimo.FaceToons.Mouth
 {
     /// <summary>
     /// Single expression frame containing the mouth from multiple angles (front, left) 

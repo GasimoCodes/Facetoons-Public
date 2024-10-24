@@ -1,8 +1,8 @@
-using Gasimo.FaceToon;
+using Gasimo.FaceToons;
 using UnityEditor;
 using UnityEngine;
 
-namespace Gasimo.FaceToon.Editor
+namespace Gasimo.FaceToons.Editor
 {
     [CustomPropertyDrawer(typeof(ReadOnlyAttribute))]
     public class ReadOnlyDrawer : PropertyDrawer

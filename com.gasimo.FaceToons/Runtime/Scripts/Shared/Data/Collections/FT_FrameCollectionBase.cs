@@ -1,10 +1,10 @@
-using Gasimo.FaceToon;
+using Gasimo.FaceToons;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Gasimo.FaceToon
+namespace Gasimo.FaceToons
 {
     /// <summary>
     /// Base class for the collection of frames. Contains methods for creating and updating a Texture2DArray from the frames.
