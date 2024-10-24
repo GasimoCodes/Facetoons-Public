@@ -29,6 +29,7 @@ namespace Gasimo.FaceToons.Eyes.States
         [SerializeField]
         private FT_EyeSet eyeSet;
 
+        public int openIndex = 1;
         public int blinkIndex = 4;
 
         private float blinkTime;
@@ -89,7 +90,7 @@ namespace Gasimo.FaceToons.Eyes.States
 
             if (eyeAnimator.EyeClosedAmount.x > 2)
             {
-                eyeAnimator.EyeClosedAmount = new Vector2(1, 1);
+                eyeAnimator.EyeClosedAmount = new Vector2(openIndex + 1, openIndex + 1);
                 await Task.Delay(10);
             }
 
@@ -98,10 +99,10 @@ namespace Gasimo.FaceToons.Eyes.States
 
             await Task.Delay(Random.Range(50, 200)); // Task.Delay takes milliseconds, hence the range is 100 to 200
 
-            eyeAnimator.EyeClosedAmount = new Vector2(1, 1);
+            eyeAnimator.EyeClosedAmount = new Vector2(openIndex + 1, openIndex);
             await Task.Delay(10);
 
-            eyeAnimator.EyeClosedAmount = new Vector2(0, 0);
+            eyeAnimator.EyeClosedAmount = new Vector2(openIndex, openIndex);
             eyeAnimator.ForceUpdate();
         }
 

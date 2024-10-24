@@ -45,5 +45,8 @@ namespace Gasimo.FaceToons.Eyes
         /// </remarks>
         public abstract void ForceUpdate();
 
+
+        public static Vector2 NO_OVERRIDE = new Vector2(-1, -1);
+
     }
 }

@@ -31,7 +31,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
                 {
                     if (stateBase == null)
                     {
-                        return "No State";
+                        return "<color=gray>No State";
                     }
                     else
                     {
@@ -44,7 +44,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             public Vector3 LookAtPositionTemplate;
 
             // Set properties for the override
-            private Vector2 eyeClosedAmount_override;
+            private Vector2 eyeClosedAmount_override = IEyeController.NO_OVERRIDE;
             private Vector3 lookAtPosition_override;
             private FT_EyeSet eyeSet_override;
 

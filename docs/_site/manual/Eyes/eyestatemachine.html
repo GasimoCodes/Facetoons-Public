@@ -79,22 +79,8 @@
             <article class="content wrap" id="_content" data-uid="">
 <h1 id="eye-state-machine-component">Eye State Machine Component</h1>
 
-<p>EyeStateMachineDriver is a companion script which you can use for state-driven procedural eye animations during gameplay sections. It allows you to use any EyeAnimatorState asset which you would otherwise use with the timeline track for procedural animations.</p>
+<p>The <strong>EyeStateMachineDriver</strong> is a companion script designed for state-driven procedural eye animations during gameplay. It allows you to use any <strong>EyeAnimatorState</strong> asset, which you would normally use with the Timeline track, to drive procedural animations in real-time gameplay sections.</p>
 <p><video width="500" height="281" controls=""><source type="video/mp4" src="../../images/EyeStateMachine.mp4"></video></p>
-<h2 id="setup">Setup</h2>
-<p>To bind the EyeAnimator with a character, follow these steps:</p>
-<ol>
-<li><strong>EyeObjectReference</strong>: Set this to a GameObject that will be used as a reference for eye direction calculations. It’s recommended to parent it to the head bone, positioning it between both eyes, with its Z-positive direction (blue arrow) aligned with the face direction.</li>
-<li><strong>Renderer</strong>: Assign the renderer component that has the eye material. This is usually the head model itself, but may be a separate object depending on the character.</li>
-<li><strong>Material Index</strong>: Adjust this to point to the correct index of the eye material in the renderer's materials list.</li>
-<li>Check the gray field labeled <strong>Eye Material</strong> at the bottom of the EyeAnimator component. If the correct material is displayed, the setup is complete.</li>
-</ol>
-<h2 id="runtime">Runtime</h2>
-<p>This section exposes parameters of the shader directly.</p>
-<p>It displays the current world coordinates for <strong>LookAtPosition</strong>, as well as the active <strong>EyeSet</strong> and <strong>EyeCover</strong> indexes.</p>
-<blockquote>
-<p><strong>Note</strong>: For performance reasons, some changes may not immediately reflect in the shader when in edit mode.</p>
-</blockquote>
 
 </article>
           </div>

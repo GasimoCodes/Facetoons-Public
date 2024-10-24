@@ -775,6 +775,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/EyeAnimatorPackage.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeAnimatorPackage.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/EyeAnimatorReference.png",
       "output": {
         "resource": {

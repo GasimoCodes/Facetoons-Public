@@ -12,14 +12,14 @@ _layout: landing
 
 ## Importing the sample:
 
-1. Open the Package Manager in Unity
-
-![Package Manager](../../images/EyeAnimatorPackage.png)
-
+1. Open the Package Manager
 2. Navigate to **FaceToons > Samples > Roxxy**
 3. Import the sample
 
+![Package Manager](../../images/EyeAnimatorPackage.png)
+
 The Sample is now imported to your `Assets/Samples/FaceToons/.../SampleName/`
+
 
 ## Sample Explained
 To-do
