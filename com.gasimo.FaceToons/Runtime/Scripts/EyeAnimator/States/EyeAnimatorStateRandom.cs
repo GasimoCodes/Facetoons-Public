@@ -47,11 +47,6 @@ namespace Gasimo.FaceToons.Eyes.States
 
         }
 
-
-        public override void OnStateExit(IEyeController eyeAnimator)
-        {
-        }
-
         public override void OnStateUpdate(IEyeController eyeAnimator, Vector3 lookAtPosition)
         {
             float d = Time.deltaTime;
@@ -64,7 +59,7 @@ namespace Gasimo.FaceToons.Eyes.States
 
             if (lookTime <= 0)
             {
-                _ = DoMoveIris(eyeAnimator, lookAtPosition);
+                DoMoveIris(eyeAnimator, lookAtPosition);
                 lookTime = Random.Range(minMaxLookTime.x, minMaxLookTime.y);
             }
 
@@ -73,20 +68,28 @@ namespace Gasimo.FaceToons.Eyes.States
 
         }
 
+        public override void OnStateExit(IEyeController eyeAnimator)
+        {
+        }
+
         /// <summary>
         /// Moves the iris to simulate looking at something
         /// </summary>
         /// <param name="eyeAnimator">THe object to send the anim to</param>
         /// <param name="lookAtPosition">The FOCUS position the eyes are approximately looking at. If (0,0,0) the position is assumed to be few meters in front of eyes</param>
         /// <returns></returns>
-        private async Task DoMoveIris(IEyeController eyeAnimator, Vector3 lookAtPosition)
+        private void DoMoveIris(IEyeController eyeAnimator, Vector3 lookAtPosition)
         {
             eyeAnimator.LookAtPosition = lookAtPosition + new Vector3(Random.Range(minMaxLookDistanceChange.x, minMaxLookDistanceChange.y), Random.Range(minMaxLookDistanceChange.x, minMaxLookDistanceChange.y), Random.Range(minMaxLookDistanceChange.x, minMaxLookDistanceChange.y));
         }
 
+        /// <summary>
+        /// Makes a blink animation
+        /// </summary>
+        /// <param name="eyeAnimator"></param>
+        /// <returns></returns>
         private async Task DoBlink(IEyeController eyeAnimator)
         {
-            // Debug.Log("Blinking");
 
             if (eyeAnimator.EyeClosedAmount.x > 2)
             {
@@ -97,7 +100,7 @@ namespace Gasimo.FaceToons.Eyes.States
             eyeAnimator.EyeClosedAmount = new Vector2(blinkIndex, blinkIndex);
             eyeAnimator.ForceUpdate();
 
-            await Task.Delay(Random.Range(50, 200)); // Task.Delay takes milliseconds, hence the range is 100 to 200
+            await Task.Delay(Random.Range(50, 200));
 
             eyeAnimator.EyeClosedAmount = new Vector2(openIndex + 1, openIndex);
             await Task.Delay(10);
@@ -105,6 +108,5 @@ namespace Gasimo.FaceToons.Eyes.States
             eyeAnimator.EyeClosedAmount = new Vector2(openIndex, openIndex);
             eyeAnimator.ForceUpdate();
         }
-
     }
 }

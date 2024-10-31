@@ -1,4 +1,4 @@
-# Eye Animator
+# Eye Animator Component
 The Eye Animator handles the mapping of incoming values, such as look-at positions and appearance, directly to the shader.
 
 ![](../../images/EyeAnimatorReference.png)

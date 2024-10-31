@@ -5,9 +5,9 @@
   <head>
     <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-      <title>Eye State Machine Component | FaceToons </title>
+      <title>Procedural Animation using States | FaceToons </title>
       <meta name="viewport" content="width=device-width">
-      <meta name="title" content="Eye State Machine Component | FaceToons ">
+      <meta name="title" content="Procedural Animation using States | FaceToons ">
     
     
       <link rel="shortcut icon" href="../../favicon.ico">
@@ -77,10 +77,71 @@
         <div class="article row grid-right">
           <div class="col-md-10">
             <article class="content wrap" id="_content" data-uid="">
-<h1 id="eye-state-machine-component">Eye State Machine Component</h1>
+<h1 id="procedural-animation-using-states">Procedural Animation using States</h1>
 
-<p>The <strong>EyeStateMachineDriver</strong> is a companion script designed for state-driven procedural eye animations during gameplay. It allows you to use any <strong>EyeAnimatorState</strong> asset, which you would normally use with the Timeline track, to drive procedural animations in real-time gameplay sections.</p>
+<p>FaceToons enables procedural animations through state assets, which can be used both within Timeline and during gameplay to drive real-time procedural animation.</p>
+<h2 id="using-eye-states">Using Eye States</h2>
+<p>To create a procedural animation, you first need an asset containing the animation parameters. You can create this asset through:<br>
+<strong>Create &gt; Gasimo &gt; FaceToons &gt; States &gt; Eyes &gt; [StateTypeName]</strong>.<br>
+Each state type exposes different settings for fine-tuning the procedural animation.</p>
+<h2 id="using-procedural-animation-in-gameplay">Using Procedural Animation in Gameplay</h2>
+<p>The <strong>EyeStateMachineDriver</strong> script enables state-driven procedural eye animations during gameplay. It uses <strong>EyeAnimatorState</strong> assets (normally used in Timeline tracks) to run procedural animations dynamically in real-time gameplay.</p>
 <p><video width="500" height="281" controls=""><source type="video/mp4" src="../../images/EyeStateMachine.mp4"></video></p>
+<h2 id="advanced-creating-custom-c-eye-states">Advanced: Creating Custom C# Eye States</h2>
+<p>To create custom procedural animations, any script inheriting from <code>EyeAnimatorStateBase</code> can define unique behaviors. States proceed through three main phases:</p>
+<ol>
+<li><p><code>OnStateEnter(IEyeController eyeAnimator)</code><br>
+This method triggers upon entering the state. Here, set any static or expensive material properties that don’t change during the state's lifetime (e.g., selecting a different Eye Set).</p>
+</li>
+<li><p><code>OnStateUpdate(IEyeController eyeAnimator, Vector3 lookAtPosition)</code><br>
+Called each frame while the state is active, providing live updates to <code>lookAtPosition</code>. Avoid texture-swapping here to reduce overhead.</p>
+</li>
+<li><p><code>OnStateExit(IEyeController eyeAnimator)</code><br>
+Called when exiting the state or replacing it with a new one.</p>
+</li>
+</ol>
+<h3 id="example-implementing-a-custom-eye-state">Example: Implementing a Custom Eye State</h3>
+<p>The following example shows a sample implementation responsible for random blinking and slight eye movements to simulate the character examining something.</p>
+<pre><code class="lang-csharp">[Serializable]
+[CreateAssetMenu(fileName = &quot;EyeAnimatorStateRandom&quot;, menuName = &quot;Gasimo/Face Toons/States/Eyes/Random&quot;)]
+public class EyeAnimatorStateRandom : EyeAnimatorStateBase
+{
+    // Variable definitions omitted...
+
+    public override void OnStateEnter(IEyeController eyeAnimator)
+    {
+        blinkTime = Random.Range(minMaxBlinkTime.x, minMaxBlinkTime.y);
+        lookTime = 0;
+        eyeAnimator.EyeSet = eyeSet;
+    }
+
+    public override void OnStateUpdate(IEyeController eyeAnimator, Vector3 lookAtPosition)
+    {
+        float d = Time.deltaTime;
+
+        if (blinkTime &lt;= 0)
+        {
+            _ = DoBlink(eyeAnimator);
+            blinkTime = UnityEngine.Random.Range(minMaxBlinkTime.x, minMaxBlinkTime.y);
+        }
+
+        if (lookTime &lt;= 0)
+        {
+            DoMoveIris(eyeAnimator, lookAtPosition);
+            lookTime = Random.Range(minMaxLookTime.x, minMaxLookTime.y);
+        }
+
+        blinkTime -= d;
+        lookTime -= d;
+    }
+
+    public override void OnStateExit(IEyeController eyeAnimator)
+    {
+    }
+
+    // Rest of code...
+}
+</code></pre>
 
 </article>
           </div>

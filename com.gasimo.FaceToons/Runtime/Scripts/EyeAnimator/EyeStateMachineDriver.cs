@@ -4,6 +4,7 @@ using UnityEngine;
 namespace Gasimo.FaceToons.Eyes
 {
     [RequireComponent(typeof(EyeAnimator))]
+    [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyestatemachine.html")]
     public class EyeStateMachineDriver : MonoBehaviour
     {
 

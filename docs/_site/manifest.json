@@ -955,6 +955,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyedata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyedata.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "manual/Eyes/eyeshader.md",
       "output": {
         ".html": {
@@ -989,6 +999,36 @@
       "output": {
         ".html": {
           "relative_path": "manual/Getting Started/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/eyestrack.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/eyestrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/mouthtrack.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/mouthtrack.html"
         }
       },
       "version": ""

@@ -27,4 +27,8 @@ namespace Gasimo.FaceToons
     /// <seealso cref="ReadOnlyAttribute"/>
     public class EndReadOnlyGroupAttribute : PropertyAttribute { }
 
+    public static class  FT_Const
+    {
+        public const string DocsURL = "https://gasimo.dev/FaceToons/";
+    }
 }

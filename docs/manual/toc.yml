@@ -10,11 +10,13 @@ items:
 - name: Eyes
   href: Eyes/eyeanimator.md
   items:
-  - name: Eye Animator
+  - name: Eye Animator Component
     href: Eyes/eyeanimator.md
   - name: Eye Shader
     href: Eyes/eyeshader.md
-  - name: Eye State Machine Component
+  - name: Frames/Collection Assets     
+    href: Eyes/eyedata.md
+  - name: Procedural Animation using States
     href: Eyes/eyestatemachine.md
 - name: Mouth
 - name: Creating Assets
@@ -24,5 +26,14 @@ items:
     href: Creating Assets/texturecreation.md
   - name: Authoring the Model
     href: Creating Assets/modelcreation.md
+- name: Timeline
+  href: Timeline/index.md
+  items:
+  - name: Timeline
+    href: Timeline/index.md
+  - name: Eye Track
+    href: Timeline/eyestrack.md
+  - name: Mouth Track
+    href: Timeline/mouthtrack.md
 - name: Troubleshooting
   href: troubleshoot.md

@@ -9,6 +9,7 @@ namespace Gasimo.FaceToons.Eyes
     /// For custom implementations, use the <see cref="EyeAnimatorBase"/> class."/>
     /// </summary>
     [ExecuteInEditMode]
+    [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyeanimator.html")]
     public class EyeAnimator : EyeAnimatorBase
     {
 
