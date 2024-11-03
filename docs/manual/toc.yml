@@ -19,6 +19,16 @@ items:
   - name: Procedural Animation using States
     href: Eyes/eyestatemachine.md
 - name: Mouth
+  href: Mouth/index.md
+  items:
+  - name: Mouth
+    href: Mouth/index.md
+  - name: Mouth Animator Component
+    href: Mouth/mouthanimator.md
+  - name: Mouth Renderer Components
+    href: Mouth/mouthrenderer.md
+  - name: Understanding Mouth Shapes
+    href: Mouth/mouthshapes.md
 - name: Creating Assets
   href: Creating Assets/texturecreation.md
   items:

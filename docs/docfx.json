@@ -33,13 +33,19 @@
     ],
     "output": "_site",
     "template": [
-      "default"
-    ],
+      "default",
+      "modern",
+      "templates/gasimo"
+      
+  ],
+  "postProcessors": [ "ExtractSearchIndex" ],
     "globalMetadata": {
-      "_appName": "FaceToons",
+      "_appName": "",
       "_appTitle": "FaceToons",
-      "_appLogoPath": "images/logo.svg",
+      "_appLogoPath": "images/logo.png",
       "_enableSearch": true,
+      "_disableContribution": true,
+      "_disableNextArticle": true,
       "pdf": false
     }
   }

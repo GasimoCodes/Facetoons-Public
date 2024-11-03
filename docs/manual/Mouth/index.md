@@ -1,0 +1,8 @@
+# Introduction
+Different characters may have distinct requirements for rendering mouth shapes, so FaceToons separates the roles into the **Mouth Animator** and **Mouth Renderer** components. FaceToons includes several ready-to-use implementations designed to accommodate most character workflows.
+
+## Mouth Animator
+The Mouth Animator translates animation requests from external sources (like the Mouth Track), caches them, and passes them to the Mouth Renderer(s) for final rendering. It may also process custom logic like blend-shape applying. For more details, refer to the [Mouth Animator documentation](#mouthanimator).
+
+## Mouth Renderer
+The Mouth Renderer is the implementation responsible for rendering the final mouth shape, as directed by the Mouth Animator. In material-based workflows, the Mouth Renderer applies texture and index variables directly to the shader. In decal workflows it applies values to the decal system and so on.

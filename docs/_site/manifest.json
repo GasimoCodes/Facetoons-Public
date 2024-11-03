@@ -1005,6 +1005,46 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthanimator.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthanimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthrenderer.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthrenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthshapes.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthshapes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "manual/Timeline/eyestrack.md",
       "output": {
         ".html": {

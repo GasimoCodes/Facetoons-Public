@@ -1,7 +1,3 @@
----
-_layout: landing
----
-
 # Basic Concepts
 FaceToons is a tool that enables modular, procedural, and artist-driven facial animation for cartoony characters, directly within Unity’s Editor. It integrates with Unity Timeline or custom scripts for both gameplay and cutscenes.
 

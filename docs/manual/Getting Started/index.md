@@ -1,7 +1,3 @@
----
-_layout: landing
----
-
 # Getting Started
 ## Installing Face Toons (Asset Store version)
 
