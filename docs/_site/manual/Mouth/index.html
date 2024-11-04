@@ -87,7 +87,7 @@
         <article data-uid="">
 <h1 id="introduction">Introduction</h1>
 
-<p>Different characters may have distinct requirements for rendering mouth shapes, so FaceToons separates the roles into the <strong>Mouth Animator</strong> and <strong>Mouth Renderer</strong> components. FaceToons includes several ready-to-use implementations designed to accommodate most character workflows.</p>
+<p>Different characters may have distinct requirements for rendering mouth shapes, so FaceToons separates the roles into the <strong>Mouth Animator</strong> and <strong>Mouth Renderer</strong> components. This is done to reduce code duplication between multiple Render Pipeline implementations. FaceToons includes several ready-to-use components designed to accommodate most character workflows.</p>
 <h2 id="mouth-animator">Mouth Animator</h2>
 <p>The Mouth Animator translates animation requests from external sources (like the Mouth Track), caches them, and passes them to the Mouth Renderer(s) for final rendering. It may also process custom logic like blend-shape applying. For more details, refer to the <a href="#mouthanimator">Mouth Animator documentation</a>.</p>
 <h2 id="mouth-renderer">Mouth Renderer</h2>

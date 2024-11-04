@@ -835,6 +835,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/MouthDecal.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthDecal.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/ShaderSamples/depth.mp4",
       "output": {
         "resource": {

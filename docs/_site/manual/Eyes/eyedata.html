@@ -88,13 +88,15 @@
 <h1 id="framescollection-assets">Frames/Collection Assets</h1>
 
 <p>The Eye shader consists of three layers: the Iris, the Emblem and Cover. Each one requires its own Frame Asset file which links to the texture. For info about <a href="../../Getting%20Started/concepts.md#frame">Frames</a>, <a href="(../../Getting%20Started/concepts.md#Collection)">Collections</a> and <a href="(../../Getting%20Started/concepts.md#Set)">Sets</a> see the <a href="(../../Getting%20Started/concepts.md)">Basic Concepts of FaceToons</a> page.</p>
+<p><img src="../../images/DiagramLayering.png" alt="Diagram"></p>
 <h2 id="eye-iris-frame-asset">Eye Iris Frame Asset</h2>
+<p>Contains a single texture for the eye iris.</p>
 <h2 id="eye-emblem-frame-asset">Eye Emblem Frame Asset</h2>
-<p>Contains a single texture frame with a texture placed on top of iris.</p>
+<p>Contains a single texture placed on top of iris.</p>
 <h2 id="eye-cover-frame-asset">Eye Cover Frame Asset</h2>
-<p>Contains a single frame with a texture which will be placed on top of the eye. Commonly used for Eyelids.</p>
-<h1 id="eye-cover-collection">Eye Cover Collection</h1>
-<p>The Eye Animator handles the mapping of incoming values, such as look-at positions and appearance, directly to the shader.</p>
+<p>Contains a single texture which will be placed on top of the eye. Commonly used for Eyelids.</p>
+<h2 id="eye-cover-collection">Eye Cover Collection</h2>
+<p>Contains a list of Eye Cover Frames. Frame 0 should be most open and last frame should be most closed eye frame.</p>
 
 </article>
 
