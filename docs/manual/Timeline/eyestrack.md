@@ -4,7 +4,7 @@ All eye animation for a single character is defined in its own Timeline track. C
 ## Available Clips
 
 ### Procedural animation
-Procedural animation clips automate the animation process by allowing the eye behaviours to be script-driven. These clips do not modify the EyeAnimator directly. Their values are taken and blender, mixed and overriden with other clips on the track before being applied.
+Procedural animation clips automate the animation process by allowing the eye behaviours to be [script-driven]. These clips do not modify the EyeAnimator directly. Their values are taken and blender, mixed and overriden with other clips on the track before being applied.
 
 
 #### State-Machine Clip
