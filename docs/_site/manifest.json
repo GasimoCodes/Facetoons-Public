@@ -755,6 +755,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/Collection.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Collection.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/DiagramLayering.png",
       "output": {
         "resource": {
@@ -815,6 +825,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/EyeTrack.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeTrack.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/Face Toons.png",
       "output": {
         "resource": {
@@ -835,10 +855,40 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/LipSyncGuide.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/LipSyncGuide.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/MouthDecal.mp4",
       "output": {
         "resource": {
           "relative_path": "images/MouthDecal.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/MouthTrack.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthTrack.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/RhubarbLocation.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/RhubarbLocation.png"
         }
       },
       "version": ""
@@ -935,26 +985,6 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "manual/Creating Assets/modelcreation.md",
-      "output": {
-        ".html": {
-          "relative_path": "manual/Creating Assets/modelcreation.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
-      "source_relative_path": "manual/Creating Assets/texturecreation.md",
-      "output": {
-        ".html": {
-          "relative_path": "manual/Creating Assets/texturecreation.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
       "source_relative_path": "manual/Eyes/eyeanimator.md",
       "output": {
         ".html": {
@@ -1015,6 +1045,36 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/makingframes.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/makingframes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/modelcreation.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/modelcreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/texturecreation.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/texturecreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "manual/Mouth/index.md",
       "output": {
         ".html": {
@@ -1029,6 +1089,16 @@
       "output": {
         ".html": {
           "relative_path": "manual/Mouth/mouthanimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthdata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthdata.html"
         }
       },
       "version": ""
@@ -1075,10 +1145,30 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/lipsync.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/lipsync.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "manual/Timeline/mouthtrack.md",
       "output": {
         ".html": {
           "relative_path": "manual/Timeline/mouthtrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/framedata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/framedata.html"
         }
       },
       "version": ""

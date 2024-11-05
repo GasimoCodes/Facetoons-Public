@@ -14,6 +14,12 @@ Mouth Animator provides multiple ways to render mouth sprites. It comes with a b
 Create mouth geometry which encompasses the entire area of the mouth and unwrap its UVs as desired. It is recommended to draw a mouth texture first and then clean-up the UVs based on the mouth texture. For models where mouths will be painted directly on the model this step is not necessary.
 
 ### Using Projection (Decals)
-No additional mouth material is required. Textures will be projected onto the model at runtime.
+No additional mouth material is required. Textures will be projected onto the model at runtime. Textures needed for this are outlined in the [Making Textures](texturecreation.md) part of the documentation. 
 
 ![Mouth Decal Workflow](../../images/MouthDecal.mp4)
+
+### Note on BlendShapes
+Some characters might require additional blend-shape workflows to work. See Extending Frames.
+
+## Next Steps
+See [Making Textures](texturecreation.md).

@@ -4,17 +4,14 @@ _layout: landing
 _disableAffix: true
 ---
 
-
-
-
-# Welcome to **Face Toons** docs!
-FaceToons is a tool that enables modular, procedural, and artist-driven facial animation for cartoony characters, directly within Unity’s Editor. It integrates with Unity Timeline or custom scripts for both gameplay and cutscenes. It is meant to provide a completely new workflow for sprite-based character faces.
-
-
-
-[Demo](https://github.com/GasimoCodes/Interacta-Public/releases) | [Documentation]([https://github.com/GasimoCodes/Interacta-Public/releases](https://gasimo.dev/Interacta/)) | [Asset Store](https://assetstore.unity.com/packages/slug/273985) | [Issue Tracker]([https://github.com/GasimoCodes/Interacta-Public/issues])
-
-![](../../images/FaceToons.png)
+<div style="display: flex; gap: 40px;">
+    <div>
+    <h1>Welcome to <b>FaceToons</b> docs!</h1>
+    <p style="font-size: 18px;">FaceToons is a tool that enables modular, procedural, and artist-driven facial animation for cartoony characters, directly within Unity’s Editor. It integrates with Unity Timeline or custom scripts for both gameplay and cutscenes. It is meant to provide a completely new non-destructive workflow for sprite-based character faces.</p>
+    <a href="./manual/Getting Started/index.md">Manual</a> | <a href="./api/Gasimo.FaceToon.Mouth.yml">API</a> 
+    </div>
+    <img src="../../images/FaceToons.png" alt="FaceToons Image" style="width: 1200px; margin-right: 20px;">
+</div>
 
 
 # Features

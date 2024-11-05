@@ -23,19 +23,14 @@ items:
   items:
   - name: Mouth
     href: Mouth/index.md
+  - name: Frames and Collection Assets
+    href: Mouth/mouthdata.md
   - name: Mouth Animator Component
     href: Mouth/mouthanimator.md
   - name: Mouth Renderer Components
     href: Mouth/mouthrenderer.md
   - name: Understanding Mouth Shapes
     href: Mouth/mouthshapes.md
-- name: Creating Assets
-  href: Creating Assets/texturecreation.md
-  items:
-  - name: Authoring Textures
-    href: Creating Assets/texturecreation.md
-  - name: Authoring the Model
-    href: Creating Assets/modelcreation.md
 - name: Timeline
   href: Timeline/index.md
   items:
@@ -45,5 +40,18 @@ items:
     href: Timeline/eyestrack.md
   - name: Mouth Track
     href: Timeline/mouthtrack.md
+  - name: Using LipSync Clips
+    href: Timeline/lipsync.md
+- name: Making Characters
+  href: Making Characters/texturecreation.md
+  items:
+  - name: Authoring Textures
+    href: Making Characters/texturecreation.md
+  - name: Authoring the Model
+    href: Making Characters/modelcreation.md
+  - name: Creating Frames/Collections
+    href: Making Characters/makingframes.md
+- name: Extending FaceToons for Blend shapes, Custom Frames, Logic or Shaders
+  href: framedata.md
 - name: Troubleshooting
   href: troubleshoot.md

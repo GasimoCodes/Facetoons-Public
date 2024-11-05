@@ -85,8 +85,9 @@
         </div>
 
         <article data-uid="">
-<h1 id="eye-track">Eye Track</h1>
 
+<p><img src="../../images/EyeTrack.PNG" alt="EyeTrack"></p>
+<h1 id="eye-track">Eye Track</h1>
 <p>All eye animation for a single character is defined in its own Timeline track. Clips are applied top-most to bottom-most layer (clips on layer 1 override layer 1 etc.). Refer to each clip type to see mixing and blending behaviours.</p>
 <h2 id="available-clips">Available Clips</h2>
 <h3 id="procedural-animation">Procedural animation</h3>
@@ -101,6 +102,30 @@
 <p>Allows you to override all values for both eyes at once. This includes appearance, blink indexes or LookAts coordinates. For more per-eye control, use <strong>Per-Eye Clip Override</strong> instead.</p>
 <h4 id="per-eye-clip-override">Per-Eye Clip Override</h4>
 <p>Allows you to override all values of the eyes and gives you advanced per-eye options.</p>
+<h2 id="overriding-logic">Overriding Logic</h2>
+<p>For greater control you might want Clip B to not override or blend with some Properties of Clip A. This is achieved by using a special value constant which is ignored by FaceToons:</p>
+<table>
+<thead>
+<tr>
+<th>FieldType</th>
+<th>Ignores Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference (For instance any field in EyeSet)</td>
+<td>Empty values (<code>Null</code>) are ignored.</td>
+</tr>
+<tr>
+<td>LookAt direction</td>
+<td><code>(0,0,0)</code> is ignored and will not be considered in weight calculations</td>
+</tr>
+<tr>
+<td>Eye Closed Amount</td>
+<td><code>-1</code> values are ignored and will not be considered in weight calculations</td>
+</tr>
+</tbody>
+</table>
 
 </article>
 
