@@ -835,16 +835,6 @@
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/Face Toons.png",
-      "output": {
-        "resource": {
-          "relative_path": "images/Face Toons.png"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Resource",
       "source_relative_path": "images/FaceToons.png",
       "output": {
         "resource": {
@@ -949,6 +939,16 @@
       "output": {
         "resource": {
           "relative_path": "images/ShaderSamples/separation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ToonBoomNodes.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ToonBoomNodes.png"
         }
       },
       "version": ""

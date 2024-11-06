@@ -102,6 +102,12 @@ The cover layer is rendered on top of everything. It is primarily used for eyeli
 </li>
 </ol>
 <p><img src="../../images/DiagramLayering.png" alt="Diagram"></p>
+<blockquote>
+<p>It is recommended to create textures in RGBA format with 1:1 aspect ratio (square resolution such as 512x512 (recommended), 256x256, 2048x2048 etc.).</p>
+</blockquote>
+<blockquote>
+<p>When creating textures for collections, ensure they share the same resolution and format. This way they can be efficiently baked together to be used in the <a href="makingframes.html">FaceToons TextureArray</a>.</p>
+</blockquote>
 <h3 id="recommended-practices-dilation--edge-padding">Recommended Practices: Dilation / edge padding</h3>
 <p>Some vector and image editors (e.g., Toon Boom Harmony, Illustrator, Photoshop) save alpha channels undilated. Compressing or mipmapping these textures can introduce unwanted (often white or black) seams between layers. This a common issue in videogames, since textures need to be compressed/aliased/mipmapped which leads to precision loss on the alpha channel, causing seams.</p>
 <p><img src="../../images/DiagramPadding.png" alt="Texture Padding"></p>
@@ -110,6 +116,67 @@ The cover layer is rendered on top of everything. It is primarily used for eyeli
 <li>To prevent this, allow the texture color to dilate (expand) into transparent areas. This eliminates seans and ensures smooth transitions between iris, emblem, and cover layers.</li>
 <li>Its not practical to create dillation manually as its likely you are going create new textures or author existing ones anytime in production. Most of major image editing applications (photoshop, photopea, krita, gimp etc.) have scripts which can do this for you automatically.</li>
 </ul>
+<h3 id="automation-with-toon-boom-harmony">Automation with Toon Boom Harmony</h3>
+<p>If you're using <strong>Toon Boom Harmony Premium</strong> as part of your drawing workflow, this guide will help you set up and export eye animations for use in <strong>FaceToons</strong>.</p>
+<blockquote>
+<p><strong>Note</strong>: This guide requires Harmony’s <strong>Node View</strong>.</p>
+</blockquote>
+<hr>
+<h4 id="setup-steps">Setup Steps</h4>
+<ol>
+<li><p><strong>Create a New Project</strong>: Set up a new project in Toon Boom with the following layers:</p>
+<ul>
+<li><strong>Eye Cover</strong></li>
+<li><strong>Iris</strong></li>
+<li><strong>Eye Emblem</strong></li>
+<li><strong>Reference</strong>: Optional, for aligning the character's eye and seeing drawings in context.</li>
+</ul>
+</li>
+<li><p><strong>Prepare the Reference Layer</strong>:</p>
+<ul>
+<li>Paste an image of your character onto the <strong>Reference</strong> layer.</li>
+<li>Align the <strong>right eye</strong> (from our perspective) to fill the camera area.</li>
+<li>Lock the layer and set its transparency low for ease of drawing over it.</li>
+</ul>
+</li>
+<li><p><strong>Open Node View</strong>:</p>
+<ul>
+<li>Open <strong>Node View</strong> and replicate the setup shown below:</li>
+</ul>
+<p><img src="../../images/ToonBoomNodes.png" alt="Toon Boom Graph"></p>
+</li>
+<li><p><strong>Configure Write Nodes</strong>:</p>
+<ul>
+<li>Select the <strong>Write_Iris</strong> node and match the following settings:
+<ul>
+<li><strong>Image Format</strong>: Set to <strong>PNG</strong>.</li>
+<li><strong>Colours</strong>: Choose <strong>COLOR + ALPHA</strong>.</li>
+<li><strong>Image Folder</strong>: Set it to somewhere in your project’s <code>Assets/</code> directory.</li>
+</ul>
+</li>
+<li>Repeat this setup for <code>Write_Emblem</code> and <code>Write_Cover</code> nodes.</li>
+</ul>
+</li>
+<li><p><strong>Draw Iris, Emblem, and Cover Textures</strong>:</p>
+<ul>
+<li>Draw on the <strong>Iris</strong>, <strong>Emblem</strong>, and <strong>Cover</strong> layers.</li>
+<li>Each frame in Toon Boom corresponds to a variation of the eye.</li>
+<li>For the <strong>Eye Cover</strong> layer, draw the most open eyelid position on the first frame, gradually closing it in subsequent frames.</li>
+</ul>
+<blockquote>
+<p><strong>Tip</strong>: Use the <strong>Show/Solo</strong> function to view individual layers while drawing or reviewing.</p>
+</blockquote>
+</li>
+<li><p><strong>Export Frames for FaceToons</strong>:</p>
+<ul>
+<li>When ready to export, go to <strong>File &gt; Export &gt; Render Write Nodes</strong>.</li>
+<li>This will export each frame of your animation, generating separate texture files for FaceToons, ready to use.</li>
+</ul>
+<blockquote>
+<p>Have you made changes after exporting? No problem, you can re-export again to update all the FaceToon Frames. You may however need to <a href="makingframes.html#2-create-collection-assets">rebake the Collection's TextureArray</a>.</p>
+</blockquote>
+</li>
+</ol>
 <h2 id="mouth-rig">Mouth Rig</h2>
 <p>FaceToons Mouth requires at minimum a set of 6 Mouth Shape textures to work with lip-sync tools. 9 Mouth Shapes are recommended. Mouth shapes texture guides are available in the <a href="../Mouth/mouthshapes.html">Mouth Shapes</a> section of the documentation.</p>
 <h3 id="regular-mouth">Regular Mouth</h3>
@@ -118,6 +185,10 @@ The cover layer is rendered on top of everything. It is primarily used for eyeli
 <p>Multi-angle mouths needs 2 textures per MouthShape or Expression. One is <strong>front</strong> (same as Regular Mouth) and other is when the mouth is viewed from the side (<strong>right</strong>).</p>
 <blockquote>
 <p>The right-side texture is mirrored at runtime.</p>
+</blockquote>
+<h2 id="tips">Tips</h2>
+<blockquote>
+<p>Same automation workflow as described in <a href="#automation-with-toon-boom-harmony">Automation with Toon Boom Harmony</a> can be applied here.</p>
 </blockquote>
 <h2 id="next-steps">Next Steps</h2>
 <p>For textures to be used they need to be referenced by Frames. This is covered in <a href="makingframes.html">Creating Frames/Collections</a>.</p>
