@@ -1,0 +1,146 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  id: Gasimo.FaceToons.Mouth.Timeline
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip
+  - Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+  - Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase.html
+  name: MouthPlayableClipBase
+  nameWithType: MouthPlayableClipBase
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html
+  name: MouthPlayableBehaviourBase
+  nameWithType: MouthPlayableBehaviourBase
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html
+  name: MouthPlayableTrack
+  nameWithType: MouthPlayableTrack
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip.html
+  name: MouthShapeClip
+  nameWithType: MouthShapeClip
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.html
+  name: MouthShapePlayableBehaviour
+  nameWithType: MouthShapePlayableBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip.html
+  name: MouthShapeExtClip
+  nameWithType: MouthShapeExtClip
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour.html
+  name: MouthShapExtendedePlayableBehaviour
+  nameWithType: MouthShapExtendedePlayableBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.html
+  name: MouthPlayabeMixerBehaviour
+  nameWithType: MouthPlayabeMixerBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip.html
+  name: MouthCollectionClip
+  nameWithType: MouthCollectionClip
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour.html
+  name: MouthCollectionBehaviour
+  nameWithType: MouthCollectionBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip.html
+  name: MouthLipSyncClip
+  nameWithType: MouthLipSyncClip
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour.html
+  name: MouthLipSyncPlayableBehaviour
+  nameWithType: MouthLipSyncPlayableBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html

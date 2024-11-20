@@ -3,7 +3,8 @@
     "rootNamespace": "Gasimo.FaceToons.Mouth.URP",
     "references": [
         "GUID:15fc0a57446b3144c949da3e2b9737a9",
-        "GUID:cf32164daf1aff5498daff5c2044aa84"
+        "GUID:cf32164daf1aff5498daff5c2044aa84",
+        "GUID:e4561c89b126d2d4c884aaa364e99441"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

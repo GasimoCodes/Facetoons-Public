@@ -24,6 +24,12 @@ namespace Gasimo.FaceToons.Mouth
         /// <param name="collection"></param>
         public abstract void SetMouthCollection(FT_FrameCollectionBase collection);
 
+        /// <summary>
+        /// Forces an update of the mouth animator. Useful mostly to force dynamic updates in editor. 
+        /// This is not necessary for most cases as the mouth animator should update automatically.
+        /// </summary>
+        public abstract void ForceUpdate();
+
 
     }
 

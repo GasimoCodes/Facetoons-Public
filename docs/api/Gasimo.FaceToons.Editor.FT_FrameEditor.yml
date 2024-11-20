@@ -1,0 +1,302 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.FT_FrameEditor
+  commentId: T:Gasimo.FaceToons.Editor.FT_FrameEditor
+  id: FT_FrameEditor
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: FT_FrameEditor
+  nameWithType: FT_FrameEditor
+  fullName: Gasimo.FaceToons.Editor.FT_FrameEditor
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/FT_FrameEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_FrameEditor
+    path: ../com.gasimo.FaceToons/Editor/FT_FrameEditor.cs
+    startLine: 10
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  syntax:
+    content: >-
+      [CustomEditor(typeof(FT_FrameBase), true)]
+
+      public class FT_FrameEditor : Editor
+    content.vb: >-
+      <CustomEditor(GetType(FT_FrameBase), True)>
+
+      Public Class FT_FrameEditor Inherits Editor
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - UnityEditor.Editor
+  attributes:
+  - type: UnityEditor.CustomEditor
+    ctor: UnityEditor.CustomEditor.#ctor(System.Type,System.Boolean)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.FT_FrameBase
+    - type: System.Boolean
+      value: true
+- uid: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  commentId: M:Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  id: RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  parent: Gasimo.FaceToons.Editor.FT_FrameEditor
+  langs:
+  - csharp
+  - vb
+  name: RenderStaticPreview(string, Object[], int, int)
+  nameWithType: FT_FrameEditor.RenderStaticPreview(string, Object[], int, int)
+  fullName: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview(string, UnityEngine.Object[], int, int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/FT_FrameEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RenderStaticPreview
+    path: ../com.gasimo.FaceToons/Editor/FT_FrameEditor.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: <p>Override this method if you want to render a static preview.</p>
+  example: []
+  syntax:
+    content: public override Texture2D RenderStaticPreview(string assetPath, Object[] subAssets, int width, int height)
+    parameters:
+    - id: assetPath
+      type: System.String
+      description: The asset to operate on.
+    - id: subAssets
+      type: UnityEngine.Object[]
+      description: An array of all Assets at assetPath.
+    - id: width
+      type: System.Int32
+      description: Width of the created texture.
+    - id: height
+      type: System.Int32
+      description: Height of the created texture.
+    return:
+      type: UnityEngine.Texture2D
+      description: <p>Generated texture or null.</p>
+    content.vb: Public Overrides Function RenderStaticPreview(assetPath As String, subAssets As [Object](), width As Integer, height As Integer) As Texture2D
+  overridden: UnityEditor.Editor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  overload: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview*
+  nameWithType.vb: FT_FrameEditor.RenderStaticPreview(String, Object(), Integer, Integer)
+  fullName.vb: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview(String, UnityEngine.Object(), Integer, Integer)
+  name.vb: RenderStaticPreview(String, Object(), Integer, Integer)
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: UnityEditor.Editor
+  commentId: T:UnityEditor.Editor
+  parent: UnityEditor
+  isExternal: true
+  name: Editor
+  nameWithType: Editor
+  fullName: UnityEditor.Editor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEditor
+  commentId: N:UnityEditor
+  isExternal: true
+  name: UnityEditor
+  nameWithType: UnityEditor
+  fullName: UnityEditor
+- uid: UnityEditor.Editor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  commentId: M:UnityEditor.Editor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+  parent: UnityEditor.Editor
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: RenderStaticPreview(string, Object[], int, int)
+  nameWithType: Editor.RenderStaticPreview(string, Object[], int, int)
+  fullName: UnityEditor.Editor.RenderStaticPreview(string, UnityEngine.Object[], int, int)
+  nameWithType.vb: Editor.RenderStaticPreview(String, Object(), Integer, Integer)
+  fullName.vb: UnityEditor.Editor.RenderStaticPreview(String, UnityEngine.Object(), Integer, Integer)
+  name.vb: RenderStaticPreview(String, Object(), Integer, Integer)
+  spec.csharp:
+  - uid: UnityEditor.Editor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+    name: RenderStaticPreview
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Object
+    name: Object
+    isExternal: true
+  - name: '['
+  - name: ']'
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Editor.RenderStaticPreview(System.String,UnityEngine.Object[],System.Int32,System.Int32)
+    name: RenderStaticPreview
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Object
+    name: Object
+    isExternal: true
+  - name: (
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview*
+  commentId: Overload:Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview
+  href: Gasimo.FaceToons.Editor.FT_FrameEditor.html#Gasimo_FaceToons_Editor_FT_FrameEditor_RenderStaticPreview_System_String_UnityEngine_Object___System_Int32_System_Int32_
+  name: RenderStaticPreview
+  nameWithType: FT_FrameEditor.RenderStaticPreview
+  fullName: Gasimo.FaceToons.Editor.FT_FrameEditor.RenderStaticPreview
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: UnityEngine.Object[]
+  isExternal: true
+  name: Object[]
+  nameWithType: Object[]
+  fullName: UnityEngine.Object[]
+  nameWithType.vb: Object()
+  fullName.vb: UnityEngine.Object()
+  name.vb: Object()
+  spec.csharp:
+  - uid: UnityEngine.Object
+    name: Object
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Object
+    name: Object
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Texture2D
+  commentId: T:UnityEngine.Texture2D
+  parent: UnityEngine
+  isExternal: true
+  name: Texture2D
+  nameWithType: Texture2D
+  fullName: UnityEngine.Texture2D

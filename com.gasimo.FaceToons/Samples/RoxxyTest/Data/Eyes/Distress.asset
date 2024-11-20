@@ -20,4 +20,8 @@ MonoBehaviour:
     EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
     Iris: {fileID: 11400000, guid: b58b68263692fd44f85b0b4b6f31906a, type: 2}
+  openIndex: 1
   blinkIndex: 4
+  blinkAnimationSpeed: 0.1
+  closedEyeHoldTime: 0.1
+  blinkType: 2

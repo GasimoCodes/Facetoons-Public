@@ -1,0 +1,439 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  id: Rhubarb
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString(System.Int32)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(System.Int32)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName(Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType(System.String)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame(System.String)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame(System.Single)
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.frameTime
+  langs:
+  - csharp
+  - vb
+  name: Rhubarb
+  nameWithType: Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Rhubarb
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 13
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  summary: Utility class for Rhubarb phoneme data.
+  remarks: >-
+    Credit: https://github.com/gilescoope/rhubarb-timeline
+
+    Licensed under MIT License.
+  example: []
+  syntax:
+    content: public static class Rhubarb
+    content.vb: Public Module Rhubarb
+  inheritance:
+  - System.Object
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.frameTime
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.frameTime
+  id: frameTime
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: frameTime
+  nameWithType: Rhubarb.frameTime
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.frameTime
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: frameTime
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public const float frameTime = 0.01
+    return:
+      type: System.Single
+    content.vb: Public Const frameTime As Single = 0.01
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame(System.Single)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame(System.Single)
+  id: TimeToFrame(System.Single)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: TimeToFrame(float)
+  nameWithType: Rhubarb.TimeToFrame(float)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame(float)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: TimeToFrame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static int TimeToFrame(float time)
+    parameters:
+    - id: time
+      type: System.Single
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function TimeToFrame(time As Single) As Integer
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame*
+  nameWithType.vb: Rhubarb.TimeToFrame(Single)
+  fullName.vb: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame(Single)
+  name.vb: TimeToFrame(Single)
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(System.Int32)
+  id: FrameToTime(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: FrameToTime(int)
+  nameWithType: Rhubarb.FrameToTime(int)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FrameToTime
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 22
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static float FrameToTime(int frame)
+    parameters:
+    - id: frame
+      type: System.Int32
+    return:
+      type: System.Single
+    content.vb: Public Shared Function FrameToTime(frame As Integer) As Single
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime*
+  nameWithType.vb: Rhubarb.FrameToTime(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime(Integer)
+  name.vb: FrameToTime(Integer)
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame(System.String)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame(System.String)
+  id: StringToFrame(System.String)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: StringToFrame(string)
+  nameWithType: Rhubarb.StringToFrame(string)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame(string)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: StringToFrame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static int StringToFrame(string time)
+    parameters:
+    - id: time
+      type: System.String
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function StringToFrame(time As String) As Integer
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame*
+  nameWithType.vb: Rhubarb.StringToFrame(String)
+  fullName.vb: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame(String)
+  name.vb: StringToFrame(String)
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString(System.Int32)
+  id: FrameToString(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: FrameToString(int)
+  nameWithType: Rhubarb.FrameToString(int)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString(int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FrameToString
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 32
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static string FrameToString(int frame)
+    parameters:
+    - id: frame
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function FrameToString(frame As Integer) As String
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString*
+  nameWithType.vb: Rhubarb.FrameToString(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString(Integer)
+  name.vb: FrameToString(Integer)
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType(System.String)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType(System.String)
+  id: GetPhonemeType(System.String)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: GetPhonemeType(string)
+  nameWithType: Rhubarb.GetPhonemeType(string)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType(string)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetPhonemeType
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 38
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static RhubarbMouthShapes GetPhonemeType(string id)
+    parameters:
+    - id: id
+      type: System.String
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+    content.vb: Public Shared Function GetPhonemeType(id As String) As RhubarbMouthShapes
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType*
+  nameWithType.vb: Rhubarb.GetPhonemeType(String)
+  fullName.vb: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType(String)
+  name.vb: GetPhonemeType(String)
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName(Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes)
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName(Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes)
+  id: GetPhonemeName(Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes)
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: GetPhonemeName(RhubarbMouthShapes)
+  nameWithType: Rhubarb.GetPhonemeName(RhubarbMouthShapes)
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName(Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetPhonemeName
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 45
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static string GetPhonemeName(RhubarbMouthShapes mouthShape)
+    parameters:
+    - id: mouthShape
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetPhonemeName(mouthShape As RhubarbMouthShapes) As String
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName*
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme
+  commentId: M:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme
+  id: GetDefaultPhoneme
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  langs:
+  - csharp
+  - vb
+  name: GetDefaultPhoneme()
+  nameWithType: Rhubarb.GetDefaultPhoneme()
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetDefaultPhoneme
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/Rhubarb.cs
+    startLine: 50
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public static RhubarbMouthShapes GetDefaultPhoneme()
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+    content.vb: Public Shared Function GetDefaultPhoneme() As RhubarbMouthShapes
+  overload: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme*
+references:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToons.Mouth.Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_TimeToFrame_System_Single_
+  name: TimeToFrame
+  nameWithType: Rhubarb.TimeToFrame
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.TimeToFrame
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_FrameToTime_System_Int32_
+  name: FrameToTime
+  nameWithType: Rhubarb.FrameToTime
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToTime
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_StringToFrame_System_String_
+  name: StringToFrame
+  nameWithType: Rhubarb.StringToFrame
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.StringToFrame
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_FrameToString_System_Int32_
+  name: FrameToString
+  nameWithType: Rhubarb.FrameToString
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.FrameToString
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_GetPhonemeType_System_String_
+  name: GetPhonemeType
+  nameWithType: Rhubarb.GetPhonemeType
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeType
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_GetPhonemeName_Gasimo_FaceToons_Mouth_Rhubarb_RhubarbMouthShapes_
+  name: GetPhonemeName
+  nameWithType: Rhubarb.GetPhonemeName
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetPhonemeName
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html#Gasimo_FaceToons_Mouth_Rhubarb_Rhubarb_GetDefaultPhoneme
+  name: GetDefaultPhoneme
+  nameWithType: Rhubarb.GetDefaultPhoneme
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.GetDefaultPhoneme

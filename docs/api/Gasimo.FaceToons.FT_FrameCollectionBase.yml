@@ -1,0 +1,189 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase
+  id: FT_FrameCollectionBase
+  parent: Gasimo.FaceToons
+  children:
+  - Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  - Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  langs:
+  - csharp
+  - vb
+  name: FT_FrameCollectionBase
+  nameWithType: FT_FrameCollectionBase
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_FrameCollectionBase
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  summary: Base class for the collection of frames. Contains methods for creating and updating a Texture2DArray from the frames.
+  example: []
+  syntax:
+    content: 'public abstract class FT_FrameCollectionBase : ScriptableObject'
+    content.vb: Public MustInherit Class FT_FrameCollectionBase Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  derivedClasses:
+  - Gasimo.FaceToons.FT_FrameCollectionBase`1
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  commentId: F:Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  id: bakedArray
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase
+  langs:
+  - csharp
+  - vb
+  name: bakedArray
+  nameWithType: FT_FrameCollectionBase.bakedArray
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: bakedArray
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+    startLine: 162
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  syntax:
+    content: >-
+      [SerializeField]
+
+      [Tooltip("Texture array containing all the frames in the collection. Read-only. Please use the custom inspector to regenerate this field.")]
+
+      protected Texture2DArray bakedArray
+    return:
+      type: UnityEngine.Texture2DArray
+    content.vb: >-
+      <SerializeField>
+
+      <Tooltip("Texture array containing all the frames in the collection. Read-only. Please use the custom inspector to regenerate this field.")>
+
+      Protected bakedArray As Texture2DArray
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Texture array containing all the frames in the collection. Read-only. Please use the custom inspector to regenerate this field.
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  commentId: P:Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  id: TextureArray
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase
+  langs:
+  - csharp
+  - vb
+  name: TextureArray
+  nameWithType: FT_FrameCollectionBase.TextureArray
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: TextureArray
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Collections/FT_FrameCollectionBase.cs
+    startLine: 167
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  summary: Read-only Texture array containing made from all the frames in this collection.
+  example: []
+  syntax:
+    content: public Texture2DArray TextureArray { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Texture2DArray
+    content.vb: Public ReadOnly Property TextureArray As Texture2DArray
+  overload: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray*
+references:
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.Texture2DArray
+  commentId: T:UnityEngine.Texture2DArray
+  parent: UnityEngine
+  isExternal: true
+  name: Texture2DArray
+  nameWithType: Texture2DArray
+  fullName: UnityEngine.Texture2DArray
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray*
+  commentId: Overload:Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  href: Gasimo.FaceToons.FT_FrameCollectionBase.html#Gasimo_FaceToons_FT_FrameCollectionBase_TextureArray
+  name: TextureArray
+  nameWithType: FT_FrameCollectionBase.TextureArray
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray

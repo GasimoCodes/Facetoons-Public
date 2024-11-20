@@ -1,0 +1,84 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline.Editor
+  id: Gasimo.FaceToons.Mouth.Timeline.Editor
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToons.Mouth.Timeline.Editor
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline.Editor
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon.Editor
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.html
+  name: RhubarbFTSettings
+  nameWithType: RhubarbFTSettings
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.html
+  name: RhubarbTimelineWindow
+  nameWithType: RhubarbTimelineWindow
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess.html
+  name: RhubarbEditorProcess
+  nameWithType: RhubarbEditorProcess
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline.Editor
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline.Editor
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html

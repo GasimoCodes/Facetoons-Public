@@ -1,7 +1,7 @@
 {
   "name": "com.gasimo.facetoons",
-  "version": "0.1.0",
-  "displayName": "Face Toons",
+  "version": "0.2.0",
+  "displayName": "FaceToons",
   "description": "Cartoony shaders + animator tools",
   "unity": "6000.0",
   "documentationUrl": "https://gasimo.dev/FaceToons/",

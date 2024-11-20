@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
+using Gasimo.FaceToons;
 
 namespace Gasimo.FaceToons.Mouth
 {
@@ -8,6 +9,8 @@ namespace Gasimo.FaceToons.Mouth
     /// Version of <see cref="IMouthRenderer"/> that uses a <see cref="DecalProjector"/> to render the mouth. Used by <see cref="MouthAnimatorBase"/>.
     /// </summary>
     [RequireComponent(typeof(DecalProjector))]
+    [HelpURL(FT_Const.DocsURL + "manual/Mouth/mouthrenderer.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Mouth Renderer (URP Decal)")]
     public class MouthDecalRenderer : MonoBehaviour, IMouthRenderer
     {
         [SerializeField]

@@ -5,6 +5,9 @@ namespace Gasimo.FaceToons.Mouth
     /// <summary>
     /// Basic mouth animator that uses a single texture frame variants for mouth expressions.
     /// </summary>
+    /// 
+    [HelpURL(FT_Const.DocsURL + "manual/Mouth/mouthanimator.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Mouth Animator")]
     public class MouthAnimatorSingle : MouthAnimatorBase<FT_FrameMouth>
     {
 
@@ -37,5 +40,8 @@ namespace Gasimo.FaceToons.Mouth
             mouthRenderer.SetIndex(index);
         }
 
+        public override void ForceUpdate()
+        {
+        }
     }
 }

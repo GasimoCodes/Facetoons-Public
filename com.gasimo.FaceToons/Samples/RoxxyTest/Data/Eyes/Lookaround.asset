@@ -22,3 +22,6 @@ MonoBehaviour:
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
   openIndex: 1
   blinkIndex: 6
+  blinkAnimationSpeed: 0.05
+  closedEyeHoldTime: 0.01
+  blinkType: 1

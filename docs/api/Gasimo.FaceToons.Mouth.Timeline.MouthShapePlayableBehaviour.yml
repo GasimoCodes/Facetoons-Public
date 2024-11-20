@@ -1,0 +1,349 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  id: MouthShapePlayableBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+  - Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthShape
+  langs:
+  - csharp
+  - vb
+  name: MouthShapePlayableBehaviour
+  nameWithType: MouthShapePlayableBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthShapePlayableBehaviour
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+    startLine: 21
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  syntax:
+    content: >-
+      [Serializable]
+
+      public class MouthShapePlayableBehaviour : MouthPlayableBehaviourBase
+    content.vb: >-
+      <Serializable>
+
+      Public Class MouthShapePlayableBehaviour Inherits MouthPlayableBehaviourBase
+  inheritance:
+  - System.Object
+  - UnityEngine.Playables.PlayableBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  inheritedMembers:
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.Frames
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthShape
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthShape
+  id: MouthShape
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  langs:
+  - csharp
+  - vb
+  name: MouthShape
+  nameWithType: MouthShapePlayableBehaviour.MouthShape
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthShape
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthShape
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+    startLine: 24
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  syntax:
+    content: public RhubarbMouthShapes MouthShape
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+    content.vb: Public MouthShape As RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+  commentId: P:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+  id: MouthIndex
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  langs:
+  - csharp
+  - vb
+  name: MouthIndex
+  nameWithType: MouthShapePlayableBehaviour.MouthIndex
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+    startLine: 25
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  example: []
+  syntax:
+    content: public override int MouthIndex { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Overrides ReadOnly Property MouthIndex As Integer
+  overridden: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.MouthIndex
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex*
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+  commentId: P:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+  id: ClipName
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour
+  langs:
+  - csharp
+  - vb
+  name: ClipName
+  nameWithType: MouthShapePlayableBehaviour.ClipName
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ClipName
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Clips/MouthShapeClip.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  example: []
+  syntax:
+    content: public override string ClipName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Overrides ReadOnly Property ClipName As String
+  overridden: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.ClipName
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName*
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Playables.PlayableBehaviour
+  commentId: T:UnityEngine.Playables.PlayableBehaviour
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableBehaviour
+  nameWithType: PlayableBehaviour
+  fullName: UnityEngine.Playables.PlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html
+  name: MouthPlayableBehaviourBase
+  nameWithType: MouthPlayableBehaviourBase
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.Frames
+  commentId: P:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.Frames
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_Frames
+  name: Frames
+  nameWithType: MouthPlayableBehaviourBase.Frames
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.Frames
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_GetColor
+  name: GetColor()
+  nameWithType: MouthPlayableBehaviourBase.GetColor()
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor()
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor
+    name: GetColor
+    href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_GetColor
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.GetColor
+    name: GetColor
+    href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_GetColor
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToons.Mouth.Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.MouthIndex
+  commentId: P:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.MouthIndex
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_MouthIndex
+  name: MouthIndex
+  nameWithType: MouthPlayableBehaviourBase.MouthIndex
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.MouthIndex
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.html#Gasimo_FaceToons_Mouth_Timeline_MouthShapePlayableBehaviour_MouthIndex
+  name: MouthIndex
+  nameWithType: MouthShapePlayableBehaviour.MouthIndex
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.MouthIndex
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.ClipName
+  commentId: P:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.ClipName
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableBehaviourBase_ClipName
+  name: ClipName
+  nameWithType: MouthPlayableBehaviourBase.ClipName
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.ClipName
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.html#Gasimo_FaceToons_Mouth_Timeline_MouthShapePlayableBehaviour_ClipName
+  name: ClipName
+  nameWithType: MouthShapePlayableBehaviour.ClipName
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.ClipName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String

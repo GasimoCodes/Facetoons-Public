@@ -13,6 +13,11 @@ namespace Gasimo.FaceToons
         // Prevents this texture from being used in builds as mouths are solely used to be compiled into TextureArrays.
         [SerializeField]
         protected Texture2D front;
+        public Texture2D Front
+        {
+            get => front;
+            set => front = value;
+        }
 #endif
 
         public override Texture2D[] GetTextures()

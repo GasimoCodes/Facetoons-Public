@@ -1,0 +1,321 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  commentId: T:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  id: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  parent: Gasimo.FaceToons.Eyes.Timeline
+  children:
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.FollowObject
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  langs:
+  - csharp
+  - vb
+  name: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  nameWithType: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyePlayableAssetOverrideBehaviour
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+    startLine: 18
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  syntax:
+    content: >-
+      [Serializable]
+
+      public class EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour : EyePlayableAssetBase.EyePlayableBehaviourBase
+    content.vb: >-
+      <Serializable>
+
+      Public Class EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour Inherits EyePlayableAssetBase.EyePlayableBehaviourBase
+  inheritance:
+  - System.Object
+  - UnityEngine.Playables.PlayableBehaviour
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  inheritedMembers:
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.FollowObject
+  commentId: F:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.FollowObject
+  id: FollowObject
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  langs:
+  - csharp
+  - vb
+  name: FollowObject
+  nameWithType: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.FollowObject
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.FollowObject
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FollowObject
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+    startLine: 21
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  syntax:
+    content: public GameObject FollowObject
+    return:
+      type: UnityEngine.GameObject
+    content.vb: Public FollowObject As GameObject
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  id: lookAtPosition
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour
+  langs:
+  - csharp
+  - vb
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: lookAtPosition
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetFollowObject.cs
+    startLine: 24
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  example: []
+  syntax:
+    content: public override Vector3 lookAtPosition { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Overrides ReadOnly Property lookAtPosition As Vector3
+  overridden: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition*
+references:
+- uid: Gasimo.FaceToons.Eyes.Timeline
+  commentId: N:Gasimo.FaceToons.Eyes.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes.Timeline
+  nameWithType: Gasimo.FaceToons.Eyes.Timeline
+  fullName: Gasimo.FaceToons.Eyes.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Eyes.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Eyes.Timeline.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Playables.PlayableBehaviour
+  commentId: T:UnityEngine.Playables.PlayableBehaviour
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableBehaviour
+  nameWithType: PlayableBehaviour
+  fullName: UnityEngine.Playables.PlayableBehaviour
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  commentId: T:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  parent: Gasimo.FaceToons.Eyes.Timeline
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  name: EyePlayableAssetBase.EyePlayableBehaviourBase
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_eyeClosedAmount
+  name: eyeClosedAmount
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_eyeSet
+  name: eyeSet
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  commentId: F:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_binding
+  name: binding
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  isExternal: true
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  name: ProcessFrame(Playable, FrameData, object)
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(Playable, FrameData, object)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, object)
+  nameWithType.vb: EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(Playable, FrameData, Object)
+  fullName.vb: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, Object)
+  name.vb: ProcessFrame(Playable, FrameData, Object)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_lookAtPosition
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetFollowObject_EyePlayableAssetOverrideBehaviour_lookAtPosition
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.lookAtPosition
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3

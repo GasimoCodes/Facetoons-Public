@@ -1,0 +1,213 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor
+  commentId: T:Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor
+  id: MouthLipSyncAssetEditor
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI
+  langs:
+  - csharp
+  - vb
+  name: MouthLipSyncAssetEditor
+  nameWithType: MouthLipSyncAssetEditor
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthLipSyncAssetEditor
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 84
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  syntax:
+    content: >-
+      [CustomEditor(typeof(MouthLipSyncClip))]
+
+      public class MouthLipSyncAssetEditor : Editor
+    content.vb: >-
+      <CustomEditor(GetType(MouthLipSyncClip))>
+
+      Public Class MouthLipSyncAssetEditor Inherits Editor
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - UnityEditor.Editor
+  attributes:
+  - type: UnityEditor.CustomEditor
+    ctor: UnityEditor.CustomEditor.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI
+  commentId: M:Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI
+  id: CreateInspectorGUI
+  parent: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor
+  langs:
+  - csharp
+  - vb
+  name: CreateInspectorGUI()
+  nameWithType: MouthLipSyncAssetEditor.CreateInspectorGUI()
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: CreateInspectorGUI
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 88
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: <p>Implement this method to make a custom UIElements inspector.</p>
+  example: []
+  syntax:
+    content: public override VisualElement CreateInspectorGUI()
+    return:
+      type: UnityEngine.UIElements.VisualElement
+    content.vb: Public Overrides Function CreateInspectorGUI() As VisualElement
+  overridden: UnityEditor.Editor.CreateInspectorGUI
+  overload: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI*
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: UnityEditor.Editor
+  commentId: T:UnityEditor.Editor
+  parent: UnityEditor
+  isExternal: true
+  name: Editor
+  nameWithType: Editor
+  fullName: UnityEditor.Editor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEditor
+  commentId: N:UnityEditor
+  isExternal: true
+  name: UnityEditor
+  nameWithType: UnityEditor
+  fullName: UnityEditor
+- uid: UnityEditor.Editor.CreateInspectorGUI
+  commentId: M:UnityEditor.Editor.CreateInspectorGUI
+  parent: UnityEditor.Editor
+  isExternal: true
+  name: CreateInspectorGUI()
+  nameWithType: Editor.CreateInspectorGUI()
+  fullName: UnityEditor.Editor.CreateInspectorGUI()
+  spec.csharp:
+  - uid: UnityEditor.Editor.CreateInspectorGUI
+    name: CreateInspectorGUI
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Editor.CreateInspectorGUI
+    name: CreateInspectorGUI
+    isExternal: true
+  - name: (
+  - name: )
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI*
+  commentId: Overload:Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI
+  href: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.html#Gasimo_FaceToons_Editor_MouthLipSyncAssetEditor_CreateInspectorGUI
+  name: CreateInspectorGUI
+  nameWithType: MouthLipSyncAssetEditor.CreateInspectorGUI
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.CreateInspectorGUI
+- uid: UnityEngine.UIElements.VisualElement
+  commentId: T:UnityEngine.UIElements.VisualElement
+  parent: UnityEngine.UIElements
+  isExternal: true
+  name: VisualElement
+  nameWithType: VisualElement
+  fullName: UnityEngine.UIElements.VisualElement
+- uid: UnityEngine.UIElements
+  commentId: N:UnityEngine.UIElements
+  isExternal: true
+  name: UnityEngine.UIElements
+  nameWithType: UnityEngine.UIElements
+  fullName: UnityEngine.UIElements
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UIElements
+    name: UIElements
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.UIElements
+    name: UIElements
+    isExternal: true

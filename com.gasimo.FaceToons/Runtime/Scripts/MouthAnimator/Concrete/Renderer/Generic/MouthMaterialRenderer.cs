@@ -2,6 +2,8 @@ using UnityEngine;
 
 namespace Gasimo.FaceToons.Mouth
 {
+    [HelpURL(FT_Const.DocsURL + "manual/Mouth/mouthrenderer.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Mouth Renderer (Material)")]
     public class MouthMaterialRenderer : MonoBehaviour, IMouthRenderer
     {
         [SerializeField]

@@ -48,6 +48,14 @@ namespace Gasimo.FaceToons.Mouth.Timeline
             {
                 m_TrackBinding.SetSpriteIndex(m_DefaultMouthShape);
             }
+
+
+#if UNITY_EDITOR
+            // Ensure the track is updated in edit mode. In play mode this is handled by the MouthAnimator in Update().
+            if (m_TrackBinding != null)
+                m_TrackBinding.ForceUpdate();
+#endif
+
         }
     }
 }

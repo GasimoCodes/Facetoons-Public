@@ -8,8 +8,8 @@ namespace Gasimo.FaceToons.Eyes
     /// Full implementation of the EyeAnimatorBase for use with the FaceToon Shader and Unity Materials.
     /// For custom implementations, use the <see cref="EyeAnimatorBase"/> class."/>
     /// </summary>
-    [ExecuteInEditMode]
     [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyeanimator.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Eye Animator")]
     public class EyeAnimator : EyeAnimatorBase
     {
 
@@ -76,7 +76,7 @@ namespace Gasimo.FaceToons.Eyes
                 eyeClosedAmount.x = (int)value.x;
                 eyeClosedAmount.y = (int)value.y;
 
-                Update();
+                ForceUpdate();
                 eyeMaterial.SetFloat("_EyeCoverIndexL", eyeClosedAmount.x);
                 eyeMaterial.SetFloat("_EyeCoverIndexR", eyeClosedAmount.y);
             }
@@ -147,7 +147,8 @@ namespace Gasimo.FaceToons.Eyes
             }
         }
 
-        public void Update()
+
+        public override void ForceUpdate()
         {
             Vector3 lookAtVectorFinal = Vector3.zero;
 
@@ -159,21 +160,16 @@ namespace Gasimo.FaceToons.Eyes
             eyeMaterial.SetVector("_LookDir", LookAtDir2D);
         }
 
-        public override void ForceUpdate()
-        {
-            Update();
-        }
-
         private void OnDrawGizmosSelected()
         {
-            Update();
+            ForceUpdate();
+            UpdateMaterial();
+
             Gizmos.color = Color.red;
             Gizmos.DrawLine(EyeObjectReference.position, lookAtPosition);
-            UpdateMaterial();
         }
         private void OnDrawGizmos()
         {
-            Update();
             Gizmos.color = Color.red;
             Gizmos.DrawSphere(lookAtPosition, 0.05f);
         }

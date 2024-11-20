@@ -30,5 +30,6 @@ namespace Gasimo.FaceToons
     public static class  FT_Const
     {
         public const string DocsURL = "https://gasimo.dev/FaceToons/";
+        public const string ScriptCategoryPath = "Gasimo/FaceToons/";
     }
 }

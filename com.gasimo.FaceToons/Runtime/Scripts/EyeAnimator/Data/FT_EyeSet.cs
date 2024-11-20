@@ -47,24 +47,5 @@ namespace Gasimo.FaceToons.Eyes
             newSet.Iris = other.Iris != null ? other.Iris : newSet.Iris;
             return newSet;
         }
-
-
-
-        /// <summary>
-        /// Use this set to create an asset for a single set of eyes. Common use is for defining different eye sets for different moods or situations.
-        /// </summary>
-        [CreateAssetMenu(fileName = "Eye Set", menuName = "Gasimo/Face Toons/Sets/Eye Set")]
-        public class FT_EyeSetAsset : ScriptableObject
-        {
-            public FT_EyeSet EyeSet;
-
-            // Cast to eyeSet
-            public static implicit operator FT_EyeSet(FT_EyeSetAsset asset)
-            {
-                return asset.EyeSet;
-            }
-        }
-
-
     }
 }

@@ -1,0 +1,440 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  commentId: T:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  id: MouthLipSyncClipEditor
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  - Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  - Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  - Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave(UnityEngine.AudioClip)
+  langs:
+  - csharp
+  - vb
+  name: MouthLipSyncClipEditor
+  nameWithType: MouthLipSyncClipEditor
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthLipSyncClipEditor
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: Custom Editor for the Timeline clip. Takes care of replacing the clip name and assigning duration property.
+  example: []
+  syntax:
+    content: >-
+      [CustomTimelineEditor(typeof(MouthLipSyncClip))]
+
+      public class MouthLipSyncClipEditor : ClipEditor
+    content.vb: >-
+      <CustomTimelineEditor(GetType(MouthLipSyncClip))>
+
+      Public Class MouthLipSyncClipEditor Inherits ClipEditor
+  inheritance:
+  - System.Object
+  - UnityEditor.Timeline.ClipEditor
+  attributes:
+  - type: UnityEditor.Timeline.CustomTimelineEditorAttribute
+    ctor: UnityEditor.Timeline.CustomTimelineEditorAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  commentId: M:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  id: DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  parent: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  langs:
+  - csharp
+  - vb
+  name: DrawBackground(TimelineClip, ClipBackgroundRegion)
+  nameWithType: MouthLipSyncClipEditor.DrawBackground(TimelineClip, ClipBackgroundRegion)
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip, UnityEditor.Timeline.ClipBackgroundRegion)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: DrawBackground
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 21
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void DrawBackground(TimelineClip clip, ClipBackgroundRegion region)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    - id: region
+      type: UnityEditor.Timeline.ClipBackgroundRegion
+    content.vb: Public Overrides Sub DrawBackground(clip As TimelineClip, region As ClipBackgroundRegion)
+  overridden: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  overload: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground*
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave(UnityEngine.AudioClip)
+  commentId: M:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave(UnityEngine.AudioClip)
+  id: RenderAudioWave(UnityEngine.AudioClip)
+  parent: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  langs:
+  - csharp
+  - vb
+  name: RenderAudioWave(AudioClip)
+  nameWithType: MouthLipSyncClipEditor.RenderAudioWave(AudioClip)
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave(UnityEngine.AudioClip)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RenderAudioWave
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 43
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  syntax:
+    content: public void RenderAudioWave(AudioClip clip)
+    parameters:
+    - id: clip
+      type: UnityEngine.AudioClip
+    content.vb: Public Sub RenderAudioWave(clip As AudioClip)
+  overload: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave*
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  commentId: M:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  id: OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  parent: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  langs:
+  - csharp
+  - vb
+  name: OnClipChanged(TimelineClip)
+  nameWithType: MouthLipSyncClipEditor.OnClipChanged(TimelineClip)
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnClipChanged
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 58
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void OnClipChanged(TimelineClip clip)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    content.vb: Public Overrides Sub OnClipChanged(clip As TimelineClip)
+  overridden: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  overload: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged*
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  commentId: M:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  id: OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  parent: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor
+  langs:
+  - csharp
+  - vb
+  name: OnCreate(TimelineClip, TrackAsset, TimelineClip)
+  nameWithType: MouthLipSyncClipEditor.OnCreate(TimelineClip, TrackAsset, TimelineClip)
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip, UnityEngine.Timeline.TrackAsset, UnityEngine.Timeline.TimelineClip)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnCreate
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthLipSyncClipEditor.cs
+    startLine: 76
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void OnCreate(TimelineClip clip, TrackAsset track, TimelineClip clonedFrom)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    - id: track
+      type: UnityEngine.Timeline.TrackAsset
+    - id: clonedFrom
+      type: UnityEngine.Timeline.TimelineClip
+    content.vb: Public Overrides Sub OnCreate(clip As TimelineClip, track As TrackAsset, clonedFrom As TimelineClip)
+  overridden: UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  overload: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate*
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEditor.Timeline.ClipEditor
+  commentId: T:UnityEditor.Timeline.ClipEditor
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: ClipEditor
+  nameWithType: ClipEditor
+  fullName: UnityEditor.Timeline.ClipEditor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEditor.Timeline
+  commentId: N:UnityEditor.Timeline
+  isExternal: true
+  name: UnityEditor.Timeline
+  nameWithType: UnityEditor.Timeline
+  fullName: UnityEditor.Timeline
+  spec.csharp:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+- uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  commentId: M:UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: DrawBackground(TimelineClip, ClipBackgroundRegion)
+  nameWithType: ClipEditor.DrawBackground(TimelineClip, ClipBackgroundRegion)
+  fullName: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip, UnityEditor.Timeline.ClipBackgroundRegion)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+    name: DrawBackground
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEditor.Timeline.ClipBackgroundRegion
+    name: ClipBackgroundRegion
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+    name: DrawBackground
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEditor.Timeline.ClipBackgroundRegion
+    name: ClipBackgroundRegion
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground*
+  commentId: Overload:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground
+  href: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.html#Gasimo_FaceToons_Editor_MouthLipSyncClipEditor_DrawBackground_UnityEngine_Timeline_TimelineClip_UnityEditor_Timeline_ClipBackgroundRegion_
+  name: DrawBackground
+  nameWithType: MouthLipSyncClipEditor.DrawBackground
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.DrawBackground
+- uid: UnityEngine.Timeline.TimelineClip
+  commentId: T:UnityEngine.Timeline.TimelineClip
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TimelineClip
+  nameWithType: TimelineClip
+  fullName: UnityEngine.Timeline.TimelineClip
+- uid: UnityEditor.Timeline.ClipBackgroundRegion
+  commentId: T:UnityEditor.Timeline.ClipBackgroundRegion
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: ClipBackgroundRegion
+  nameWithType: ClipBackgroundRegion
+  fullName: UnityEditor.Timeline.ClipBackgroundRegion
+- uid: UnityEngine.Timeline
+  commentId: N:UnityEngine.Timeline
+  isExternal: true
+  name: UnityEngine.Timeline
+  nameWithType: UnityEngine.Timeline
+  fullName: UnityEngine.Timeline
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave*
+  commentId: Overload:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave
+  href: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.html#Gasimo_FaceToons_Editor_MouthLipSyncClipEditor_RenderAudioWave_UnityEngine_AudioClip_
+  name: RenderAudioWave
+  nameWithType: MouthLipSyncClipEditor.RenderAudioWave
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.RenderAudioWave
+- uid: UnityEngine.AudioClip
+  commentId: T:UnityEngine.AudioClip
+  parent: UnityEngine
+  isExternal: true
+  name: AudioClip
+  nameWithType: AudioClip
+  fullName: UnityEngine.AudioClip
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  commentId: M:UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: OnClipChanged(TimelineClip)
+  nameWithType: ClipEditor.OnClipChanged(TimelineClip)
+  fullName: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+    name: OnClipChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+    name: OnClipChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged*
+  commentId: Overload:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged
+  href: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.html#Gasimo_FaceToons_Editor_MouthLipSyncClipEditor_OnClipChanged_UnityEngine_Timeline_TimelineClip_
+  name: OnClipChanged
+  nameWithType: MouthLipSyncClipEditor.OnClipChanged
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnClipChanged
+- uid: UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  commentId: M:UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: OnCreate(TimelineClip, TrackAsset, TimelineClip)
+  nameWithType: ClipEditor.OnCreate(TimelineClip, TrackAsset, TimelineClip)
+  fullName: UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip, UnityEngine.Timeline.TrackAsset, UnityEngine.Timeline.TimelineClip)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+    name: OnCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.OnCreate(UnityEngine.Timeline.TimelineClip,UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TimelineClip)
+    name: OnCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate*
+  commentId: Overload:Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate
+  href: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.html#Gasimo_FaceToons_Editor_MouthLipSyncClipEditor_OnCreate_UnityEngine_Timeline_TimelineClip_UnityEngine_Timeline_TrackAsset_UnityEngine_Timeline_TimelineClip_
+  name: OnCreate
+  nameWithType: MouthLipSyncClipEditor.OnCreate
+  fullName: Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.OnCreate
+- uid: UnityEngine.Timeline.TrackAsset
+  commentId: T:UnityEngine.Timeline.TrackAsset
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TrackAsset
+  nameWithType: TrackAsset
+  fullName: UnityEngine.Timeline.TrackAsset

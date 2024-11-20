@@ -1,0 +1,399 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  commentId: T:Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  id: MouthDecalRenderer
+  parent: Gasimo.FaceToons.Mouth
+  children:
+  - Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection(UnityEngine.Texture2DArray)
+  - Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped(System.Boolean)
+  - Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex(System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: MouthDecalRenderer
+  nameWithType: MouthDecalRenderer
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthDecalRenderer
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToons.Mouth.URP
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Version of <xref href="Gasimo.FaceToons.Mouth.IMouthRenderer" data-throw-if-not-resolved="false"></xref> that uses a <xref href="UnityEngine.Rendering.Universal.DecalProjector" data-throw-if-not-resolved="false"></xref> to render the mouth. Used by <xref href="Gasimo.FaceToons.Mouth.MouthAnimatorBase" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: >-
+      [RequireComponent(typeof(DecalProjector))]
+
+      public class MouthDecalRenderer : MonoBehaviour, IMouthRenderer
+    content.vb: >-
+      <RequireComponent(GetType(DecalProjector))>
+
+      Public Class MouthDecalRenderer Inherits MonoBehaviour Implements IMouthRenderer
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  implements:
+  - Gasimo.FaceToons.Mouth.IMouthRenderer
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped(System.Boolean)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped(System.Boolean)
+  id: SetFlipped(System.Boolean)
+  parent: Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  langs:
+  - csharp
+  - vb
+  name: SetFlipped(bool)
+  nameWithType: MouthDecalRenderer.SetFlipped(bool)
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped(bool)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetFlipped
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToons.Mouth.URP
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Set the mouth to be flipped or not.
+  remarks: Used for characters that have view-angle dependent mouth sprites or similar such as <xref href="Gasimo.FaceToons.Mouth.MouthAnimatorDouble" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public void SetFlipped(bool flipped = false)
+    parameters:
+    - id: flipped
+      type: System.Boolean
+      description: Should the texture be flipped?
+    content.vb: Public Sub SetFlipped(flipped As Boolean = False)
+  overload: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped*
+  implements:
+  - Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(System.Boolean)
+  nameWithType.vb: MouthDecalRenderer.SetFlipped(Boolean)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped(Boolean)
+  name.vb: SetFlipped(Boolean)
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex(System.Int32)
+  id: SetIndex(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  langs:
+  - csharp
+  - vb
+  name: SetIndex(int)
+  nameWithType: MouthDecalRenderer.SetIndex(int)
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex(int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+    startLine: 32
+  assemblies:
+  - Gasimo.FaceToons.Mouth.URP
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Selects the **texture** to be displayed on this renderer from the <xref href="UnityEngine.Texture2DArray" data-throw-if-not-resolved="false"></xref> collection and applies it.
+  example: []
+  syntax:
+    content: public void SetIndex(int Index)
+    parameters:
+    - id: Index
+      type: System.Int32
+      description: Index of **texture** to be displayed.
+    content.vb: Public Sub SetIndex(Index As Integer)
+  overload: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex*
+  implements:
+  - Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(System.Int32)
+  nameWithType.vb: MouthDecalRenderer.SetIndex(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex(Integer)
+  name.vb: SetIndex(Integer)
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection(UnityEngine.Texture2DArray)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection(UnityEngine.Texture2DArray)
+  id: SetCollection(UnityEngine.Texture2DArray)
+  parent: Gasimo.FaceToons.Mouth.MouthDecalRenderer
+  langs:
+  - csharp
+  - vb
+  name: SetCollection(Texture2DArray)
+  nameWithType: MouthDecalRenderer.SetCollection(Texture2DArray)
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection(UnityEngine.Texture2DArray)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetCollection
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/Renderer/URP/MouthDecalRenderer.cs
+    startLine: 37
+  assemblies:
+  - Gasimo.FaceToons.Mouth.URP
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Set the mouth collection to be used on this renderer.
+  example: []
+  syntax:
+    content: public void SetCollection(Texture2DArray frame)
+    parameters:
+    - id: frame
+      type: UnityEngine.Texture2DArray
+    content.vb: Public Sub SetCollection(frame As Texture2DArray)
+  overload: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection*
+  implements:
+  - Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+references:
+- uid: Gasimo.FaceToons.Mouth.IMouthRenderer
+  commentId: T:Gasimo.FaceToons.Mouth.IMouthRenderer
+  parent: Gasimo.FaceToons.Mouth
+  href: Gasimo.FaceToons.Mouth.IMouthRenderer.html
+  name: IMouthRenderer
+  nameWithType: IMouthRenderer
+  fullName: Gasimo.FaceToons.Mouth.IMouthRenderer
+- uid: UnityEngine.Rendering.Universal.DecalProjector
+  commentId: T:UnityEngine.Rendering.Universal.DecalProjector
+  isExternal: true
+  name: DecalProjector
+  nameWithType: DecalProjector
+  fullName: UnityEngine.Rendering.Universal.DecalProjector
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  parent: Gasimo.FaceToons.Mouth
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html
+  name: MouthAnimatorBase
+  nameWithType: MouthAnimatorBase
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+- uid: Gasimo.FaceToons.Mouth
+  commentId: N:Gasimo.FaceToons.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth
+  nameWithType: Gasimo.FaceToons.Mouth
+  fullName: Gasimo.FaceToons.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.html
+  name: MouthAnimatorDouble
+  nameWithType: MouthAnimatorDouble
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped*
+  commentId: Overload:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped
+  href: Gasimo.FaceToons.Mouth.MouthDecalRenderer.html#Gasimo_FaceToons_Mouth_MouthDecalRenderer_SetFlipped_System_Boolean_
+  name: SetFlipped
+  nameWithType: MouthDecalRenderer.SetFlipped
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetFlipped
+- uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(System.Boolean)
+  commentId: M:Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(System.Boolean)
+  parent: Gasimo.FaceToons.Mouth.IMouthRenderer
+  isExternal: true
+  href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetFlipped_System_Boolean_
+  name: SetFlipped(bool)
+  nameWithType: IMouthRenderer.SetFlipped(bool)
+  fullName: Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(bool)
+  nameWithType.vb: IMouthRenderer.SetFlipped(Boolean)
+  fullName.vb: Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(Boolean)
+  name.vb: SetFlipped(Boolean)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(System.Boolean)
+    name: SetFlipped
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetFlipped_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetFlipped(System.Boolean)
+    name: SetFlipped
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetFlipped_System_Boolean_
+  - name: (
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: UnityEngine.Texture2DArray
+  commentId: T:UnityEngine.Texture2DArray
+  parent: UnityEngine
+  isExternal: true
+  name: Texture2DArray
+  nameWithType: Texture2DArray
+  fullName: UnityEngine.Texture2DArray
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex*
+  commentId: Overload:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex
+  href: Gasimo.FaceToons.Mouth.MouthDecalRenderer.html#Gasimo_FaceToons_Mouth_MouthDecalRenderer_SetIndex_System_Int32_
+  name: SetIndex
+  nameWithType: MouthDecalRenderer.SetIndex
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetIndex
+- uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.IMouthRenderer
+  isExternal: true
+  href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetIndex_System_Int32_
+  name: SetIndex(int)
+  nameWithType: IMouthRenderer.SetIndex(int)
+  fullName: Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(int)
+  nameWithType.vb: IMouthRenderer.SetIndex(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(Integer)
+  name.vb: SetIndex(Integer)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(System.Int32)
+    name: SetIndex
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetIndex_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetIndex(System.Int32)
+    name: SetIndex
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetIndex_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection*
+  commentId: Overload:Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection
+  href: Gasimo.FaceToons.Mouth.MouthDecalRenderer.html#Gasimo_FaceToons_Mouth_MouthDecalRenderer_SetCollection_UnityEngine_Texture2DArray_
+  name: SetCollection
+  nameWithType: MouthDecalRenderer.SetCollection
+  fullName: Gasimo.FaceToons.Mouth.MouthDecalRenderer.SetCollection
+- uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+  commentId: M:Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+  parent: Gasimo.FaceToons.Mouth.IMouthRenderer
+  isExternal: true
+  href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetCollection_UnityEngine_Texture2DArray_
+  name: SetCollection(Texture2DArray)
+  nameWithType: IMouthRenderer.SetCollection(Texture2DArray)
+  fullName: Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+    name: SetCollection
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetCollection_UnityEngine_Texture2DArray_
+  - name: (
+  - uid: UnityEngine.Texture2DArray
+    name: Texture2DArray
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.IMouthRenderer.SetCollection(UnityEngine.Texture2DArray)
+    name: SetCollection
+    href: Gasimo.FaceToons.Mouth.IMouthRenderer.html#Gasimo_FaceToons_Mouth_IMouthRenderer_SetCollection_UnityEngine_Texture2DArray_
+  - name: (
+  - uid: UnityEngine.Texture2DArray
+    name: Texture2DArray
+    isExternal: true
+  - name: )

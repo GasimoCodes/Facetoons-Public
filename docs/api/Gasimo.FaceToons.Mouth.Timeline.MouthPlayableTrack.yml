@@ -1,0 +1,468 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  id: MouthPlayableTrack
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  langs:
+  - csharp
+  - vb
+  name: MouthPlayableTrack
+  nameWithType: MouthPlayableTrack
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthPlayableTrack
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  syntax:
+    content: >-
+      [TrackColor(0.2, 0.5, 0.8)]
+
+      [TrackClipType(typeof(MouthPlayableClipBase))]
+
+      [TrackBindingType(typeof(MouthAnimatorBase))]
+
+      public class MouthPlayableTrack : TrackAsset
+    content.vb: >-
+      <TrackColor(0.2, 0.5, 0.8)>
+
+      <TrackClipType(GetType(MouthPlayableClipBase))>
+
+      <TrackBindingType(GetType(MouthAnimatorBase))>
+
+      Public Class MouthPlayableTrack Inherits TrackAsset
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - UnityEngine.Playables.PlayableAsset
+  - UnityEngine.Timeline.TrackAsset
+  attributes:
+  - type: UnityEngine.Timeline.TrackColorAttribute
+    ctor: UnityEngine.Timeline.TrackColorAttribute.#ctor(System.Single,System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0.2
+    - type: System.Single
+      value: 0.5
+    - type: System.Single
+      value: 0.8
+  - type: UnityEngine.Timeline.TrackClipTypeAttribute
+    ctor: UnityEngine.Timeline.TrackClipTypeAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase
+  - type: UnityEngine.Timeline.TrackBindingTypeAttribute
+    ctor: UnityEngine.Timeline.TrackBindingTypeAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  id: CreateLayerMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  langs:
+  - csharp
+  - vb
+  name: CreateLayerMixer(PlayableGraph, GameObject, int)
+  nameWithType: MouthPlayableTrack.CreateLayerMixer(PlayableGraph, GameObject, int)
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: CreateLayerMixer
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  example: []
+  syntax:
+    content: public Playable CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount)
+    parameters:
+    - id: graph
+      type: UnityEngine.Playables.PlayableGraph
+    - id: go
+      type: UnityEngine.GameObject
+    - id: inputCount
+      type: System.Int32
+    return:
+      type: UnityEngine.Playables.Playable
+    content.vb: Public Function CreateLayerMixer(graph As PlayableGraph, go As GameObject, inputCount As Integer) As Playable
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer*
+  nameWithType.vb: MouthPlayableTrack.CreateLayerMixer(PlayableGraph, GameObject, Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, Integer)
+  name.vb: CreateLayerMixer(PlayableGraph, GameObject, Integer)
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  id: CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  langs:
+  - csharp
+  - vb
+  name: CreateTrackMixer(PlayableGraph, GameObject, int)
+  nameWithType: MouthPlayableTrack.CreateTrackMixer(PlayableGraph, GameObject, int)
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: CreateTrackMixer
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  example: []
+  syntax:
+    content: public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
+    parameters:
+    - id: graph
+      type: UnityEngine.Playables.PlayableGraph
+    - id: go
+      type: UnityEngine.GameObject
+    - id: inputCount
+      type: System.Int32
+    return:
+      type: UnityEngine.Playables.Playable
+    content.vb: Public Overrides Function CreateTrackMixer(graph As PlayableGraph, go As GameObject, inputCount As Integer) As Playable
+  overridden: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer*
+  nameWithType.vb: MouthPlayableTrack.CreateTrackMixer(PlayableGraph, GameObject, Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, Integer)
+  name.vb: CreateTrackMixer(PlayableGraph, GameObject, Integer)
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  id: GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  langs:
+  - csharp
+  - vb
+  name: GatherProperties(PlayableDirector, IPropertyCollector)
+  nameWithType: MouthPlayableTrack.GatherProperties(PlayableDirector, IPropertyCollector)
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties(UnityEngine.Playables.PlayableDirector, UnityEngine.Timeline.IPropertyCollector)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GatherProperties
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayableTrack.cs
+    startLine: 26
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  example: []
+  syntax:
+    content: public override void GatherProperties(PlayableDirector director, IPropertyCollector driver)
+    parameters:
+    - id: director
+      type: UnityEngine.Playables.PlayableDirector
+    - id: driver
+      type: UnityEngine.Timeline.IPropertyCollector
+    content.vb: Public Overrides Sub GatherProperties(director As PlayableDirector, driver As IPropertyCollector)
+  overridden: UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties*
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: UnityEngine.Playables.PlayableAsset
+  commentId: T:UnityEngine.Playables.PlayableAsset
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableAsset
+  nameWithType: PlayableAsset
+  fullName: UnityEngine.Playables.PlayableAsset
+- uid: UnityEngine.Timeline.TrackAsset
+  commentId: T:UnityEngine.Timeline.TrackAsset
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TrackAsset
+  nameWithType: TrackAsset
+  fullName: UnityEngine.Timeline.TrackAsset
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: UnityEngine.Timeline
+  commentId: N:UnityEngine.Timeline
+  isExternal: true
+  name: UnityEngine.Timeline
+  nameWithType: UnityEngine.Timeline
+  fullName: UnityEngine.Timeline
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableTrack_CreateLayerMixer_UnityEngine_Playables_PlayableGraph_UnityEngine_GameObject_System_Int32_
+  name: CreateLayerMixer
+  nameWithType: MouthPlayableTrack.CreateLayerMixer
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateLayerMixer
+- uid: UnityEngine.Playables.PlayableGraph
+  commentId: T:UnityEngine.Playables.PlayableGraph
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableGraph
+  nameWithType: PlayableGraph
+  fullName: UnityEngine.Playables.PlayableGraph
+- uid: UnityEngine.GameObject
+  commentId: T:UnityEngine.GameObject
+  parent: UnityEngine
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: UnityEngine.Playables.Playable
+  commentId: T:UnityEngine.Playables.Playable
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: Playable
+  nameWithType: Playable
+  fullName: UnityEngine.Playables.Playable
+- uid: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  commentId: M:UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+  parent: UnityEngine.Timeline.TrackAsset
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: CreateTrackMixer(PlayableGraph, GameObject, int)
+  nameWithType: TrackAsset.CreateTrackMixer(PlayableGraph, GameObject, int)
+  fullName: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, int)
+  nameWithType.vb: TrackAsset.CreateTrackMixer(PlayableGraph, GameObject, Integer)
+  fullName.vb: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject, Integer)
+  name.vb: CreateTrackMixer(PlayableGraph, GameObject, Integer)
+  spec.csharp:
+  - uid: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+    name: CreateTrackMixer
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.PlayableGraph
+    name: PlayableGraph
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Timeline.TrackAsset.CreateTrackMixer(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject,System.Int32)
+    name: CreateTrackMixer
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.PlayableGraph
+    name: PlayableGraph
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableTrack_CreateTrackMixer_UnityEngine_Playables_PlayableGraph_UnityEngine_GameObject_System_Int32_
+  name: CreateTrackMixer
+  nameWithType: MouthPlayableTrack.CreateTrackMixer
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.CreateTrackMixer
+- uid: UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  commentId: M:UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+  parent: UnityEngine.Timeline.TrackAsset
+  isExternal: true
+  name: GatherProperties(PlayableDirector, IPropertyCollector)
+  nameWithType: TrackAsset.GatherProperties(PlayableDirector, IPropertyCollector)
+  fullName: UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector, UnityEngine.Timeline.IPropertyCollector)
+  spec.csharp:
+  - uid: UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+    name: GatherProperties
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.PlayableDirector
+    name: PlayableDirector
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.IPropertyCollector
+    name: IPropertyCollector
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Timeline.TrackAsset.GatherProperties(UnityEngine.Playables.PlayableDirector,UnityEngine.Timeline.IPropertyCollector)
+    name: GatherProperties
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.PlayableDirector
+    name: PlayableDirector
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.IPropertyCollector
+    name: IPropertyCollector
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayableTrack_GatherProperties_UnityEngine_Playables_PlayableDirector_UnityEngine_Timeline_IPropertyCollector_
+  name: GatherProperties
+  nameWithType: MouthPlayableTrack.GatherProperties
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.GatherProperties
+- uid: UnityEngine.Playables.PlayableDirector
+  commentId: T:UnityEngine.Playables.PlayableDirector
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableDirector
+  nameWithType: PlayableDirector
+  fullName: UnityEngine.Playables.PlayableDirector
+- uid: UnityEngine.Timeline.IPropertyCollector
+  commentId: T:UnityEngine.Timeline.IPropertyCollector
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: IPropertyCollector
+  nameWithType: IPropertyCollector
+  fullName: UnityEngine.Timeline.IPropertyCollector

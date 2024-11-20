@@ -1,0 +1,578 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator
+  commentId: T:Gasimo.FaceToons.Eyes.EyeAnimator
+  id: EyeAnimator
+  parent: Gasimo.FaceToons.Eyes
+  children:
+  - Gasimo.FaceToons.Eyes.EyeAnimator.Awake
+  - Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+  - Gasimo.FaceToons.Eyes.EyeAnimator.EyeObjectReference
+  - Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+  - Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate
+  - Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+  - Gasimo.FaceToons.Eyes.EyeAnimator.Update
+  langs:
+  - csharp
+  - vb
+  name: EyeAnimator
+  nameWithType: EyeAnimator
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeAnimator
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 10
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: >-
+    Full implementation of the EyeAnimatorBase for use with the FaceToon Shader and Unity Materials.
+
+    For custom implementations, use the <xref href="Gasimo.FaceToons.Eyes.EyeAnimatorBase" data-throw-if-not-resolved="false"></xref> class."/&gt;
+  example: []
+  syntax:
+    content: >-
+      [ExecuteInEditMode]
+
+      [HelpURL("https://gasimo.dev/FaceToons/manual/Eyes/eyeanimator.html")]
+
+      public class EyeAnimator : EyeAnimatorBase, IEyeController
+    content.vb: >-
+      <ExecuteInEditMode>
+
+      <HelpURL("https://gasimo.dev/FaceToons/manual/Eyes/eyeanimator.html")>
+
+      Public Class EyeAnimator Inherits EyeAnimatorBase Implements IEyeController
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  implements:
+  - Gasimo.FaceToons.Eyes.IEyeController
+  inheritedMembers:
+  - Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform,UnityEngine.Vector3,System.Single)
+  attributes:
+  - type: UnityEngine.ExecuteInEditMode
+    ctor: UnityEngine.ExecuteInEditMode.#ctor
+    arguments: []
+  - type: UnityEngine.HelpURLAttribute
+    ctor: UnityEngine.HelpURLAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: https://gasimo.dev/FaceToons/manual/Eyes/eyeanimator.html
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.EyeObjectReference
+  commentId: F:Gasimo.FaceToons.Eyes.EyeAnimator.EyeObjectReference
+  id: EyeObjectReference
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: EyeObjectReference
+  nameWithType: EyeAnimator.EyeObjectReference
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.EyeObjectReference
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeObjectReference
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: >-
+      [Header("Setup")]
+
+      [Tooltip("The object which will be used as eye origin to calculate the lookAt direction.")]
+
+      public Transform EyeObjectReference
+    return:
+      type: UnityEngine.Transform
+    content.vb: >-
+      <Header("Setup")>
+
+      <Tooltip("The object which will be used as eye origin to calculate the lookAt direction.")>
+
+      Public EyeObjectReference As Transform
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Setup
+  - type: UnityEngine.TooltipAttribute
+    ctor: UnityEngine.TooltipAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: The object which will be used as eye origin to calculate the lookAt direction.
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+  id: EyeSet
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: EyeSet
+  nameWithType: EyeAnimator.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeSet
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 38
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: The Eye Set to be used for the Eye. Modify this property to change the eye set.
+  remarks: >-
+    When implementing this property, ignore any null fields manually. EyeSet may be null or contain null fields. Those
+
+    denote values which should not be changed. It is recommended to use the  <xref href="Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)" data-throw-if-not-resolved="false"></xref> method to merge the new eye set with the current one."/&gt;
+  example: []
+  syntax:
+    content: public override FT_EyeSet EyeSet { get; set; }
+    parameters: []
+    return:
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet
+    content.vb: Public Overrides Property EyeSet As FT_EyeSet
+  overridden: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeSet
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet*
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+  id: EyeClosedAmount
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: EyeClosedAmount
+  nameWithType: EyeAnimator.EyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeClosedAmount
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 62
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: How much should the left/right eye be closed. 0 is the index of the open eye. Increase number to close the eye.
+  remarks: When implementing this property, ignore negatives values and ensure the value does not exceed the number of frames in the collection.
+  example: []
+  syntax:
+    content: public override Vector2 EyeClosedAmount { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Overrides Property EyeClosedAmount As Vector2
+  overridden: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeClosedAmount
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount*
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+  id: LookAtPosition
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: LookAtPosition
+  nameWithType: EyeAnimator.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: LookAtPosition
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 85
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: LookAt position for the eyes in world space.
+  remarks: Ignores (0,0,0) values. Those are used to denote that the LookAt position should not be modified.
+  example: []
+  syntax:
+    content: public override Vector3 LookAtPosition { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Overrides Property LookAtPosition As Vector3
+  overridden: Gasimo.FaceToons.Eyes.EyeAnimatorBase.LookAtPosition
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition*
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.Awake
+  commentId: M:Gasimo.FaceToons.Eyes.EyeAnimator.Awake
+  id: Awake
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: Awake()
+  nameWithType: EyeAnimator.Awake()
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.Awake()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Awake
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 135
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public void Awake()
+    content.vb: Public Sub Awake()
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.Awake*
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.Update
+  commentId: M:Gasimo.FaceToons.Eyes.EyeAnimator.Update
+  id: Update
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: Update()
+  nameWithType: EyeAnimator.Update()
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.Update()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Update
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 149
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public void Update()
+    content.vb: Public Sub Update()
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.Update*
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate
+  commentId: M:Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate
+  id: ForceUpdate
+  parent: Gasimo.FaceToons.Eyes.EyeAnimator
+  langs:
+  - csharp
+  - vb
+  name: ForceUpdate()
+  nameWithType: EyeAnimator.ForceUpdate()
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ForceUpdate
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs
+    startLine: 161
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: Forces the eye to update immediately.
+  remarks: Hook this code to your Material Update code to force the eye to update immediately.
+  example: []
+  syntax:
+    content: public override void ForceUpdate()
+    content.vb: Public Overrides Sub ForceUpdate()
+  overridden: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate
+  overload: Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate*
+references:
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  commentId: T:Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html
+  name: EyeAnimatorBase
+  nameWithType: EyeAnimatorBase
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+- uid: Gasimo.FaceToons.Eyes
+  commentId: N:Gasimo.FaceToons.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes
+  nameWithType: Gasimo.FaceToons.Eyes
+  fullName: Gasimo.FaceToons.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Gasimo.FaceToons.Eyes.IEyeController
+  commentId: T:Gasimo.FaceToons.Eyes.IEyeController
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.IEyeController.html
+  name: IEyeController
+  nameWithType: IEyeController
+  fullName: Gasimo.FaceToons.Eyes.IEyeController
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform,UnityEngine.Vector3,System.Single)
+  commentId: M:Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform,UnityEngine.Vector3,System.Single)
+  parent: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  isExternal: true
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ConvertLookAtToUV_UnityEngine_Transform_UnityEngine_Vector3_System_Single_
+  name: ConvertLookAtToUV(Transform, Vector3, float)
+  nameWithType: EyeAnimatorBase.ConvertLookAtToUV(Transform, Vector3, float)
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform, UnityEngine.Vector3, float)
+  nameWithType.vb: EyeAnimatorBase.ConvertLookAtToUV(Transform, Vector3, Single)
+  fullName.vb: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform, UnityEngine.Vector3, Single)
+  name.vb: ConvertLookAtToUV(Transform, Vector3, Single)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform,UnityEngine.Vector3,System.Single)
+    name: ConvertLookAtToUV
+    href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ConvertLookAtToUV_UnityEngine_Transform_UnityEngine_Vector3_System_Single_
+  - name: (
+  - uid: UnityEngine.Transform
+    name: Transform
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: float
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.single
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ConvertLookAtToUV(UnityEngine.Transform,UnityEngine.Vector3,System.Single)
+    name: ConvertLookAtToUV
+    href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ConvertLookAtToUV_UnityEngine_Transform_UnityEngine_Vector3_System_Single_
+  - name: (
+  - uid: UnityEngine.Transform
+    name: Transform
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Vector3
+    name: Vector3
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Single
+    name: Single
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.single
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  commentId: M:Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  name: MergeWith(FT_EyeSet)
+  nameWithType: FT_EyeSet.MergeWith(FT_EyeSet)
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+    name: MergeWith
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  - name: (
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+    name: MergeWith
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  - name: (
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeSet
+  parent: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_EyeSet
+  name: EyeSet
+  nameWithType: EyeAnimatorBase.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeSet
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_EyeSet
+  name: EyeSet
+  nameWithType: EyeAnimator.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToons.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeClosedAmount
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeClosedAmount
+  parent: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_EyeClosedAmount
+  name: EyeClosedAmount
+  nameWithType: EyeAnimatorBase.EyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase.EyeClosedAmount
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_EyeClosedAmount
+  name: EyeClosedAmount
+  nameWithType: EyeAnimator.EyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.LookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.EyeAnimatorBase.LookAtPosition
+  parent: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_LookAtPosition
+  name: LookAtPosition
+  nameWithType: EyeAnimatorBase.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase.LookAtPosition
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_LookAtPosition
+  name: LookAtPosition
+  nameWithType: EyeAnimator.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.Awake*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.Awake
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_Awake
+  name: Awake
+  nameWithType: EyeAnimator.Awake
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.Awake
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.Update*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.Update
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_Update
+  name: Update
+  nameWithType: EyeAnimator.Update
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.Update
+- uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate
+  commentId: M:Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate
+  parent: Gasimo.FaceToons.Eyes.EyeAnimatorBase
+  href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ForceUpdate
+  name: ForceUpdate()
+  nameWithType: EyeAnimatorBase.ForceUpdate()
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate()
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate
+    name: ForceUpdate
+    href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ForceUpdate
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.EyeAnimatorBase.ForceUpdate
+    name: ForceUpdate
+    href: Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ForceUpdate
+  - name: (
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate
+  href: Gasimo.FaceToons.Eyes.EyeAnimator.html#Gasimo_FaceToons_Eyes_EyeAnimator_ForceUpdate
+  name: ForceUpdate
+  nameWithType: EyeAnimator.ForceUpdate
+  fullName: Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate

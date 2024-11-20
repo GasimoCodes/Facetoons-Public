@@ -5,6 +5,7 @@ namespace Gasimo.FaceToons.Eyes
 {
     [RequireComponent(typeof(EyeAnimator))]
     [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyestatemachine.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Eye State Machine Driver")]
     public class EyeStateMachineDriver : MonoBehaviour
     {
 

@@ -1,0 +1,938 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  commentId: T:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  id: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  parent: Gasimo.FaceToons.Eyes.Timeline
+  children:
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  langs:
+  - csharp
+  - vb
+  name: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyePlayableAssetStateRandomBehaviour
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  syntax:
+    content: >-
+      [Serializable]
+
+      public class EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour : EyePlayableAssetBase.EyePlayableBehaviourBase, IEyeController
+    content.vb: >-
+      <Serializable>
+
+      Public Class EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour Inherits EyePlayableAssetBase.EyePlayableBehaviourBase Implements IEyeController
+  inheritance:
+  - System.Object
+  - UnityEngine.Playables.PlayableBehaviour
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  implements:
+  - Gasimo.FaceToons.Eyes.IEyeController
+  inheritedMembers:
+  - Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  id: clipName
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: clipName
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: clipName
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  syntax:
+    content: public string clipName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property clipName As String
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate
+  commentId: F:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate
+  id: LookAtPositionTemplate
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: LookAtPositionTemplate
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: LookAtPositionTemplate
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 43
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  syntax:
+    content: public Vector3 LookAtPositionTemplate
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public LookAtPositionTemplate As Vector3
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  id: lookAtPosition
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: lookAtPosition
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 53
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  example: []
+  syntax:
+    content: public override Vector3 lookAtPosition { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Overrides ReadOnly Property lookAtPosition As Vector3
+  overridden: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  id: eyeClosedAmount
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: eyeClosedAmount
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: eyeClosedAmount
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 54
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  example: []
+  syntax:
+    content: public override Vector2 eyeClosedAmount { get; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Overrides ReadOnly Property eyeClosedAmount As Vector2
+  overridden: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  id: eyeSet
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: eyeSet
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: eyeSet
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 55
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  example: []
+  syntax:
+    content: public override FT_EyeSet eyeSet { get; }
+    parameters: []
+    return:
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet
+    content.vb: Public Overrides ReadOnly Property eyeSet As FT_EyeSet
+  overridden: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  id: LookAtPosition
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: LookAtPosition
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: LookAtPosition
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 62
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: LookAt position for the eyes in world space.
+  remarks: Ignores (0,0,0) values. Those are used to denote that the LookAt position should not be modified.
+  example: []
+  syntax:
+    content: public Vector3 LookAtPosition { get; set; }
+    parameters: []
+    return:
+      type: UnityEngine.Vector3
+    content.vb: Public Property LookAtPosition As Vector3
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition*
+  implements:
+  - Gasimo.FaceToons.Eyes.IEyeController.LookAtPosition
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  id: EyeSet
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: EyeSet
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeSet
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 70
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: The Eye Set to be used for the Eye. Modify this property to change the eye set.
+  remarks: >-
+    When implementing this property, ignore any null fields manually. EyeSet may be null or contain null fields. Those
+
+    denote values which should not be changed. It is recommended to use the  <xref href="Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)" data-throw-if-not-resolved="false"></xref> method to merge the new eye set with the current one."/&gt;
+  example: []
+  syntax:
+    content: public FT_EyeSet EyeSet { get; set; }
+    parameters: []
+    return:
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet
+    content.vb: Public Property EyeSet As FT_EyeSet
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet*
+  implements:
+  - Gasimo.FaceToons.Eyes.IEyeController.EyeSet
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  id: ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: ProcessFrame(Playable, FrameData, object)
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(Playable, FrameData, object)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, object)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ProcessFrame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 73
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: <p>This function is called during the ProcessFrame phase of the PlayableGraph.</p>
+  example: []
+  syntax:
+    content: public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+    parameters:
+    - id: playable
+      type: UnityEngine.Playables.Playable
+      description: The Playable that owns the current PlayableBehaviour.
+    - id: info
+      type: UnityEngine.Playables.FrameData
+      description: A FrameData structure that contains information about the current frame context.
+    - id: playerData
+      type: System.Object
+      description: The user data of the ScriptPlayableOutput that initiated the process pass.
+    content.vb: Public Overrides Sub ProcessFrame(playable As Playable, info As FrameData, playerData As Object)
+  overridden: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame*
+  nameWithType.vb: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(Playable, FrameData, Object)
+  fullName.vb: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, Object)
+  name.vb: ProcessFrame(Playable, FrameData, Object)
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  id: OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: OnBehaviourPlay(Playable, FrameData)
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(Playable, FrameData)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnBehaviourPlay
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 80
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: <p>This function is called when the Playable play state is changed to Playables.PlayState.Playing.</p>
+  example: []
+  syntax:
+    content: public override void OnBehaviourPlay(Playable playable, FrameData info)
+    parameters:
+    - id: playable
+      type: UnityEngine.Playables.Playable
+      description: The Playable that owns the current PlayableBehaviour.
+    - id: info
+      type: UnityEngine.Playables.FrameData
+      description: A FrameData structure that contains information about the current frame context.
+    content.vb: Public Overrides Sub OnBehaviourPlay(playable As Playable, info As FrameData)
+  overridden: UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  id: OnPlayableCreate(UnityEngine.Playables.Playable)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: OnPlayableCreate(Playable)
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(Playable)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnPlayableCreate
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 85
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: <p>This function is called when the Playable that owns the PlayableBehaviour is created.</p>
+  example: []
+  syntax:
+    content: public override void OnPlayableCreate(Playable playable)
+    parameters:
+    - id: playable
+      type: UnityEngine.Playables.Playable
+      description: The Playable that owns the current PlayableBehaviour.
+    content.vb: Public Overrides Sub OnPlayableCreate(playable As Playable)
+  overridden: UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  id: OnPlayableDestroy(UnityEngine.Playables.Playable)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: OnPlayableDestroy(Playable)
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(Playable)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnPlayableDestroy
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 96
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: <p>This function is called when the Playable that owns the PlayableBehaviour is destroyed.</p>
+  example: []
+  syntax:
+    content: public override void OnPlayableDestroy(Playable playable)
+    parameters:
+    - id: playable
+      type: UnityEngine.Playables.Playable
+      description: The Playable that owns the current PlayableBehaviour.
+    content.vb: Public Overrides Sub OnPlayableDestroy(playable As Playable)
+  overridden: UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy*
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+  id: ForceUpdate
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour
+  langs:
+  - csharp
+  - vb
+  name: ForceUpdate()
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate()
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ForceUpdate
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs
+    startLine: 102
+  assemblies:
+  - Gasimo.FaceToon.Timeline
+  namespace: Gasimo.FaceToons.Eyes.Timeline
+  summary: Forces the eye to update immediately.
+  remarks: Hook this code to your Material Update code to force the eye to update immediately.
+  example: []
+  syntax:
+    content: public void ForceUpdate()
+    content.vb: Public Sub ForceUpdate()
+  overload: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate*
+  implements:
+  - Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate
+references:
+- uid: Gasimo.FaceToons.Eyes.Timeline
+  commentId: N:Gasimo.FaceToons.Eyes.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes.Timeline
+  nameWithType: Gasimo.FaceToons.Eyes.Timeline
+  fullName: Gasimo.FaceToons.Eyes.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Eyes.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Eyes.Timeline.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Playables.PlayableBehaviour
+  commentId: T:UnityEngine.Playables.PlayableBehaviour
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableBehaviour
+  nameWithType: PlayableBehaviour
+  fullName: UnityEngine.Playables.PlayableBehaviour
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  commentId: T:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  parent: Gasimo.FaceToons.Eyes.Timeline
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  name: EyePlayableAssetBase.EyePlayableBehaviourBase
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase
+    name: EyePlayableAssetBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+    name: EyePlayableBehaviourBase
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html
+- uid: Gasimo.FaceToons.Eyes.IEyeController
+  commentId: T:Gasimo.FaceToons.Eyes.IEyeController
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.IEyeController.html
+  name: IEyeController
+  nameWithType: IEyeController
+  fullName: Gasimo.FaceToons.Eyes.IEyeController
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  commentId: F:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_binding
+  name: binding
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.binding
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: Gasimo.FaceToons.Eyes
+  commentId: N:Gasimo.FaceToons.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes
+  nameWithType: Gasimo.FaceToons.Eyes
+  fullName: Gasimo.FaceToons.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_clipName
+  name: clipName
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_lookAtPosition
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.lookAtPosition
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_lookAtPosition
+  name: lookAtPosition
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_eyeClosedAmount
+  name: eyeClosedAmount
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeClosedAmount
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeClosedAmount
+  name: eyeClosedAmount
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount
+- uid: UnityEngine.Vector2
+  commentId: T:UnityEngine.Vector2
+  parent: UnityEngine
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_eyeSet
+  name: eyeSet
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.eyeSet
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeSet
+  name: eyeSet
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToons.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_LookAtPosition
+  name: LookAtPosition
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition
+- uid: Gasimo.FaceToons.Eyes.IEyeController.LookAtPosition
+  commentId: P:Gasimo.FaceToons.Eyes.IEyeController.LookAtPosition
+  parent: Gasimo.FaceToons.Eyes.IEyeController
+  href: Gasimo.FaceToons.Eyes.IEyeController.html#Gasimo_FaceToons_Eyes_IEyeController_LookAtPosition
+  name: LookAtPosition
+  nameWithType: IEyeController.LookAtPosition
+  fullName: Gasimo.FaceToons.Eyes.IEyeController.LookAtPosition
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  commentId: M:Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  name: MergeWith(FT_EyeSet)
+  nameWithType: FT_EyeSet.MergeWith(FT_EyeSet)
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+    name: MergeWith
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  - name: (
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToons.Eyes.FT_EyeSet)
+    name: MergeWith
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_
+  - name: (
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_EyeSet
+  name: EyeSet
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet
+- uid: Gasimo.FaceToons.Eyes.IEyeController.EyeSet
+  commentId: P:Gasimo.FaceToons.Eyes.IEyeController.EyeSet
+  parent: Gasimo.FaceToons.Eyes.IEyeController
+  href: Gasimo.FaceToons.Eyes.IEyeController.html#Gasimo_FaceToons_Eyes_IEyeController_EyeSet
+  name: EyeSet
+  nameWithType: IEyeController.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.IEyeController.EyeSet
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  commentId: M:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  parent: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase
+  isExternal: true
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  name: ProcessFrame(Playable, FrameData, object)
+  nameWithType: EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(Playable, FrameData, object)
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, object)
+  nameWithType.vb: EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(Playable, FrameData, Object)
+  fullName.vb: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, Object)
+  name.vb: ProcessFrame(Playable, FrameData, Object)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  name: ProcessFrame
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame
+- uid: UnityEngine.Playables.Playable
+  commentId: T:UnityEngine.Playables.Playable
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: Playable
+  nameWithType: Playable
+  fullName: UnityEngine.Playables.Playable
+- uid: UnityEngine.Playables.FrameData
+  commentId: T:UnityEngine.Playables.FrameData
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: FrameData
+  nameWithType: FrameData
+  fullName: UnityEngine.Playables.FrameData
+- uid: UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  commentId: M:UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+  parent: UnityEngine.Playables.PlayableBehaviour
+  isExternal: true
+  name: OnBehaviourPlay(Playable, FrameData)
+  nameWithType: PlayableBehaviour.OnBehaviourPlay(Playable, FrameData)
+  fullName: UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData)
+  spec.csharp:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+    name: OnBehaviourPlay
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)
+    name: OnBehaviourPlay
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnBehaviourPlay_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_
+  name: OnBehaviourPlay
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay
+- uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  commentId: M:UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  parent: UnityEngine.Playables.PlayableBehaviour
+  isExternal: true
+  name: OnPlayableCreate(Playable)
+  nameWithType: PlayableBehaviour.OnPlayableCreate(Playable)
+  fullName: UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+  spec.csharp:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+    name: OnPlayableCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)
+    name: OnPlayableCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableCreate_UnityEngine_Playables_Playable_
+  name: OnPlayableCreate
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate
+- uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  commentId: M:UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  parent: UnityEngine.Playables.PlayableBehaviour
+  isExternal: true
+  name: OnPlayableDestroy(Playable)
+  nameWithType: PlayableBehaviour.OnPlayableDestroy(Playable)
+  fullName: UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+  spec.csharp:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+    name: OnPlayableDestroy
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)
+    name: OnPlayableDestroy
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableDestroy_UnityEngine_Playables_Playable_
+  name: OnPlayableDestroy
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy
+- uid: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate*
+  commentId: Overload:Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+  href: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ForceUpdate
+  name: ForceUpdate
+  nameWithType: EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+  fullName: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate
+- uid: Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate
+  commentId: M:Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate
+  parent: Gasimo.FaceToons.Eyes.IEyeController
+  href: Gasimo.FaceToons.Eyes.IEyeController.html#Gasimo_FaceToons_Eyes_IEyeController_ForceUpdate
+  name: ForceUpdate()
+  nameWithType: IEyeController.ForceUpdate()
+  fullName: Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate()
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate
+    name: ForceUpdate
+    href: Gasimo.FaceToons.Eyes.IEyeController.html#Gasimo_FaceToons_Eyes_IEyeController_ForceUpdate
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.IEyeController.ForceUpdate
+    name: ForceUpdate
+    href: Gasimo.FaceToons.Eyes.IEyeController.html#Gasimo_FaceToons_Eyes_IEyeController_ForceUpdate
+  - name: (
+  - name: )

@@ -10,7 +10,8 @@ namespace Gasimo.FaceToons.Mouth
     /// <summary>
     /// Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.
     /// </summary>
-    [ExecuteInEditMode]
+    [HelpURL(FT_Const.DocsURL + "manual/Mouth/mouthanimator.html")]
+    [AddComponentMenu(FT_Const.ScriptCategoryPath + "Mouth Animator (Double)")]
     public class MouthAnimatorDouble : MouthAnimatorBase<FT_FrameMouthMA>
     {
         [Header("References")]
@@ -32,23 +33,13 @@ namespace Gasimo.FaceToons.Mouth
         private IMouthRenderer target;
         private float angleY;
 
+        [Header("Debug")]
+        [SerializeField]
+        bool UpdateInEditMode = false;
+
         private void Start()
         {
             InitializeComponents();
-        }
-
-        private void OnEnable()
-        {
-#if UNITY_EDITOR
-            EditorApplication.update += Update;
-#endif
-        }
-
-        private void OnDisable()
-        {
-#if UNITY_EDITOR
-            EditorApplication.update -= Update;
-#endif
         }
 
         private void Update()
@@ -64,6 +55,13 @@ namespace Gasimo.FaceToons.Mouth
         private void InitializeComponents()
         {
             Camera = Camera.main;
+
+            if (MouthRenderer == null)
+            {
+                Debug.LogError($"No MouthRenderer assigned in MouthAnimator. Please assign it.", this);
+                return;
+            }
+
             target = MouthRenderer.GetComponent<IMouthRenderer>();
             if (target == null)
             {
@@ -86,7 +84,7 @@ namespace Gasimo.FaceToons.Mouth
                     Camera = Camera.main;
                 }
 
-                if (target == null)
+                if (target == null && MouthRenderer != null)
                 {
                     target = MouthRenderer.GetComponent<IMouthRenderer>();
                 }
@@ -150,6 +148,11 @@ namespace Gasimo.FaceToons.Mouth
 
         private void SetMouthSprite(bool flipped, bool useSideSprite)
         {
+            if(target == null)
+            {
+                return;
+            }
+
             target.SetFlipped(flipped);
             translateIndex(spriteIndex, useSideSprite);
             target.SetCollection(sprites.TextureArray);
@@ -168,6 +171,25 @@ namespace Gasimo.FaceToons.Mouth
             }
         }
 
+        private void OnDrawGizmosSelected()
+        {
+            if (!UpdateInEditMode)
+            {
+                ForceUpdate();
+            }
+        }
 
+        private void OnDrawGizmos()
+        {
+            if (UpdateInEditMode)
+            {
+                ForceUpdate();
+            }
+        }
+
+        public override void ForceUpdate()
+        {
+            Update();
+        }
     }
 }

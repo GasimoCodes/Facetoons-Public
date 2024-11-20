@@ -1,0 +1,299 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  id: RhubarbFTSettings
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.labelPath
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.rhubarbBinaryPath
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.settingsPath
+  langs:
+  - csharp
+  - vb
+  name: RhubarbFTSettings
+  nameWithType: RhubarbFTSettings
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RhubarbFTSettings
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  summary: Editor settings for Rhubarb Lip Sync, contains paths to Rhubarb executable.
+  example: []
+  syntax:
+    content: 'public class RhubarbFTSettings : ScriptableObject'
+    content.vb: Public Class RhubarbFTSettings Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.settingsPath
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.settingsPath
+  id: settingsPath
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  langs:
+  - csharp
+  - vb
+  name: settingsPath
+  nameWithType: RhubarbFTSettings.settingsPath
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.settingsPath
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: settingsPath
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 13
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public const string settingsPath = "UserSettings/Gasimo/FaceToons/Rhubarb.asset"
+    return:
+      type: System.String
+    content.vb: Public Const settingsPath As String = "UserSettings/Gasimo/FaceToons/Rhubarb.asset"
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.labelPath
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.labelPath
+  id: labelPath
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  langs:
+  - csharp
+  - vb
+  name: labelPath
+  nameWithType: RhubarbFTSettings.labelPath
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.labelPath
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: labelPath
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public const string labelPath = "Gasimo/FaceToons/Rhubarb Lip Sync"
+    return:
+      type: System.String
+    content.vb: Public Const labelPath As String = "Gasimo/FaceToons/Rhubarb Lip Sync"
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.rhubarbBinaryPath
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.rhubarbBinaryPath
+  id: rhubarbBinaryPath
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  langs:
+  - csharp
+  - vb
+  name: rhubarbBinaryPath
+  nameWithType: RhubarbFTSettings.rhubarbBinaryPath
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.rhubarbBinaryPath
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: rhubarbBinaryPath
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: >-
+      [SerializeField]
+
+      public string rhubarbBinaryPath
+    return:
+      type: System.String
+    content.vb: >-
+      <SerializeField>
+
+      Public rhubarbBinaryPath As String
+  attributes:
+  - type: UnityEngine.SerializeField
+    ctor: UnityEngine.SerializeField.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings
+  id: GetOrCreateSettings
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  langs:
+  - csharp
+  - vb
+  name: GetOrCreateSettings()
+  nameWithType: RhubarbFTSettings.GetOrCreateSettings()
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetOrCreateSettings
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 20
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public static RhubarbFTSettings GetOrCreateSettings()
+    return:
+      type: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+    content.vb: Public Shared Function GetOrCreateSettings() As RhubarbFTSettings
+  overload: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings*
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings
+  id: SaveSettings
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  langs:
+  - csharp
+  - vb
+  name: SaveSettings()
+  nameWithType: RhubarbFTSettings.SaveSettings()
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SaveSettings
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbFTSettings.cs
+    startLine: 44
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public void SaveSettings()
+    content.vb: Public Sub SaveSettings()
+  overload: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings*
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline.Editor
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline.Editor
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.html#Gasimo_FaceToons_Mouth_Timeline_Editor_RhubarbFTSettings_GetOrCreateSettings
+  name: GetOrCreateSettings
+  nameWithType: RhubarbFTSettings.GetOrCreateSettings
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.GetOrCreateSettings
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.html
+  name: RhubarbFTSettings
+  nameWithType: RhubarbFTSettings
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.html#Gasimo_FaceToons_Mouth_Timeline_Editor_RhubarbFTSettings_SaveSettings
+  name: SaveSettings
+  nameWithType: RhubarbFTSettings.SaveSettings
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.SaveSettings
