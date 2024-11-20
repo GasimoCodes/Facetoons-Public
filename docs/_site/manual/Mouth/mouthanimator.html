@@ -93,6 +93,14 @@
 <h2 id="mouth-animator-double">Mouth Animator Double</h2>
 <p>The <strong>Mouth Animator Double</strong> is tailored for characters needing camera-dependent mouth shapes. It employs two textures—typically a front-facing and a side-view frame—and mirrors the side-view texture based on the camera's direction. Additionally, this version repositions the mouth projection transform, keeping the GameObject always aligned with the camera. This feature is particularly effective for flat, 2D-style characters or decal workflows.</p>
 <p><video width="500" height="281" controls=""><source type="video/mp4" src="../../images/MouthDecal.mp4"></video></p>
+<blockquote>
+<p>MouthAnimatorDouble's camera-relative logic will update in edit-mode only when one of the following is met:</p>
+<ul>
+<li>Component is selected and Gizmos are on.</li>
+<li>Scrubbing / Playing the Timeline with Mouth Track.</li>
+</ul>
+<p>You can force edit-mode updates to be per-frame by ticking the 'Update in Edit Mode' checkbox.</p>
+</blockquote>
 
 </article>
 
