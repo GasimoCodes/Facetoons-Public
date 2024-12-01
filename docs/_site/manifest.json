@@ -1585,6 +1585,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/CustomSG.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/CustomSG.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/DiagramLayering.png",
       "output": {
         "resource": {
@@ -1659,6 +1669,16 @@
       "output": {
         "resource": {
           "relative_path": "images/FaceToons.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/IrisSG.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/IrisSG.PNG"
         }
       },
       "version": ""
