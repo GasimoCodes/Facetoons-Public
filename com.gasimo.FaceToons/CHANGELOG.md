@@ -4,6 +4,7 @@ All notable changes to this package will be documented in this file.
 ## [0.2.1] - 01/12/2024
 **Bugfixes**
 - Fixed texture to frame context menu which always created base class assets instead of desired type.
+
 **Added**
 - New state type which allows simple repeating keyframe animations for both gameplay and timeline clips.
 - Sample assets for the new state in the Sample folder.
