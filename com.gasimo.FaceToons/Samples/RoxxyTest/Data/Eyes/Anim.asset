@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b70323f350e83b43804210a75b01f59, type: 3}
+  m_Name: Anim
+  m_EditorClassIdentifier: 
+  Keyframes:
+  - EyeSet:
+      EyeCover: {fileID: 0}
+      EmblemL: {fileID: 0}
+      EmblemR: {fileID: 0}
+      Iris: {fileID: 11400000, guid: 9ff48245e58a02744b96e00ccc906782, type: 2}
+    Duration: 1
+  - EyeSet:
+      EyeCover: {fileID: 0}
+      EmblemL: {fileID: 0}
+      EmblemR: {fileID: 0}
+      Iris: {fileID: 11400000, guid: a8dfc990bc12f2844b53db82cb822737, type: 2}
+    Duration: 1
+  - EyeSet:
+      EyeCover: {fileID: 0}
+      EmblemL: {fileID: 0}
+      EmblemR: {fileID: 0}
+      Iris: {fileID: 11400000, guid: 6fcdbb53b4e43b549b80b6a9f3d48b81, type: 2}
+    Duration: 1
+  loopAnimation: 1
+  randomizeStartFrame: 0

@@ -5,6 +5,7 @@ namespace Gasimo.FaceToons.Editor
     using UnityEngine;
     using UnityEditor;
     using Gasimo.FaceToons.Eyes;
+    using Gasimo.FaceToons.Mouth;
 
     public class FrameCreatorMenu : Editor
     {
@@ -13,19 +14,19 @@ namespace Gasimo.FaceToons.Editor
         [MenuItem(menuPath + "Eye Iris", false, 10)]
         public static void CreateEyeFrameIris()
         {
-            CreateFrame<FT_EyeFrameBase>("EyeFrameIris");
+            CreateFrame<FT_EyeIrisFrame>("EyeFrameIris");
         }
 
         [MenuItem(menuPath + "Eye Cover", false, 11)]
         public static void CreateEyeFrameCover()
         {
-            CreateFrame<FT_EyeFrameBase>("EyeFrameCover");
+            CreateFrame<FT_EyeCoverFrame>("EyeFrameCover");
         }
 
         [MenuItem(menuPath + "Eye Emblem", false, 12)]
         public static void CreateEyeFrameEmblem()
         {
-            CreateFrame<FT_EyeFrameBase>("EyeFrameEmblem");
+            CreateFrame<FT_EyeEmblemFrame>("EyeFrameEmblem");
         }
 
         [MenuItem(menuPath +  "Mouth Single", false, 13)]
@@ -37,7 +38,7 @@ namespace Gasimo.FaceToons.Editor
         [MenuItem(menuPath + "Mouth Double", false, 14)]
         public static void CreateMouthFrameDouble()
         {
-            CreateFrame<FT_FrameMouth>("MouthFrameDouble");
+            CreateFrame<FT_FrameMouthMA>("MouthFrameDouble");
         }
 
         private static void CreateFrame<T>(string frameName) where T : FT_FrameBase

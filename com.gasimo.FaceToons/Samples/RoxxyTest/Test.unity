@@ -665,7 +665,7 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 386509753}
   Renderer: {fileID: 397424129}
   materialIndex: 0
-  lookAtPosition: {x: -1.74, y: 0.64, z: 0.38}
+  lookAtPosition: {x: -1.93, y: 0.59, z: 0.38}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 594cd9642e08c324084bb43022735b9c, type: 2}
     EmblemL: {fileID: 11400000, guid: 8c187276230887e4a8dca718f916cacc, type: 2}
@@ -718,13 +718,13 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   Renderer: {fileID: 2026190028}
   materialIndex: 2
-  lookAtPosition: {x: 1.0739421, y: 1.2835509, z: 1.3101249}
+  lookAtPosition: {x: 7.6, y: -93.5, z: 131.7}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
-    EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 1, y: 1}
+    EmblemL: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    EmblemR: {fileID: 11400000, guid: 481c5965742f1ec4a8733e3b067c544a, type: 2}
+    Iris: {fileID: 11400000, guid: 89c7d36d571e8d542809d9c695ed4241, type: 2}
+  eyeClosedAmount: {x: 3, y: 3}
   eyeMaterial: {fileID: 2100000, guid: 6cb32c91265d5cc4099b3782dbe8ac12, type: 2}
 --- !u!4 &758918247
 Transform:
@@ -900,7 +900,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.17779863, z: 0, w: 0.9840669}
+  m_LocalRotation: {x: 0, y: 0.2554518, z: 0, w: 0.96682185}
   m_LocalPosition: {x: -0, y: 0.077, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -922,7 +922,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Camera: {fileID: 0}
   MouthRenderer: {fileID: 1496523655}
-  spriteIndex: 0
+  spriteIndex: 1
   sprites: {fileID: 11400000, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
   maxAngle: 60
   maxYContribution: 0.25

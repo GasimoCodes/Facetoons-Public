@@ -1,6 +1,13 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.2.1] - 01/12/2024
+**Bugfixes**
+- Fixed texture to frame context menu which always created base class assets instead of desired type.
+**Added**
+- New state type which allows simple repeating keyframe animations for both gameplay and timeline clips.
+- Sample assets for the new state in the Sample folder.
+
 ## [0.2.0] - 20/11/2024
 **Performance Improvements**
 - EyeAnimator now has no code running in Update. Updates are on-demand. (Reduces 0.8ms when running 350+ instacnes).
