@@ -8,6 +8,7 @@ namespace Gasimo.FaceToons.Eyes
     /// Contains the texture for the eye cover (eyelid/accessories) and are rendered on top.
     /// </summary>
     [CreateAssetMenu(fileName = "Eye Cover", menuName = "Gasimo/Face Toons/Frames/Eye Cover")]
+    [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyedata.html")]
     public class FT_EyeCoverFrame : FT_FrameBase
     {
 

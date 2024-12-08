@@ -35,12 +35,12 @@ namespace Gasimo.FaceToons.Mouth
 
         public void SetIndex(int Index)
         {
-            mouthProjector.material.SetInt("_Index", Index);
+            mouthProjector.material.SetInt(MouthShaderConst.MouthIndex, Index);
         }
 
         public void SetCollection(Texture2DArray frame)
         {
-            mouthProjector.material.SetTexture("_MouthArray", frame);   
+            mouthProjector.material.SetTexture(MouthShaderConst.MouthTextureArray, frame);   
         }
     }
 }

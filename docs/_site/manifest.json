@@ -1725,6 +1725,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/IrisTint.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/IrisTint.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/ShaderSamples/depth.mp4",
       "output": {
         "resource": {

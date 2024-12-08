@@ -10,8 +10,10 @@ Re-save or reimport the facetoons shadergraph file.
 Check that you are using a supported render-pipeline. If not, you may need to modify the ShaderGraph to add support by adding an RP target to the Master stack.
 
 #### My Characters have weird iris positions or flipped eyes
-Facetoon requires specific character setup. See the [Making Characters](./Making%20Characters/modelcreation.md) section of the documentation. You likely did vertex paint the eyes properly or provided non-mirrored UVs.
+Facetoon requires specific character setup. See the [Making Characters](./Making%20Characters/texturecreation.md) section of the documentation. You likely did vertex paint the eyes properly or provided non-mirrored UVs.
 
+#### There are seams visible inbetween the eye layers (usually white jagged blocks between inner eye, emblem and cover textures)
+Textures loose alpha precision when compressed or sampled. This is normal and can be mitigated by using texture dillation (recommended, no quality loss) or changing filter mode to point. See more in the ["Authoring Textures"](https://gasimo.dev/FaceToons/manual/Making%20Characters/texturecreation.html) section of the documentation.
 
 ## Timeline Issues
 #### LipSync window does not bake animations onto the track and throws null in console

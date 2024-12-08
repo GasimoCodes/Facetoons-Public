@@ -29,8 +29,9 @@ Some vector and image editors (e.g., Toon Boom Harmony, Illustrator, Photoshop) 
 ![Texture Padding](../../images/DiagramPadding.png)
 
 #### Solution
-- To prevent this, allow the texture color to dilate (expand) into transparent areas. This eliminates seans and ensures smooth transitions between iris, emblem, and cover layers.
+- To prevent this, allow the texture color to **dilate (expand) into transparent areas**. This eliminates seams and ensures smooth transitions between iris, emblem, and cover layers.
 - Its not practical to create dillation manually as its likely you are going create new textures or author existing ones anytime in production. Most of major image editing applications (photoshop, photopea, krita, gimp etc.) have scripts which can do this for you automatically.
+- If you are working with retro characters where sharp (non-aliased textures) aren't an issue, you may try changing the texture's **Filter Mode** to **Point** which prevents blurring the color and alpha channels.
 
 ### Automation with Toon Boom Harmony
 

@@ -26,5 +26,6 @@ This shader uses [TextureArrays](https://docs.unity3d.com/Manual/class-Texture2D
 | **Eye Separation** (_EyeSeparation)<br>Adds a crosseyed effect to the character by offseting the iris to be closer/further away on the x axis. Extra useful for silly characters or cute styles with large irises. | ![](../../images/ShaderSamples/separation.mp4) |
 | **Iris Rotation** (_IrisRotation)<br>Rotates the iris texture by its center. Right eye is rotated clockwise and left counter-clockwise. Useful for some *zany* cartoony designs. | ![](../../images/ShaderSamples/rotation.mp4)
 | **Eye Color** (_EyeColor)<br>Changes the background color behind the iris texture. Only visible in transparent parts of the iris. | ![](../../images/ShaderSamples/innercolor.mp4) |
+| **Iris Tint** (_IrisTint)<br>Tints the iris texture. | ![](../../images/ShaderSamples/IrisTint.PNG) |
 | **Eye Emission** (_EyeEmission)<br>Makes the eye (both irisTex and Background color) glow | ![](../../images/ShaderSamples/inneremission.mp4)
 

@@ -73,6 +73,10 @@ Material:
         m_Texture: {fileID: 2800000, guid: e50915046f9464e458518248088063d7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _FTEyeShader_de7239c6e36f4198850130654afac920_IrisTex_1374638731_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _IrisTex:
         m_Texture: {fileID: 2800000, guid: 2b6f779d1490a7d4ab07e6f3eed8bd37, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -177,8 +181,9 @@ Material:
     - _ColorSkin: {r: 1, g: 1, b: 1, a: 1}
     - _Color_Skin: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _EyeColor: {r: 0.9245283, g: 0.8634647, b: 0.065414704, a: 1}
+    - _EyeColor: {r: 1, g: 1, b: 1, a: 1}
     - _Eye_Color: {r: 0.3295123, g: 0.8396226, b: 0.20198467, a: 1}
+    - _IrisTint: {r: 1, g: 1, b: 1, a: 1}
     - _Lineart_Color: {r: 0.5, g: 0.058962256, b: 0.058962256, a: 1}
     - _LookDir: {r: 0.26196972, g: 0.09551009, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}

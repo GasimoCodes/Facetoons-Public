@@ -11,7 +11,7 @@ namespace Gasimo.FaceToons.Mouth
 
         public void SetCollection(Texture2DArray texArray)
         {
-            material.SetTexture("_MainTex", texArray);
+            material.SetTexture(MouthShaderConst.MouthTextureArray, texArray);
         }
 
         public void SetFlipped(bool flipped = false)
@@ -23,7 +23,7 @@ namespace Gasimo.FaceToons.Mouth
 
         public void SetIndex(int Index)
         {
-            material.SetInt("_Index", Index);
+            material.SetInt(MouthShaderConst.MouthIndex, Index);
         }
     }
 }

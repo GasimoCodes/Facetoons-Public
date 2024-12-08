@@ -32,6 +32,5 @@ namespace Gasimo.FaceToons.Eyes
 
             return new Vector2(xOffset, yOffset);
         }
-
     }
 }

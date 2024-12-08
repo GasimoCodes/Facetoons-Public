@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting.YamlDotNet.Core.Tokens;
 using UnityEngine;
 
 namespace Gasimo.FaceToons.Eyes
@@ -51,11 +52,11 @@ namespace Gasimo.FaceToons.Eyes
 
                 eyeSet = eyeSet.MergeWith(value);
 
-                eyeMaterial.SetTexture("_IrisTex", eyeSet.Iris.GetTextures()[0]);
-                eyeMaterial.SetTexture("_MainTexture_L", eyeSet.EmblemL.GetTextures()[0]);
-                eyeMaterial.SetTexture("_MainTexture_R", eyeSet.EmblemR.GetTextures()[0]);
+                eyeMaterial.SetTexture(EyeShaderConst.IrisTexture, eyeSet.Iris.GetTextures()[0]);
+                eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureLeft, eyeSet.EmblemL.GetTextures()[0]);
+                eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureRight, eyeSet.EmblemR.GetTextures()[0]);
 
-                eyeMaterial.SetTexture("_EyeCover", eyeSet.EyeCover.TextureArray);
+                eyeMaterial.SetTexture(EyeShaderConst.CoverTextureArray, eyeSet.EyeCover.TextureArray);
             }
         }
 
@@ -77,8 +78,8 @@ namespace Gasimo.FaceToons.Eyes
                 eyeClosedAmount.y = (int)value.y;
 
                 ForceUpdate();
-                eyeMaterial.SetFloat("_EyeCoverIndexL", eyeClosedAmount.x);
-                eyeMaterial.SetFloat("_EyeCoverIndexR", eyeClosedAmount.y);
+                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexLeft, eyeClosedAmount.x);
+                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexRight, eyeClosedAmount.y);
             }
         }
 
@@ -94,7 +95,7 @@ namespace Gasimo.FaceToons.Eyes
 
                 lookAtPosition = value;
                 LookAtDir2D = ConvertLookAtToUV(EyeObjectReference, lookAtPosition);
-                eyeMaterial.SetVector("_LookDir", LookAtDir2D);
+                eyeMaterial.SetVector(EyeShaderConst.EyeDirectionVector, LookAtDir2D);
             }
         }
 
@@ -145,6 +146,13 @@ namespace Gasimo.FaceToons.Eyes
             {
                 eyeMaterial = Renderer.materials[materialIndex];
             }
+
+            // Apply the initial eye set
+            eyeMaterial.SetTexture(EyeShaderConst.IrisTexture, eyeSet.Iris.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureLeft, eyeSet.EmblemL.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureRight, eyeSet.EmblemR.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.CoverTextureArray, eyeSet.EyeCover.TextureArray);
+
         }
 
 
@@ -157,7 +165,7 @@ namespace Gasimo.FaceToons.Eyes
 
             // Calculate UV offsets for both eyes
             LookAtDir2D = ConvertLookAtToUV(EyeObjectReference, lookAtPosition, maxEyeRotation);
-            eyeMaterial.SetVector("_LookDir", LookAtDir2D);
+            eyeMaterial.SetVector(EyeShaderConst.EyeDirectionVector, LookAtDir2D);
         }
 
         private void OnDrawGizmosSelected()

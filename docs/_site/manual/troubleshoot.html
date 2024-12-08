@@ -94,7 +94,9 @@
 <h4 id="facetoon-materials-are-pink-or-fail-to-compile">FaceToon materials are pink or fail to compile</h4>
 <p>Check that you are using a supported render-pipeline. If not, you may need to modify the ShaderGraph to add support by adding an RP target to the Master stack.</p>
 <h4 id="my-characters-have-weird-iris-positions-or-flipped-eyes">My Characters have weird iris positions or flipped eyes</h4>
-<p>Facetoon requires specific character setup. See the <a href="Making%20Characters/modelcreation.html">Making Characters</a> section of the documentation. You likely did vertex paint the eyes properly or provided non-mirrored UVs.</p>
+<p>Facetoon requires specific character setup. See the <a href="Making%20Characters/texturecreation.html">Making Characters</a> section of the documentation. You likely did vertex paint the eyes properly or provided non-mirrored UVs.</p>
+<h4 id="there-are-seams-visible-inbetween-the-eye-layers-usually-white-jagged-blocks-between-inner-eye-emblem-and-cover-textures">There are seams visible inbetween the eye layers (usually white jagged blocks between inner eye, emblem and cover textures)</h4>
+<p>Textures loose alpha precision when compressed or sampled. This is normal and can be mitigated by using texture dillation (recommended, no quality loss) or changing filter mode to point. See more in the <a href="https://gasimo.dev/FaceToons/manual/Making%20Characters/texturecreation.html">&quot;Authoring Textures&quot;</a> section of the documentation.</p>
 <h2 id="timeline-issues">Timeline Issues</h2>
 <h4 id="lipsync-window-does-not-bake-animations-onto-the-track-and-throws-null-in-console">LipSync window does not bake animations onto the track and throws null in console</h4>
 <p>Repeat the process but keep the Timeline window you are baking the animation for open (do not close it, change to a different timeline or make modifications while the LipSync window is open).</p>

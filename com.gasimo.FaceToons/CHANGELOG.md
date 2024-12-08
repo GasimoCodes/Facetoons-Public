@@ -1,6 +1,20 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.2.2] - 08/12/2024
+**Added**
+- Shader now supports iris tint, allowing you to tint iris separately from the inner eye color (below iris).
+
+**QOL**
+- Added docs links to eye frames
+- Shader constants moved into static class
+- Initial EyeAnimator Sets are applied on awake.
+- Iris sampling no longer happens inside the subgraph to allow for more creative control when authoring custom eye shaders.
+
+**Bugfixes**
+- Eye shader skin color now does not tint the iris
+
+
 ## [0.2.1] - 01/12/2024
 **Bugfixes**
 - Fixed texture to frame context menu which always created base class assets instead of desired type.
