@@ -2,7 +2,7 @@
 All notable changes to this package will be documented in this file.
 
 ## [0.2.3] - 14/01/2025
-** Added**
+**Added**
 - New Sample EyeCover Frames
 - Added the ability to remove already generated TextureArrays from FrameCollections
 
