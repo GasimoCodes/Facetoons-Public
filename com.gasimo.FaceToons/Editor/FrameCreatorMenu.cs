@@ -61,6 +61,10 @@ namespace Gasimo.FaceToons.Editor
                         mouthFrame.Front = texture;
 #endif
                     }
+                    else if (frame is FT_EyeCoverFrame eyeCover)
+                    {
+                        eyeCover.texture = texture;
+                    }
 
                     // Save the ScriptableObject as an asset
                     string assetPath = AssetDatabase.GetAssetPath(texture);

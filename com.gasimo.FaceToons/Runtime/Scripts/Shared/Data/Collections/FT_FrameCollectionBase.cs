@@ -155,6 +155,23 @@ namespace Gasimo.FaceToons
             return null;
         }
 
+        /// <summary>
+        /// Removes the baked Texture2DArray from the editor ScriptableObject. 
+        /// EDITOR ONLY
+        /// </summary>
+        public void DeleteTextureArrayEditor()
+        {
+            if (bakedArray != null)
+            {
+                UnityEditor.AssetDatabase.RemoveObjectFromAsset(bakedArray);
+                DestroyImmediate(bakedArray);
+                bakedArray = null;
+                UnityEditor.EditorUtility.SetDirty(this);
+                UnityEditor.AssetDatabase.SaveAssets();
+
+            }
+        }
+
 
 #endif
         [ReadOnly]
@@ -197,6 +214,11 @@ namespace Gasimo.FaceToons
                 return "No frames in collection!";
             }
 
+            if (frames[0] == null)
+            {
+                return "One or more frames has a missing texture!";
+            }
+
             TextureFormat textureFormat = frames[0].format;
             Vector2Int resolution = new Vector2Int(frames[0].width, frames[0].height);
 
@@ -227,10 +249,11 @@ namespace Gasimo.FaceToons
 
         }
 
+
 #endif
 
 
-        // Allow access thru [] operator
+            // Allow access thru [] operator
         public T this[int index]
         {
             get

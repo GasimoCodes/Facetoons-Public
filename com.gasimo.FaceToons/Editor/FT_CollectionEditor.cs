@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEditor;
 using UnityEngine.UIElements;
 using UnityEditor.UIElements;
+using System;
 
 namespace Gasimo.FaceToons.Editor
 {
@@ -33,8 +34,9 @@ namespace Gasimo.FaceToons.Editor
 
             // Button to convert frames to TextureArray
             convertButton = root.Q<Button>("RebakeButton");
+            removeButton = root.Q<Button>("RemoveButton");
             convertButton.clickable.clicked += ConvertToTextureArray;
-
+            removeButton.clickable.clicked += RemoveTex;
             // Create preview panel
             BindPreviewPanel();
 
@@ -45,6 +47,16 @@ namespace Gasimo.FaceToons.Editor
             UpdateTextureArrayPreview();
 
             return root;
+        }
+
+        private void RemoveTex()
+        {
+            collectionBase.DeleteTextureArrayEditor();
+            UnityEditor.EditorUtility.SetDirty(this);
+            UnityEditor.AssetDatabase.SaveAssets();
+
+            UpdateTextureArrayPreview();
+
         }
 
         private void BindPreviewPanel()

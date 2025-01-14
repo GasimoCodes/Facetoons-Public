@@ -1,6 +1,14 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.2.3] - 14/01/2025
+** Added**
+- New Sample EyeCover Frames
+- Added the ability to remove already generated TextureArrays from FrameCollections
+
+**Bugfixes**
+- EyeCoverFrame assets generated using batch context menu tool now have properly referenced textures.
+
 ## [0.2.2] - 08/12/2024
 **Added**
 - Shader now supports iris tint, allowing you to tint iris separately from the inner eye color (below iris).
