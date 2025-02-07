@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Gasimo.FaceToons.Mouth
@@ -14,6 +15,7 @@ namespace Gasimo.FaceToons.Mouth
         [SerializeField]
         private GameObject mouthRendererGO;
         IMouthRenderer mouthRenderer;
+        private FT_FrameMouthCollection mouthCollection;
 
         private void Awake()
         {
@@ -30,6 +32,8 @@ namespace Gasimo.FaceToons.Mouth
             // If collection is single-angle mouth, cast and use
             if (collection is FT_FrameMouthCollection singleAngle)
             {
+                mouthCollection = singleAngle;
+
                 // Set the mouth collection
                 mouthRenderer.SetCollection(singleAngle.TextureArray);
             }
@@ -42,6 +46,11 @@ namespace Gasimo.FaceToons.Mouth
 
         public override void ForceUpdate()
         {
+        }
+
+        public override FT_FrameCollectionBase GetMouthCollection()
+        {
+            return mouthCollection;
         }
     }
 }

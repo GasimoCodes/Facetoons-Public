@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 258623cf8d8f5024e8e13eb602c4ae64, type: 3}
   m_Name: Neutral H
   m_EditorClassIdentifier: 
-  front: {fileID: 2800000, guid: 0077e45e1fc596149ac438d348a657e4, type: 3}
+  front: {fileID: 2800000, guid: 628021ffaa2d3994aae33c08d701a858, type: 3}
   mouthOpen: 0
-  side: {fileID: 2800000, guid: 0a074188874f0c649b671491a2d36b05, type: 3}
+  side: {fileID: 2800000, guid: 66cbff7b567c0b8478b38a07ac0ea527, type: 3}

@@ -12,7 +12,13 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     public abstract class EyePlayableAssetBase : PlayableAsset
     {
         public virtual string TrackName => "Eye Clip";
+
+#if UNITY_EDITOR
         public virtual Texture2D TrackIcon => (Texture2D)EditorGUIUtility.GetIconForObject(this);
+#else
+
+        public virtual Texture2D TrackIcon => null;
+#endif
 
         [System.Serializable]
         public class EyePlayableBehaviourBase : PlayableBehaviour

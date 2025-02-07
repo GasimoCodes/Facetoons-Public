@@ -192,6 +192,12 @@ namespace Gasimo.FaceToons
                 return bakedArray;
             }
         }
+
+        /// <summary>
+        /// Returns all the frame assets in the collection. Used by expression pickers.
+        /// </summary>
+        public abstract List<FT_FrameBase> Frames { get;}
+
     }
 
     /// <summary>
@@ -203,6 +209,8 @@ namespace Gasimo.FaceToons
 
         [SerializeField]
         protected List<T> frames = new(8);
+        public override List<FT_FrameBase> Frames => frames.Cast<FT_FrameBase>().ToList();
+
 
 #if UNITY_EDITOR
         public override string CheckFramesValidityEditor()

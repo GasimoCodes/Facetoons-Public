@@ -1,43 +1,4 @@
-<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Packages/com.gasimo.facetoon/Editor/Shared/FaceToonsUSS.uss?fileID=7433441132597879392&amp;guid=1d564e3840458a041afd88c57c096e49&amp;type=3#FaceToonsUSS" />
-    <engine:IntegerField label="Integer Field" value="42" />
-    <engine:Label text="ExpressionName" />
-    <engine:VisualElement name="Container" class="ContainerPanel" style="flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: flex-start; align-content: flex-start;">
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-        <engine:VisualElement style="flex-grow: 0; width: 60px; height: 80px;">
-            <engine:VisualElement name="Tex" style="flex-grow: 1;" />
-            <engine:Label text="Label" style="-unity-text-align: upper-center;" />
-        </engine:VisualElement>
-    </engine:VisualElement>
+<engine:UXML xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Packages/com.gasimo.facetoons/Editor/Shared/FaceToonsUSS.uss?fileID=7433441132597879392&amp;guid=1d564e3840458a041afd88c57c096e49&amp;type=3#FaceToonsUSS" />
+    <engine:VisualElement name="Container" class="ContainerPanel" style="flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: flex-start; align-content: flex-start;" />
 </engine:UXML>

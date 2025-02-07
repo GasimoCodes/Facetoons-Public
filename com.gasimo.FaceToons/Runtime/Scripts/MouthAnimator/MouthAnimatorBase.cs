@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Gasimo.FaceToons.Mouth
@@ -23,6 +24,14 @@ namespace Gasimo.FaceToons.Mouth
         /// </summary>
         /// <param name="collection"></param>
         public abstract void SetMouthCollection(FT_FrameCollectionBase collection);
+
+
+        /// <summary>
+        /// This method returns a list of frames in the current mouth collection. This method is used in editor tools for the selection picker.
+        /// We can't do this automatically because the collection may be generic and we can't cast it to a specific type.
+        /// </summary>
+        /// <returns>List of frames used by the mouth</returns>
+        public abstract FT_FrameCollectionBase GetMouthCollection();
 
         /// <summary>
         /// Forces an update of the mouth animator. Useful mostly to force dynamic updates in editor. 

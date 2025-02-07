@@ -1,6 +1,24 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.3.0] - 07/02/2025
+**Added**
+- New Expression Picker feature for Mouth clips
+- Eye Covers now use 0-1 float range instead of int indexing, allowing you to reuse animations between characters with arbitrary amount of cover frames.
+- Timeline Clips now contain icons and better coloring for visibility and navigation
+- EyeStates updated to reflect new EyeCover 0-1 mapping
+- EyeAnimators API updated to reflect new EyeCover 0-1 mapping
+- New required API for MouthAnimatorBase implementations
+
+**QOL**
+- Shader default sampling method removed for iris to allow for custom filtering (such as point filtering). This is more flexible as long as user does not modify wrap/clamp settings by accident.
+- Samples updated
+- Eye Cover value in Timeline clips are now 0-1 sliders. Override options have been changed to a tickbox instead of having to manually input '-1'
+
+**Bugfixes**
+- Minor Timeline bugfixes
+
+
 ## [0.2.3] - 14/01/2025
 **Added**
 - New Sample EyeCover Frames

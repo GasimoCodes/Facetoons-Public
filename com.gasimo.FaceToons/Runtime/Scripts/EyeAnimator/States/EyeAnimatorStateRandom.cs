@@ -30,8 +30,8 @@ namespace Gasimo.FaceToons.Eyes.States
         [SerializeField]
         private FT_EyeSet eyeSet;
 
-        public int openIndex = 1;
-        public int blinkIndex = 4;
+        public float openIndex = 0;
+        public float blinkIndex = 0.9f;
 
         [Header("Animation Timing")]
         public float blinkAnimationSpeed = 0.1f;
@@ -91,13 +91,13 @@ namespace Gasimo.FaceToons.Eyes.States
         private async Task DoBlink(IEyeController eyeAnimator)
         {
             // Generate frame sequence based on blink type
-            List<int> frames = GenerateBlinkFrames();
+            List<float> frames = GenerateBlinkFrames(eyeAnimator.EyeSet.EyeCover);
 
             // Calculate frame time for smooth animation
             float frameTime = blinkAnimationSpeed / frames.Count;
 
             // Animate through frames (closing eyes)
-            foreach (int frame in frames)
+            foreach (float frame in frames)
             {
                 eyeAnimator.EyeClosedAmount = new Vector2(frame, frame);
                 eyeAnimator.ForceUpdate();
@@ -109,7 +109,7 @@ namespace Gasimo.FaceToons.Eyes.States
 
             // Animate through frames in reverse (opening eyes)
             frames.Reverse();
-            foreach (int frame in frames)
+            foreach (float frame in frames)
             {
                 eyeAnimator.EyeClosedAmount = new Vector2(frame, frame);
                 eyeAnimator.ForceUpdate();
@@ -117,15 +117,19 @@ namespace Gasimo.FaceToons.Eyes.States
             }
         }
 
-        private List<int> GenerateBlinkFrames()
+        private List<float> GenerateBlinkFrames(FT_EyeCoverCollection collection)
         {
-            List<int> frames = new List<int>();
+            // Total number of frames in the texture array
+            int indexes = collection.TextureArray.depth;
+            float increment = 1f / indexes;
+
+            List<float> frames = new List<float>();
 
             switch (blinkType)
             {
                 case BlinkType.Smooth:
                     // Include all indices from openIndex to blinkIndex
-                    for (int i = openIndex; i <= blinkIndex; i++)
+                    for (float i = openIndex; i <= blinkIndex; i += increment)
                     {
                         frames.Add(i);
                     }
@@ -134,8 +138,8 @@ namespace Gasimo.FaceToons.Eyes.States
                 case BlinkType.Cartoony:
                     // Include first two and last two frames only
                     frames.Add(openIndex);
-                    frames.Add(openIndex + 1);
-                    frames.Add(blinkIndex - 1);
+                    frames.Add(openIndex + increment);
+                    frames.Add(blinkIndex - increment);
                     frames.Add(blinkIndex);
                     break;
                 case BlinkType.NoTransition:
@@ -144,6 +148,8 @@ namespace Gasimo.FaceToons.Eyes.States
                     frames.Add(blinkIndex);
                     break;
             }
+
+            // Debug.Log("Generated frames: " + string.Join(", ", frames) + " Type " + blinkType);
 
             return frames;
         }

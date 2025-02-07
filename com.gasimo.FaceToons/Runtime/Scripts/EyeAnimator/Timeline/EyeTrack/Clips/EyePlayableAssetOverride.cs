@@ -20,7 +20,10 @@ namespace Gasimo.FaceToons.Eyes.Timeline
         {
 
             [Header("Override")]
-            public Vector2 eyeClosedAmount_override = Vector2.zero;
+            [OverrideFloat]
+            public float leftEyeClosed = -1;
+            [OverrideFloat]
+            public float rightEyeClosed = -1;
 
             public Vector3 lookAtPosition_override;
 
@@ -29,7 +32,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
             // Override the properties
             public override Vector3 lookAtPosition => lookAtPosition_override;
-            public override Vector2 eyeClosedAmount => eyeClosedAmount_override;
+            public override Vector2 eyeClosedAmount => new Vector2(leftEyeClosed, rightEyeClosed);
             public override FT_EyeSet eyeSet => eyeSet_override;
         }
 

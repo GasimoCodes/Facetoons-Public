@@ -1,5 +1,9 @@
 using UnityEngine;
 using Gasimo.FaceToons.Mouth;
+using NUnit.Framework;
+using System.Collections.Generic;
+
+
 
 #if UNITY_EDITOR
 using UnityEditor;
@@ -19,7 +23,7 @@ namespace Gasimo.FaceToons.Mouth
         public Transform MouthRenderer;
 
         [Header("Sprite Settings")]
-        [Range(0, 32)]
+        
         public int spriteIndex;
         public FT_FrameMouthMACollection sprites;
 
@@ -36,6 +40,7 @@ namespace Gasimo.FaceToons.Mouth
         [Header("Debug")]
         [SerializeField]
         bool UpdateInEditMode = false;
+
 
         private void Start()
         {
@@ -190,6 +195,12 @@ namespace Gasimo.FaceToons.Mouth
         public override void ForceUpdate()
         {
             Update();
+        }
+
+
+        public override FT_FrameCollectionBase GetMouthCollection()
+        {
+            return sprites;
         }
     }
 }

@@ -1675,6 +1675,86 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/FaceToonsBg.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FaceToonsBg.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature1.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature1.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature2.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature2.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature3.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature3.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature4.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature4.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature5.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature5.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature6.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature6.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/FeatureBg.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FeatureBg.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/IrisSG.PNG",
       "output": {
         "resource": {

@@ -13,10 +13,10 @@ namespace Gasimo.FaceToons.Eyes
     public interface IEyeController
     {
         /// <summary>
-        /// How much should the left/right eye be closed. 0 is the index of the open eye. Increase number to close the eye.
+        /// How much should the left/right eye be closed. 0 is the index of the open eye (first frame). 1 is mapped to the index of the most closed eye frame.
         /// </summary>
         /// <remarks>
-        /// When implementing this property, ignore negatives values and ensure the value does not exceed the number of frames in the collection.
+        /// When implementing this property, ignore negatives values and larger than 1 values. Those are used to denote that the eye should not be modified.
         /// </remarks>
         public abstract Vector2 EyeClosedAmount { get; set; }
 

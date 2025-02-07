@@ -27,7 +27,8 @@
     "resource": [
       {
         "files": [
-          "images/**"
+          "images/**",
+          "public/**"
         ]
       }
     ],
@@ -36,9 +37,8 @@
       "default",
       "modern",
       "templates/gasimo"
-      
-  ],
-  "postProcessors": [ "ExtractSearchIndex" ],
+    ],
+    "postProcessors": ["ExtractSearchIndex"],
     "globalMetadata": {
       "_appName": "",
       "_appTitle": "FaceToons",

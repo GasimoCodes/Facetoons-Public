@@ -62,7 +62,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EyeCover:
-        m_Texture: {fileID: 2375047253380109227, guid: 863208c1201a1d3459fd1abbb6900219, type: 2}
+        m_Texture: {fileID: 4606118244290507735, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EyeCover_L:
@@ -144,8 +144,8 @@ Material:
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
-    - _EyeCoverIndexL: 1
-    - _EyeCoverIndexR: 1
+    - _EyeCoverIndexL: -7
+    - _EyeCoverIndexR: -7
     - _EyeEmission: 0.92
     - _EyeSeparation: 0
     - _GlossMapScale: 0

@@ -32,7 +32,7 @@ namespace Gasimo.FaceToons.Eyes
         [SerializeField]
         private FT_EyeSet eyeSet;
         [SerializeField]
-        private Vector2Int eyeClosedAmount = Vector2Int.zero;
+        private Vector2 eyeClosedAmount = Vector2Int.zero;
 
 
         // Accessors
@@ -73,12 +73,20 @@ namespace Gasimo.FaceToons.Eyes
                     return;
                 }
 
-                eyeClosedAmount.x = (int)value.x;
-                eyeClosedAmount.y = (int)value.y;
+                eyeClosedAmount.x = value.x;
+                eyeClosedAmount.y = value.y;
 
                 ForceUpdate();
-                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexLeft, eyeClosedAmount.x);
-                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexRight, eyeClosedAmount.y);
+
+                // Convert 0-1 range to the nearest Texture Array index
+
+                Vector2Int indexes = new Vector2Int(
+                    Mathf.RoundToInt(eyeSet.EyeCover.TextureArray.depth * eyeClosedAmount.x),
+                    Mathf.RoundToInt(eyeSet.EyeCover.TextureArray.depth * eyeClosedAmount.y)
+                );
+
+                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexLeft, indexes.x);
+                eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexRight, indexes.y);
             }
         }
 

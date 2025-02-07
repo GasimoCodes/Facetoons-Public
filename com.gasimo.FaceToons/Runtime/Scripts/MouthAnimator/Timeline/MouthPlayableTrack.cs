@@ -19,7 +19,6 @@ namespace Gasimo.FaceToons.Mouth.Timeline
 
         public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
         {
-
             return ScriptPlayable<MouthPlayabeMixerBehaviour>.Create(graph, inputCount);
         }
 

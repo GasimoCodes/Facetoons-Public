@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using Gasimo.FaceToons.Mouth.Rhubarb;
+using UnityEngine;
+using UnityEngine.Playables;
 
 namespace Gasimo.FaceToons.Mouth.Timeline
 {
@@ -14,8 +16,10 @@ namespace Gasimo.FaceToons.Mouth.Timeline
         }
 
         public MouthShapePlayableBehaviour templateOverride = new MouthShapePlayableBehaviour();
+        
         public override MouthPlayableBehaviourBase template => templateOverride;
 
+        public float ExpressionValue { get => (int)templateOverride.MouthShape; set => templateOverride.MouthShape = (RhubarbMouthShapes)(int)value; }
     }
 
 
@@ -24,9 +28,7 @@ namespace Gasimo.FaceToons.Mouth.Timeline
     {
         public RhubarbMouthShapes MouthShape;
         public override int MouthIndex => (int)MouthShape;
-
         public override string ClipName => MouthShape.ToString();
 
     }
-
 }
