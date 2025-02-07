@@ -6,7 +6,7 @@ using System.ComponentModel;
 
 namespace Gasimo.FaceToons.Mouth.Timeline
 {
-    [TrackColor(0.2f, 0.5f, 0.8f)]
+    [TrackColor(0.95f, 0.46f, 0.16f)]
     [TrackClipType(typeof(MouthPlayableClipBase))]
     [TrackBindingType(typeof(MouthAnimatorBase))]
     [DisplayName("FaceToons/Mouth Track")]

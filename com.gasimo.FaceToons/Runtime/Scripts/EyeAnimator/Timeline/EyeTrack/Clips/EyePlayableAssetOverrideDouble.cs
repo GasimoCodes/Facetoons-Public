@@ -12,6 +12,8 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     [DisplayName("Eye Override/Both Eyes Clip")]
     public class EyePlayableAssetOverrideDouble : EyePlayableAssetBase
     {
+        public override string TrackName => "Override (Both Eyes)";
+
         [System.Serializable]
         public class EyePlayableAssetOverrideBehaviour : EyePlayableBehaviourBase
         {

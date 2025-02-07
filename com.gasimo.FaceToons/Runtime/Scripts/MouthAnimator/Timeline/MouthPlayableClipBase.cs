@@ -1,4 +1,5 @@
 using System;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
@@ -9,6 +10,7 @@ namespace Gasimo.FaceToons.Mouth.Timeline
     public abstract class MouthPlayableClipBase : PlayableAsset, ITimelineClipAsset
     {
         public abstract MouthPlayableBehaviourBase template { get; }
+        public virtual Texture2D TrackIcon => (Texture2D)EditorGUIUtility.GetIconForObject(this);
 
         public virtual ClipCaps clipCaps
         {

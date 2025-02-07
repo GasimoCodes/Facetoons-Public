@@ -17,6 +17,10 @@ namespace Gasimo.FaceToons.Editor
     [CustomTimelineEditor(typeof(EyePlayableAssetBase))]
     public class EyePlayableClipEditor : ClipEditor
     {
+
+        Color BgColor = new Color(0.0f, 0.0f, 0.0f, 0.1f);
+        Color MainTint = Color.white; // new Color(0.95f, 0.75f, 0.16f, 1f);
+
         public override ClipDrawOptions GetClipOptions(TimelineClip clip)
         {
             var options = base.GetClipOptions(clip);
@@ -27,10 +31,24 @@ namespace Gasimo.FaceToons.Editor
 
         public override void DrawBackground(TimelineClip clip, ClipBackgroundRegion region)
         {
+
+            var clipo = clip.asset as EyePlayableAssetBase;
+
             // Draw background of blue
             var clipRect = region.position;
-            var clipColor = new Color(56f / 256, 56f / 256, 56f / 256);
-            // EditorGUI.DrawRect(clipRect, clipColor);
+            var clipIcon = clipo.TrackIcon;
+
+            // Add Icon
+            var icon = clipIcon;
+
+            // Render icon into rect
+            var iconRect = new Rect(clipRect.x + 2, clipRect.y + 2, 16, 16);
+            GUI.DrawTexture(iconRect, icon, ScaleMode.ScaleToFit, true, 0, MainTint, 0, 0);
+
+            // Draw background to left bottom corner with icon being only halfway visible (half of it is under the clip)
+            iconRect = new Rect { x = (float)region.startTime, y = clipRect.y + clipRect.height - 84, width = 100, height = 100 };
+            GUI.DrawTexture(iconRect, icon, ScaleMode.StretchToFill, true, 0, BgColor, 0, 0);
+
 
             base.DrawBackground(clip, region);
         }

@@ -7,7 +7,7 @@ using UnityEngine.Timeline;
 
 namespace Gasimo.FaceToons.Eyes.Timeline
 {
-    [TrackColor(0.2f, 0.5f, 0.5f)]
+    [TrackColor(0.95f, 0.76f, 0.16f)]
     [TrackClipType(typeof(EyePlayableAssetBase))]
     [TrackBindingType(typeof(FaceToons.Eyes.EyeAnimatorBase))]
     [DisplayName("FaceToons/Eye Track")]

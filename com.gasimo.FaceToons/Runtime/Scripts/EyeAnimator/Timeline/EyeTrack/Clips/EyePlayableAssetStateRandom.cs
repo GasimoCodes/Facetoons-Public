@@ -4,6 +4,8 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
+using Unity.Properties;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
@@ -14,8 +16,9 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     [DisplayName("Eye State Machine/State Machine Clip")]
     public class EyePlayableAssetStateRandom : EyePlayableAssetBase
     {
-
         public override string TrackName => overrideTemplate.clipName;
+
+
 
         [Serializable]
         public class EyePlayableAssetStateRandomBehaviour : EyePlayableBehaviourBase, IEyeController
@@ -48,6 +51,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             private Vector3 lookAtPosition_override;
             private FT_EyeSet eyeSet_override;
 
+            public EyeAnimatorStateBase StateBase { get => stateBase;}
 
 
             // Override the properties

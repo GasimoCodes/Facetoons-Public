@@ -5,12 +5,14 @@ using UnityEngine.Playables;
 using UnityEngine.Timeline;
 using Gasimo.FaceToons.Eyes;
 using static Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase;
+using UnityEditor;
 
 namespace Gasimo.FaceToons.Eyes.Timeline
 {
     public abstract class EyePlayableAssetBase : PlayableAsset
     {
         public virtual string TrackName => "Eye Clip";
+        public virtual Texture2D TrackIcon => (Texture2D)EditorGUIUtility.GetIconForObject(this);
 
         [System.Serializable]
         public class EyePlayableBehaviourBase : PlayableBehaviour

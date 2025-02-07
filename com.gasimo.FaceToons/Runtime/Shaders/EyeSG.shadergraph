@@ -215,9 +215,6 @@
         },
         {
             "m_Id": "69724f3e11814ad4938cf7eafb221ada"
-        },
-        {
-            "m_Id": "9015a461051b4f29a484adeb3c84b73b"
         }
     ],
     "m_GroupDatas": [
@@ -441,20 +438,6 @@
                     "m_Id": "e72efeab60da414698ad36f02bd6dfd3"
                 },
                 "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "9015a461051b4f29a484adeb3c84b73b"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "0db1e25d62064454ae27b039ffa1cf8b"
-                },
-                "m_SlotId": 3
             }
         },
         {
@@ -2100,8 +2083,8 @@
     "m_ObjectId": "44bb73e40bf84355a202523655dc669c",
     "m_Title": "Specular",
     "m_Position": {
-        "x": 1968.0,
-        "y": 553.0
+        "x": 1968.000244140625,
+        "y": 553.0000610351563
     }
 }
 
@@ -2456,7 +2439,7 @@
     "m_Title": "Iris UVs",
     "m_Position": {
         "x": 56.0,
-        "y": -392.99993896484377
+        "y": -393.00006103515627
     }
 }
 
@@ -3127,42 +3110,6 @@
     "m_ShaderOutputName": "Out",
     "m_StageCapability": 3,
     "m_BareResource": false
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.SamplerStateNode",
-    "m_ObjectId": "9015a461051b4f29a484adeb3c84b73b",
-    "m_Group": {
-        "m_Id": "c0947cd17acf49d295e85ce0ca1816cc"
-    },
-    "m_Name": "Sampler State",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": 560.0,
-            "y": -353.00006103515627,
-            "width": 145.00006103515626,
-            "height": 138.00003051757813
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "d70bc60eb5d648f0a2109b17d0c40163"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_filter": 0,
-    "m_wrap": 0,
-    "m_aniso": 0
 }
 
 {
@@ -4043,8 +3990,8 @@
     "m_ObjectId": "c0947cd17acf49d295e85ce0ca1816cc",
     "m_Title": "Iris Tex",
     "m_Position": {
-        "x": 534.9999389648438,
-        "y": -577.9999389648438
+        "x": 563.0000610351563,
+        "y": -578.0000610351563
     }
 }
 
@@ -4425,19 +4372,6 @@
             "m_Id": "48d158c3b2e84837b8608def2a0b6e86"
         }
     ]
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.SamplerStateMaterialSlot",
-    "m_ObjectId": "d70bc60eb5d648f0a2109b17d0c40163",
-    "m_Id": 0,
-    "m_DisplayName": "Out",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_BareResource": false
 }
 
 {
