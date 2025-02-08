@@ -38,6 +38,16 @@ namespace Gasimo.FaceToons.Eyes
         public abstract FT_EyeSet EyeSet { get; set; }
 
         /// <summary>
+        /// World position of the eyes. Used mostly in editor to convert local space vectors to world space for easier editing.
+        /// </summary>
+        public abstract Vector3 EyesWorldPosition { get; }
+
+        /// <summary>
+        /// World rotation of the eyes. Used mostly in editor to convert local space vectors to world space for easier editing.
+        /// </summary>
+        public abstract Quaternion EyesWorldRotation { get; }
+
+        /// <summary>
         /// Forces the eye to update immediately. 
         /// </summary>
         /// <remarks>
@@ -45,8 +55,8 @@ namespace Gasimo.FaceToons.Eyes
         /// </remarks>
         public abstract void ForceUpdate();
 
-
-        public static Vector2 NO_OVERRIDE = new Vector2(-1, -1);
+        public static Vector2 NO_OVERRIDE2 = new Vector2(-1, -1);
+        public static Vector3 NO_OVERRIDE3 = new Vector3(-1, -1, -1);
 
     }
 }

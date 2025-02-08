@@ -25,13 +25,36 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             [OverrideFloat]
             public float rightEyeClosed = -1;
 
-            public Vector3 lookAtPosition_override;
+            // To-do: Make this appear local in editor? Add Handles?
+            public Vector3 lookAtPosition_Override = new();
 
             public FT_EyeSet eyeSet_override;
 
 
             // Override the properties
-            public override Vector3 lookAtPosition => lookAtPosition_override;
+            public override Vector3 lookAtPosition
+            {
+                get
+                {
+                    /*
+                    if (binding != null)
+                    {
+                        // offset from binding
+                        lookAtPosition_Local.WorldPositionOffset = binding.EyesWorldPosition;
+                        lookAtPosition_Local.QuaternionOffset = binding.EyesWorldRotation;
+                    }
+
+                    if(lookAtPosition_Local.LocalValue == IEyeController.NO_OVERRIDE3)
+                    {
+                        return Vector3.zero;
+                    }
+
+                    return lookAtPosition_Local.GetFinalValue(); */
+                    return lookAtPosition_Override;
+                }
+            }
+
+
             public override Vector2 eyeClosedAmount => new Vector2(leftEyeClosed, rightEyeClosed);
             public override FT_EyeSet eyeSet => eyeSet_override;
         }

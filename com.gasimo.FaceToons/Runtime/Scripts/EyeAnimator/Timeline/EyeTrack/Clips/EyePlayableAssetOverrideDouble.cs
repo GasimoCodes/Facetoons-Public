@@ -19,7 +19,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
         {
             [Header("Override Both Eyes")]
             [OverrideFloatAttribute]
-            public float eyeClosedAmount_override = (int)IEyeController.NO_OVERRIDE.x;
+            public float eyeClosedAmount_override = (int)IEyeController.NO_OVERRIDE2.x;
 
             public Vector3 lookAtPosition_override;
 

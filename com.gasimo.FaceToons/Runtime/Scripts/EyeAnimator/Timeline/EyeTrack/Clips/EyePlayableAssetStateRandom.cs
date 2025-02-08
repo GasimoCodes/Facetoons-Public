@@ -47,7 +47,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             public Vector3 LookAtPositionTemplate;
 
             // Set properties for the override
-            private Vector2 eyeClosedAmount_override = IEyeController.NO_OVERRIDE;
+            private Vector2 eyeClosedAmount_override = IEyeController.NO_OVERRIDE2;
             private Vector3 lookAtPosition_override;
             private FT_EyeSet eyeSet_override;
 
@@ -74,6 +74,8 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             }
             public FT_EyeSet EyeSet { get => eyeSet_override; set => eyeSet_override = value; }
 
+            public Vector3 EyesWorldPosition => binding.EyesWorldPosition;
+            public Quaternion EyesWorldRotation => binding.EyesWorldRotation;
 
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {

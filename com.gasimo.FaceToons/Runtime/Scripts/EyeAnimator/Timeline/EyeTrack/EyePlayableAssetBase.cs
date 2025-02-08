@@ -23,7 +23,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
         [System.Serializable]
         public class EyePlayableBehaviourBase : PlayableBehaviour
         {
-            public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE;
+            public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE2;
             public virtual Vector3 lookAtPosition { get; }
             public virtual FT_EyeSet eyeSet { get; }
             protected IEyeController binding;
@@ -57,7 +57,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
     public class EyePlayableMixerBehaviour : PlayableBehaviour
     {
-        private Vector2 defaultEyeCoverIndex = IEyeController.NO_OVERRIDE;
+        private Vector2 defaultEyeCoverIndex = IEyeController.NO_OVERRIDE2;
         private Vector3 defaultEyePosition = Vector3.zero;
         private FT_EyeSet defaultEyeSet;
         private bool firstFrameHappened = false;
@@ -115,7 +115,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
                 }
 
                 // Process EyeClosedAmount independently
-                if (input.eyeClosedAmount != IEyeController.NO_OVERRIDE)
+                if (input.eyeClosedAmount != IEyeController.NO_OVERRIDE2)
                 {
                     if (inputWeight == 1)
                     {

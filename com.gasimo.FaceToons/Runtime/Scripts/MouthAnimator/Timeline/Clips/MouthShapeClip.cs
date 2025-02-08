@@ -4,11 +4,13 @@ using System.ComponentModel;
 using Gasimo.FaceToons.Mouth.Rhubarb;
 using UnityEngine;
 using UnityEngine.Playables;
+using UnityEngine.Timeline;
 
 namespace Gasimo.FaceToons.Mouth.Timeline
 {
     [DisplayName("Mouth Clip/Shape Clip")]
-    public class MouthShapeClip : MouthPlayableClipBase
+    [ExpressionPickerAttribute]
+    public class MouthShapeClip : MouthPlayableClipBase, IExpressionContainer
     {
         public override double duration
         {
@@ -20,6 +22,8 @@ namespace Gasimo.FaceToons.Mouth.Timeline
         public override MouthPlayableBehaviourBase template => templateOverride;
 
         public float ExpressionValue { get => (int)templateOverride.MouthShape; set => templateOverride.MouthShape = (RhubarbMouthShapes)(int)value; }
+
+        public FT_FrameCollectionBase ExpressionMap => null;
     }
 
 

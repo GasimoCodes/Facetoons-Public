@@ -7,10 +7,10 @@ namespace Gasimo.FaceToons
     public interface IExpressionContainer
     {
         float ExpressionValue { get; set; }
-        Texture2DArray ExpressionMap { get; }
+        FT_FrameCollectionBase ExpressionMap { get; }
     }
 
-    [AttributeUsage(AttributeTargets.Class)]
+    [AttributeUsage(AttributeTargets.All)]
     public class ExpressionPickerAttribute : PropertyAttribute { }
 
 }

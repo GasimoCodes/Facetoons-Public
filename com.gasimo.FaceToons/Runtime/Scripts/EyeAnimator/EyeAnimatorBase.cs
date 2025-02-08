@@ -10,6 +10,9 @@ namespace Gasimo.FaceToons.Eyes
         public abstract Vector2 EyeClosedAmount { get; set; }
         public abstract Vector3 LookAtPosition { get; set; }
         public abstract FT_EyeSet EyeSet { get; set; }
+        public Vector3 EyesWorldPosition => this.transform.position;
+        public Quaternion EyesWorldRotation => this.transform.rotation;
+
         public abstract void ForceUpdate();
 
         /// <summary>
