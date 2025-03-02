@@ -24,7 +24,7 @@ No additional mouth material is required. Textures will be projected onto the mo
 ![Mouth Decal Workflow](../../images/MouthDecal.mp4)
 
 ### Note on BlendShapes
-Some characters might require additional blend-shape workflows to work. See Extending Frames.
+Some characters might require additional blend-shape workflows to work. See [Extending Frames](../framedata.md#extending-facetoons-for-blend-shapes-custom-frames-logic-or-shaders).
 
 ## Next Steps
 See [Making Textures](texturecreation.md).
