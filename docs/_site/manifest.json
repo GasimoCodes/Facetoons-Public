@@ -1755,6 +1755,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/GeometryNodesAutomation.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/GeometryNodesAutomation.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/IrisSG.PNG",
       "output": {
         "resource": {

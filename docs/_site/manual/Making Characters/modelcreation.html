@@ -95,8 +95,11 @@
 <ol>
 <li><strong>Create the right eye</strong>: Start by creating a smooth surface for the right eye, avoiding deformations. Ensure the UVs are properly set.</li>
 <li><strong>Create the left eye</strong>: Mirror the right eye to create the left eye. FaceToons assumes that the left eye's UVs are identical but mirrored compared to the right eye.</li>
-<li><strong>Vertex coloring</strong>: Paint the left eye's surface with a red vertex color channel value of 1. This tells FaceToons to unflip the iris and eye texture UVs for the left eye.</li>
+<li><strong>Vertex coloring</strong>: Paint the left eye's surface with a red vertex color channel value of 1. This tells FaceToons to unflip the iris and eye texture UVs for the left eye. Alternatively, this step can be automatized and done non-destructively using <a href="#geometry-nodes-automation-blender">Geometry Nodes</a></li>
 </ol>
+<h3 id="geometry-nodes-automation-blender">Geometry Nodes Automation (Blender)</h3>
+<p>Manually painting vertex colors in blender forces you to apply all modifiers. This can be avoided when using Blender's Geometry Nodes which are set to paint the eye area on the left side of the mirror.
+<img src="../../images/GeometryNodesAutomation.PNG" alt="Blender Geometry Nodes"></p>
 <h2 id="for-mouth-animator">For Mouth Animator</h2>
 <p>Mouth Animator provides multiple ways to render mouth sprites. It comes with a built-in geometry, decal and multi-angle mouth support.</p>
 <h3 id="using-geometry">Using Geometry</h3>
