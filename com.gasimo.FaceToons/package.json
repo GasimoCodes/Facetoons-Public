@@ -1,6 +1,6 @@
 {
   "name": "com.gasimo.facetoons",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "displayName": "FaceToons",
   "description": "FaceToons is a comprehensive toolkit designed to streamline texture-based character facial animation directly in Unity, offering an array of tools for animators, artists, and developers alike. \nFaceToons allows you to quickly and non-destructively add expressive and unique animations to dialogues within minutes.",
   "unity": "6000.0",

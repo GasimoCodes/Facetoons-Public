@@ -125,12 +125,13 @@ Material:
     - _DrawOrder: 0
     - _DstBlend: 0
     - _DstBlendAlpha: 0
+    - _Emission_Intensity: 0.15
     - _EnvironmentReflections: 1
     - _Float: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _Index: 5
+    - _Index: 3
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005

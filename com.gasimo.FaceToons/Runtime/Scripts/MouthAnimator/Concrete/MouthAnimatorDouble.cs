@@ -2,6 +2,10 @@ using UnityEngine;
 using Gasimo.FaceToons.Mouth;
 using NUnit.Framework;
 using System.Collections.Generic;
+using UnityEngine.Rendering;
+using System;
+
+
 
 
 
@@ -23,7 +27,7 @@ namespace Gasimo.FaceToons.Mouth
         public Transform MouthRenderer;
 
         [Header("Sprite Settings")]
-        
+
         public int spriteIndex;
         public FT_FrameMouthMACollection sprites;
 
@@ -37,9 +41,17 @@ namespace Gasimo.FaceToons.Mouth
         private IMouthRenderer target;
         private float angleY;
 
+        [Header("Rendering")]
+        [Tooltip("Enable this if you want to support multiple cameras rendering at once. This is useful for multi-camera setups or split-screen games. It incurs a minor performance cost.")]
+        public bool EnableMultiCameraSupport = true;
+
         [Header("Debug")]
         [SerializeField]
         bool UpdateInEditMode = false;
+
+        [NonSerialized]
+        bool isSubscribedToOnRender = false;
+
 
 
         private void Start()
@@ -72,29 +84,82 @@ namespace Gasimo.FaceToons.Mouth
             {
                 Debug.LogError($"No component with {nameof(IMouthRenderer)} exists or is assigned in MouthAnimator. Please assign it.", this);
             }
+
+            SubscribeToMultiCamSupport();
         }
 
+        private void SubscribeToMultiCamSupport()
+        {
+            // Refresh cams and assignments in editor
+            UpdateCamera();
+
+            if (!isSubscribedToOnRender && EnableMultiCameraSupport)
+            {
+                // This adds support for multiple cameras rendering at once both in-editor and in-game
+                RenderPipelineManager.beginCameraRendering += RenderContextWrapper;
+                isSubscribedToOnRender = true;
+            }
+        }
+
+
         /// <summary>
-        /// Gets the currently used camera for the mouth animator. Used in editor mode.
+        /// Gets the currently used camera for the mouth animator. Used in editor mode. Can be overriden when using SRPs and MultiCameraSupport is enabled.
         /// </summary>
         private void UpdateCamera()
         {
 #if UNITY_EDITOR
             if (!Application.isPlaying)
             {
-                Camera = UnityEditor.SceneView.lastActiveSceneView?.camera;
+                // First, try to get the active Scene view camera
+                var sceneView = UnityEditor.SceneView.lastActiveSceneView;
+                bool isSceneViewAvailable = sceneView != null && sceneView.camera != null;
 
-                if(Camera == null)
+                // Check if any scene view is focused/has focus
+                bool isSceneViewFocused = UnityEditor.EditorWindow.focusedWindow is UnityEditor.SceneView;
+
+                if (isSceneViewAvailable && isSceneViewFocused)
                 {
+                    Camera = sceneView.camera;
+                
+                }
+                else
+                {
+                    // If Scene view is not available or not focused, use Game view camera
                     Camera = Camera.main;
                 }
 
+                // Debug.Log($"UpdateCamera: {Camera}");
+
+                // Update target if needed
                 if (target == null && MouthRenderer != null)
                 {
                     target = MouthRenderer.GetComponent<IMouthRenderer>();
                 }
             }
 #endif
+        }
+
+        /// <summary>
+        /// Called during SRP render loop when EnableMultiCameraSupport is enabled.
+        /// </summary>
+        /// <param name="context"></param>
+        /// <param name="camera"></param>
+        private void RenderContextWrapper(ScriptableRenderContext context, Camera camera)
+        {
+            //Debug.Log("RenderContextWrapper: " + camera);
+            SetCamera(camera);
+            isSubscribedToOnRender = true;
+        }
+
+        /// <summary>
+        /// Sets the camera to be used by the mouth animator and updates the mouth orientation.
+        /// </summary>
+        /// <param name="camera"></param>
+        public void SetCamera(Camera camera)
+        {
+            Camera = camera;
+            UpdateMouthOrientation();
+            UpdateMouthSprite();
         }
 
         /// <summary>
@@ -153,18 +218,18 @@ namespace Gasimo.FaceToons.Mouth
 
         private void SetMouthSprite(bool flipped, bool useSideSprite)
         {
-            if(target == null)
+            if (target == null)
             {
                 return;
             }
 
             target.SetFlipped(flipped);
-            translateIndex(spriteIndex, useSideSprite);
+            TranslateIndex(spriteIndex, useSideSprite);
             target.SetCollection(sprites.TextureArray);
 
         }
 
-        void translateIndex(int index, bool isSide = false)
+        void TranslateIndex(int index, bool isSide = false)
         {
             if (!isSide)
             {
@@ -178,7 +243,7 @@ namespace Gasimo.FaceToons.Mouth
 
         private void OnDrawGizmosSelected()
         {
-            if (!UpdateInEditMode)
+            if (!UpdateInEditMode && !EnableMultiCameraSupport)
             {
                 ForceUpdate();
             }
@@ -188,7 +253,16 @@ namespace Gasimo.FaceToons.Mouth
         {
             if (UpdateInEditMode)
             {
-                ForceUpdate();
+                if (!isSubscribedToOnRender)
+                {
+                    SubscribeToMultiCamSupport();
+                }
+
+                // Force is not needed when we are updating every frame rendered.
+                if (!EnableMultiCameraSupport)
+                { 
+                    ForceUpdate();
+                }
             }
         }
 
@@ -197,10 +271,15 @@ namespace Gasimo.FaceToons.Mouth
             Update();
         }
 
-
         public override FT_FrameCollectionBase GetMouthCollection()
         {
             return sprites;
+        }
+
+        private void OnDestroy()
+        {
+            RenderPipelineManager.beginCameraRendering -= RenderContextWrapper;
+            isSubscribedToOnRender = false;
         }
     }
 }

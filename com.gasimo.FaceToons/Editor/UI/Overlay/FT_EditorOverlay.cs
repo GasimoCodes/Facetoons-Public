@@ -7,7 +7,10 @@ using UnityEngine.UIElements;
 
 namespace Gasimo.FaceToons.Editor
 {
-    [Overlay(typeof(SceneView), "FaceToons Rig", true, defaultLayout = Layout.Panel, priority = 1)]
+    //[Overlay(typeof(SceneView), "FaceToons Rig", true, defaultLayout = Layout.Panel, priority = 1)]
+    /// <summary>
+    /// Work in Progress Feature. This overlay is intended to show the current state of the FaceToons Rig in the SceneView.
+    /// </summary>
     public class FT_EditorOverlay : Overlay, ITransientOverlay
     {
 
@@ -21,7 +24,7 @@ namespace Gasimo.FaceToons.Editor
                     instance = new FT_EditorOverlay();
                     instance.CreateContent(Layout.Panel);
                     // Add to scene
-                    SceneView.AddOverlayToActiveView<FT_EditorOverlay>(instance);
+                    // SceneView.AddOverlayToActiveView<FT_EditorOverlay>(instance);
                 }
                 return instance;
             }
@@ -37,6 +40,7 @@ namespace Gasimo.FaceToons.Editor
 
         public void Bind(Object obj)
         {
+            /*
             currentBind = obj;
             Debug.Log("Binded " + createCounter);
         
@@ -46,6 +50,7 @@ namespace Gasimo.FaceToons.Editor
             container.Clear();
             UnityEditor.Editor editor = UnityEditor.Editor.CreateEditor(obj);
             container.Add(editor.CreateInspectorGUI());
+        */
         }
 
         public override VisualElement CreatePanelContent()

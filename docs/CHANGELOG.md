@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.3.1] - 02/03/2025
+**Added**
+- Multi-Camera and Split-Screen support for MouthAnimatorDouble both in-editor and in-game for SRP-enabled projects.
+- Mouth Shader Emission Control
+
 ## [0.3.0] - 07/02/2025
 **Added**
 - New Expression Picker feature for Mouth clips

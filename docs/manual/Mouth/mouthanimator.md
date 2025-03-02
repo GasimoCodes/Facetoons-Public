@@ -13,5 +13,6 @@ The **Mouth Animator Double** is tailored for characters needing camera-dependen
 > MouthAnimatorDouble's camera-relative logic will update in edit-mode only when one of the following is met:
 > - Component is selected and Gizmos are on.
 > - Scrubbing / Playing the Timeline with Mouth Track.
+> - Multi-Camera Rendering Support is Enabled and the Project uses SRPs like HDRP or URP. This is good when you want to see both Scene and Game view side-by-side or require it in-game such as split-screen rendering or PIP.
 > 
-> You can force edit-mode updates to be per-frame by ticking the 'Update in Edit Mode' checkbox.
+> You can force edit-mode updates to be performed on Update() even in edit time by ticking the 'Update in Edit Mode' checkbox.
