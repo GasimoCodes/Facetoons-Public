@@ -42,8 +42,7 @@ RenderSettings:
 --- !u!157 &3
 LightmapSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 13
-  m_BakeOnSceneLoad: 0
+  serializedVersion: 12
   m_GISettings:
     serializedVersion: 2
     m_BounceScale: 1
@@ -1001,13 +1000,13 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   Renderer: {fileID: 2026190028}
   materialIndex: 2
-  lookAtPosition: {x: -0.20940796, y: 0, z: 0.2148216}
+  lookAtPosition: {x: -16.296997, y: -12.195725, z: -11.50188}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
-    Iris: {fileID: 11400000, guid: 89c7d36d571e8d542809d9c695ed4241, type: 2}
-  eyeClosedAmount: {x: -1, y: -1}
+    Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
+  eyeClosedAmount: {x: 0.708, y: 0.694}
   eyeMaterial: {fileID: 2100000, guid: 6cb32c91265d5cc4099b3782dbe8ac12, type: 2}
 --- !u!4 &758918247
 Transform:
@@ -1245,8 +1244,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: -1, y: 1}
-  m_UVBias: {x: 1, y: 0}
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
   m_DecalLayerMask: 1
   m_ScaleMode: 1
   m_Offset: {x: 0, y: 0, z: 0.08}
@@ -1395,7 +1394,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.1771468, z: 0, w: 0.98418444}
+  m_LocalRotation: {x: 0, y: -0.2763313, z: 0, w: 0.96106243}
   m_LocalPosition: {x: -0, y: 1.946, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -1417,7 +1416,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Camera: {fileID: 0}
   MouthRenderer: {fileID: 1496523655}
-  spriteIndex: 2
+  spriteIndex: 1
   sprites: {fileID: 11400000, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
   maxAngle: 60
   maxYContribution: 0.25

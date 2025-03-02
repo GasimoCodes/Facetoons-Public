@@ -17,7 +17,7 @@ namespace Gasimo.FaceToons.Editor
     {
         public override void OnCreate(TrackAsset track, TrackAsset copiedFrom)
         {
-            Debug.Log("Track changed");
+            Debug.Log("Track Editor Created");
             base.OnCreate(track, copiedFrom);
         }
 
@@ -25,18 +25,11 @@ namespace Gasimo.FaceToons.Editor
         {
             base.OnTrackChanged(track);
 
-            // Show new overlay
-            var overlay = FT_EditorOverlay.Instance.root;
-
-
             TimelineEditorWindow window = TimelineEditor.GetWindow();
 
             double currentTime = window.playbackControls.GetCurrentTime();
 
-            Debug.Log($"Current time: {currentTime}");
-
             // Get the current clip
-
             foreach (var clip in track.GetClips())
             {
                 // Get the clip's asset which is under the play head
@@ -49,16 +42,8 @@ namespace Gasimo.FaceToons.Editor
                     continue;
                 }
 
-                Debug.Log("Track found");
-
-                SerializedObject serializedObject = new SerializedObject(clipAsset);
-
                 // Render editor drawer for the clip in the overlay
-                UnityEditor.Editor customWindow = UnityEditor.Editor.CreateEditor(clipAsset);
-                FT_EditorOverlay.Instance.AddRigBind(customWindow);
-
-                // overlay.Add(customWindow.CreateInspectorGUI());
-                overlay.Add(new Label("Hello " + clip.start));
+                FT_EditorOverlay.Instance.Bind(clipAsset);
 
             }
         }

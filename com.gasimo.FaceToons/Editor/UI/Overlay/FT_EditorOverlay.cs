@@ -8,7 +8,7 @@ using UnityEngine.UIElements;
 namespace Gasimo.FaceToons.Editor
 {
     [Overlay(typeof(SceneView), "FaceToons Rig", true, defaultLayout = Layout.Panel, priority = 1)]
-    public class FT_EditorOverlay : Overlay
+    public class FT_EditorOverlay : Overlay, ITransientOverlay
     {
 
         private static FT_EditorOverlay instance;
@@ -19,7 +19,7 @@ namespace Gasimo.FaceToons.Editor
                 if (instance == null)
                 {
                     instance = new FT_EditorOverlay();
-                    instance.root = instance.CreateContent(Layout.Panel);
+                    instance.CreateContent(Layout.Panel);
                     // Add to scene
                     SceneView.AddOverlayToActiveView<FT_EditorOverlay>(instance);
                 }
@@ -27,40 +27,46 @@ namespace Gasimo.FaceToons.Editor
             }
         }
 
-        public VisualElement root;
 
-        private IMouthRigBinding currentBind;
-        
-        public void AddRigBind(UnityEditor.Editor bind)
+        public bool visible => currentBind != null;
+
+        private Label status;
+        private VisualElement container;
+        private Object currentBind;
+        int createCounter = 0;
+
+        public void Bind(Object obj)
         {
-            // Remove all child from root and repopulate
-            root.Clear();
+            currentBind = obj;
+            Debug.Log("Binded " + createCounter);
+        
 
-            // Add the new editor
-            root.Add(bind.CreateInspectorGUI());
+            status.text = "FTRig bind call " + obj.name + " (" + createCounter + ")";
+
+            container.Clear();
+            UnityEditor.Editor editor = UnityEditor.Editor.CreateEditor(obj);
+            container.Add(editor.CreateInspectorGUI());
         }
 
         public override VisualElement CreatePanelContent()
         {
             var root = new VisualElement() { name = "FaceToons" };
-            root.Add(new Label() { text = "Hello" });
+
+            status = new Label() { text = "FTRig Label " + createCounter };
+
+            root.Add(status);
+
+            createCounter++;
 
             if (currentBind != null)
             {
-                root.Add(new Label() { text = currentBind.GetExpressionContainer().ToString() });
+                Bind(currentBind);
             }
-            else
-            {
-                root.Add(new Label() { text = "Not yet implemented, to be done in future version" });
-            }
-
+            
+            container = new VisualElement();
+            root.Add(container);
 
             return root;
-        }
-
-        public void RemoveFromSceneView()
-        {
-            SceneView.RemoveOverlayFromActiveView<FT_EditorOverlay>(FT_EditorOverlay.Instance);
         }
     }
 }

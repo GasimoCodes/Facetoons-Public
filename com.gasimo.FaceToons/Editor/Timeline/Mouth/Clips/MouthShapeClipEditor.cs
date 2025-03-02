@@ -4,6 +4,9 @@ using Gasimo.FaceToons.Mouth;
 using UnityEditor;
 using UnityEngine.UIElements;
 using Gasimo.FaceToons.Mouth.Rhubarb;
+using UnityEngine;
+using System.Linq;
+using UnityEditor.UIElements;
 
 namespace Gasimo.FaceToons.Editor
 {
@@ -12,18 +15,23 @@ namespace Gasimo.FaceToons.Editor
     {
         private MouthAnimatorBase mouthAnimator;
         private VisualElement rootElement;
-        private ExpressionPicker expressionPicker = new ExpressionPicker();
-
+        private ExpressionPicker expressionPicker;
         public VisualTreeAsset template;
 
-        public float ExpressionValue {
+        public int lastMouthIndex;
+
+        public float ExpressionValue
+        {
             get => (int)(target as MouthShapeClip).templateOverride.MouthShape;
-            set => (target as MouthShapeClip).templateOverride.MouthShape = (RhubarbMouthShapes)(int)value;
+            set
+            {
+                var clip = target as MouthShapeClip;
+                clip.templateOverride.MouthShape = (RhubarbMouthShapes)(int)value;
+                EditorUtility.SetDirty(clip);
+            }
         }
 
         public FT_FrameCollectionBase ExpressionMap => mouthAnimator.GetMouthCollection();
-
-
 
         public void OnEnable()
         {
@@ -31,19 +39,55 @@ namespace Gasimo.FaceToons.Editor
             mouthAnimator = ExpressionPicker.FindMouthAnimator(target as MouthShapeClip);
         }
 
+        private void RegenerateExpressionPicker()
+        {
+            if (mouthAnimator == null)
+            return;
+
+            Debug.Log("Regenerating expression picker");
+
+            // Remove old expression picker if it exists
+            var oldPicker = rootElement.Q<VisualElement>("expression-picker");
+                if (oldPicker != null)
+                {
+                    rootElement.Remove(oldPicker);
+                }
+
+                // Create and add new picker
+                var newPicker = expressionPicker.CreatePicker(this, target, template);
+                newPicker.name = "expression-picker"; // Add name for easy querying
+                rootElement.Insert(0, newPicker);
+        }
 
         public override VisualElement CreateInspectorGUI()
         {
             rootElement = new VisualElement();
+            serializedObject.Update();
 
-            if (mouthAnimator != null)
-            {
-                rootElement.Add(expressionPicker.CreatePicker(this, target, template));
-            }
+            RegenerateExpressionPicker();
 
             // Add default inspector
-            var defaultInspector = new IMGUIContainer(() => DrawDefaultInspector());
-            rootElement.Add(defaultInspector);
+
+            // Get clip
+            SerializedProperty clip = serializedObject.FindProperty("templateOverride");
+
+            // Add default inspector IMGUI to root element
+            rootElement.Add(new IMGUIContainer(() =>
+            {
+                serializedObject.Update();
+                EditorGUILayout.PropertyField(clip);
+                serializedObject.ApplyModifiedProperties();
+            
+            }));
+
+            
+
+            
+            
+
+
+
+
 
             return rootElement;
         }

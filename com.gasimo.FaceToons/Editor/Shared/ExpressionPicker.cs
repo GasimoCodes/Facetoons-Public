@@ -11,9 +11,13 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
     public class ExpressionPicker
     {
+        public IExpressionContainer expressions;
+        private VisualElement containerParent;
+
         public VisualElement CreatePicker(IExpressionContainer expressions, UnityEngine.Object clip, VisualTreeAsset template)
         {
             VisualElement rootElement = new VisualElement();
+            this.expressions = expressions;
 
             var visualElement = template.Instantiate();
             rootElement.Add(visualElement);
@@ -89,7 +93,7 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
             element.Add(label);
             return element;
         }
-        private void HighlightSelectedExpression(VisualElement parent, int selectedIndex)
+        public void HighlightSelectedExpression(VisualElement parent, int selectedIndex)
         {
             foreach (var child in parent.Children())
             {
@@ -128,6 +132,8 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
             var binding = director.GetGenericBinding(track);
             return binding as MouthAnimatorBase;
         }
+
+
 
     }
 }
