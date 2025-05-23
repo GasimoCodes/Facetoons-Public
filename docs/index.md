@@ -70,12 +70,12 @@ rawHtml: |
                 <div class="row align-items-center">
                     <div class="col-lg-6 order-lg-1">
                         <div class="mb-4">
-                            <h3 class="h4 fw-bold">Improve Iteration</h3>
+                            <h3 class="h4 fw-bold">Improve Iteration Speed</h3>
                             <p class="fs-6">FaceToons eliminates the need for external tools, providing instant previews inside Unity so you can see cutscenes exactly as they will appear in-game.</p>
                         </div>
                     </div>
                     <div class="col-lg-6 order-lg-2">
-                        <img src="./images/Feature3.png" alt="Iteration Features" class="img-fluid" />
+                        <img src="./images/Feature3.png" alt="Iteration Speed Features" class="img-fluid" />
                     </div>
                 </div>
             </div>
