@@ -1,6 +1,7 @@
-![MouthTrack](../../images/MouthTrack.PNG)
 
 # Mouth Track
+![MouthTrack](../../images/MouthTrack.PNG)
+
 Manages toggling mouth sheets and switching mouth shapes/poses.
 
 ## Available Clips

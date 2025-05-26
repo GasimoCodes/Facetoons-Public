@@ -1575,6 +1575,26 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/Clip Eye Override Both.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Clip Eye Override Both.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Clip Eye Override Single.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Clip Eye Override Single.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/Collection.png",
       "output": {
         "resource": {
@@ -1609,6 +1629,16 @@
       "output": {
         "resource": {
           "relative_path": "images/DiagramPadding.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Eye Follow Clip.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Eye Follow Clip.PNG"
         }
       },
       "version": ""
@@ -1785,6 +1815,16 @@
     },
     {
       "type": "Resource",
+      "source_relative_path": "images/MouthAnimatorReference.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthAnimatorReference.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
       "source_relative_path": "images/MouthDecal.mp4",
       "output": {
         "resource": {
@@ -1799,6 +1839,16 @@
       "output": {
         "resource": {
           "relative_path": "images/MouthTrack.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Overrides.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Overrides.png"
         }
       },
       "version": ""
@@ -1879,6 +1929,36 @@
       "output": {
         "resource": {
           "relative_path": "images/ShaderSamples/separation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/State Clip.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/State Clip.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Timeline.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Timeline.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/TimelineEyes.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/TimelineEyes.PNG"
         }
       },
       "version": ""

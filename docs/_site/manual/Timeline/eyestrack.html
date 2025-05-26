@@ -99,7 +99,7 @@
 
         <article data-uid="">
 
-<p><img src="../../images/EyeTrack.PNG" alt="EyeTrack"></p>
+<p><img src="../../images/TimelineEyes.PNG" alt="EyeTrack"></p>
 <h1 id="eye-track">Eye Track</h1>
 <p>All eye animation for a single character is defined in its own Timeline track. Clips are applied top-most to bottom-most layer (clips on layer 1 override layer 1 etc.). Refer to each clip type to see mixing and blending behaviours.</p>
 <h2 id="available-clips">Available Clips</h2>
@@ -107,14 +107,18 @@
 <p>Procedural animation clips automate the animation process by allowing the eye behaviours to be [script-driven]. These clips do not modify the EyeAnimator directly. Their values are taken and blender, mixed and overriden with other clips on the track before being applied.</p>
 <h4 id="state-machine-clip">State-Machine Clip</h4>
 <p>Lets the eye be driven using <a href="../Eyes/eyestatemachine.html">Eye State Assets</a> assets.</p>
+<p><img src="../../images/State%20Clip.PNG" alt="SM Clip"></p>
 <h3 id="override-clips">Override Clips</h3>
 <p>Override clips offer varying degrees of control over the expressions. They can be used standalone or as overrides to procedural animation.</p>
 <h4 id="lookat-object-clip">LookAt Object Clip</h4>
 <p>Allows you to set lookAt position by selecting a GameObject living in the scene. This is sometimes preferable to writing coordinates manually using the Eye-Clip Overrides.</p>
+<p><img src="../../images/Eye%20Follow%20Clip.PNG" alt="LookAt"></p>
 <h4 id="both-eyes-clip-override">Both Eyes Clip Override</h4>
 <p>Allows you to override all values for both eyes at once. This includes appearance, blink indexes or LookAts coordinates. For more per-eye control, use <strong>Per-Eye Clip Override</strong> instead.</p>
+<p><img src="../../images/Clip%20Eye%20Override%20Both.PNG" alt="Both Override"></p>
 <h4 id="per-eye-clip-override">Per-Eye Clip Override</h4>
 <p>Allows you to override all values of the eyes and gives you advanced per-eye options.</p>
+<p><img src="../../images/Clip%20Eye%20Override%20Single.PNG" alt="Per-Eye Override"></p>
 <h2 id="overriding-logic">Overriding Logic</h2>
 <p>For greater control you might want Clip B to not override or blend with some Properties of Clip A. This is achieved by using a special value constant which is ignored by FaceToons:</p>
 <table>
