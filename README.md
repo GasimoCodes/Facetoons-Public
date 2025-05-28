@@ -1,6 +1,9 @@
 ## This is the development repository for FaceToons
 You have gained access to this repository because you are a contributor or a tester of the tool.
 
+![EyeTrack](https://github.com/user-attachments/assets/eba2a81a-4539-410a-8d03-e689e604bbcb)
+
+
 #### Read first
 You are allowed to use the tool in your projects and share it with your coworkers in order to collaborate on your projects.
 You may not redistribute the tool as a whole, in part or make it available to third parties outside of your projects (with the exception of compiling it into a Unity game release).
