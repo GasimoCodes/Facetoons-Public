@@ -12,6 +12,11 @@ The included sample character (Roxxy) is for demonstration and testing purposes 
 #### Documentation
 https://gasimo.dev/FaceToons/manual/Getting%20Started/index.html
 
+#### Installation (Git version)
+1) Open up Unity Package Manager
+2) Click the Add Package Button and select "Add from Git"
+3) Paste this link: https://github.com/GasimoCodes/FaceToons.git?path=com.gasimo.FaceToons
+
 #### Contact
 support@gasimo.dev
 Discord: @Gasimo
