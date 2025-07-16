@@ -51,6 +51,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             var playable = ScriptPlayable<EyePlayableBehaviourBase>.Create(graph, template);
             return playable;
         }
+
     }
 
 
@@ -150,6 +151,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             // Apply the last valid eye set
             controller.EyeSet = lastValidEyeSet;
         }
+
 
         public override void OnPlayableDestroy(Playable playable)
         {

@@ -1,4 +1,9 @@
 <engine:UXML xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" editor-extension-mode="False">
     <Style src="project://database/Packages/com.gasimo.facetoons/Editor/Shared/FaceToonsUSS.uss?fileID=7433441132597879392&amp;guid=1d564e3840458a041afd88c57c096e49&amp;type=3#FaceToonsUSS" />
-    <engine:VisualElement name="Container" class="ContainerPanel" style="flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: flex-start; align-content: flex-start;" />
+    <engine:VisualElement style="flex-grow: 1; left: auto; right: auto; top: auto; flex-direction: row; max-height: 20px; margin-top: 5px;">
+        <engine:Button text="X" name="ClearButton" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 5px; padding-right: 5px; padding-bottom: 5px; padding-left: 5px;" />
+        <engine:Label text="Label" name="NameLabel" style="-unity-text-align: middle-left;" />
+        <engine:VisualElement style="flex-grow: 1;" />
+    </engine:VisualElement>
+    <engine:VisualElement name="Container" class="ContainerPanel" style="flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: flex-start; align-content: flex-start; overflow: hidden; margin-top: 0; margin-bottom: 5px;" />
 </engine:UXML>

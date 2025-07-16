@@ -24,6 +24,21 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             return ScriptPlayable<EyePlayableMixerBehaviour>.Create(graph, inputCount);
         }
 
+
+        public override void GatherProperties(PlayableDirector director, IPropertyCollector driver)
+        {
+            base.GatherProperties(director, driver);
+
+            var binding = director.GetGenericBinding(this) as EyeAnimatorBase;
+            if (binding)
+            {
+                driver.AddFromName<EyeAnimator>(binding.gameObject, "lookAtPosition");
+                driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeSet");
+                driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeClosedAmount");
+            }
+
+        }
+
     }
 
 

@@ -13,6 +13,8 @@ namespace Gasimo.FaceToons.Shared.Editor
         private List<UnityEngine.Object> _assets = new();
         private IFilePicker _target;
 
+        private Button clearButton;
+        private Label nameLabel;
 
         public VisualElement CreatePicker(IFilePicker target, VisualTreeAsset template, Type assetType, bool allowNull = true)
         {
@@ -27,8 +29,30 @@ namespace Gasimo.FaceToons.Shared.Editor
 
             _assets = GetAssetsOfType(assetType, target.AssetLabel);
 
-            if (allowNull)
-                _assets.Insert(0, null);  // Add a "None" option at index 0
+            clearButton = visualElement.Q<Button>("ClearButton");
+            nameLabel = visualElement.Q<Label>("NameLabel");
+
+            // Get name of field
+            nameLabel.text = target.Property.displayName;
+
+            clearButton.SetEnabled(allowNull);
+            clearButton.visible = allowNull;
+
+            clearButton.clicked += () =>
+            {
+                if (_target.Property != null)
+                {
+                    Undo.RecordObject(_target.Property.serializedObject.targetObject, "Clear Asset Picker Selection");
+                    _target.Property.objectReferenceValue = null;
+                    _target.Property.serializedObject.ApplyModifiedProperties();
+                    EditorUtility.SetDirty(_target.Property.serializedObject.targetObject);
+
+                    // Also remove selection highlight from all assets
+                    foreach (var child in gridContainer.Children())
+                        child.RemoveFromClassList("selected");
+                }
+            };
+
 
             if (_assets.Count == 0)
             {

@@ -76,7 +76,14 @@ namespace Gasimo.FaceToons.Eyes
                 eyeClosedAmount.x = value.x;
                 eyeClosedAmount.y = value.y;
 
-                ForceUpdate();
+
+                Vector3 lookAtVectorFinal = Vector3.zero;
+                // Apply the look at target
+                lookAtVectorFinal = lookAtPosition;
+                // Calculate UV offsets for both eyes
+                LookAtDir2D = ConvertLookAtToUV(EyeObjectReference, lookAtPosition, maxEyeRotation);
+                eyeMaterial.SetVector(EyeShaderConst.EyeDirectionVector, LookAtDir2D);
+
 
                 // Convert 0-1 range to the nearest Texture Array index
 
@@ -184,11 +191,22 @@ namespace Gasimo.FaceToons.Eyes
             // Calculate UV offsets for both eyes
             LookAtDir2D = ConvertLookAtToUV(EyeObjectReference, lookAtPosition, maxEyeRotation);
             eyeMaterial.SetVector(EyeShaderConst.EyeDirectionVector, LookAtDir2D);
+
+            
+            // Apply the eye closed amount
+            eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexLeft, eyeClosedAmount.x);
+            eyeMaterial.SetFloat(EyeShaderConst.EyeClosedIndexRight, eyeClosedAmount.y);
+
+            // Apply Tex
+            eyeMaterial.SetTexture(EyeShaderConst.IrisTexture, eyeSet.Iris.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureLeft, eyeSet.EmblemL.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.EmblemTextureRight, eyeSet.EmblemR.GetTextures()[0]);
+            eyeMaterial.SetTexture(EyeShaderConst.CoverTextureArray, eyeSet.EyeCover.TextureArray);
+            
         }
 
         private void OnDrawGizmosSelected()
         {
-            ForceUpdate();
             UpdateMaterial();
 
             Gizmos.color = Color.red;
