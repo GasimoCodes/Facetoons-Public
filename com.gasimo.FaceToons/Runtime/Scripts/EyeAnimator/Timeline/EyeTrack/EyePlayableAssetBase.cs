@@ -26,7 +26,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE2;
             public virtual Vector3 lookAtPosition { get; }
             public virtual FT_EyeSet eyeSet { get; }
-            protected IEyeController binding;
+            public IEyeController binding;
 
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {

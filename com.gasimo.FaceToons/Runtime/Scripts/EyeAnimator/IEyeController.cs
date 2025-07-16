@@ -58,5 +58,11 @@ namespace Gasimo.FaceToons.Eyes
         public static Vector2 NO_OVERRIDE2 = new Vector2(-1, -1);
         public static Vector3 NO_OVERRIDE3 = new Vector3(-1, -1, -1);
 
+
+        /// <summary>
+        /// Label for the asset. Used to identify the frames belonging to this character for editor pickers.
+        /// </summary>
+        public string AssetLabelFilter { get; }
+
     }
 }

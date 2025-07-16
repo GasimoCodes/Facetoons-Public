@@ -76,6 +76,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
             public Vector3 EyesWorldPosition => binding.EyesWorldPosition;
             public Quaternion EyesWorldRotation => binding.EyesWorldRotation;
+            public string AssetLabelFilter => binding.AssetLabelFilter;
 
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {

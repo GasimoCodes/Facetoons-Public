@@ -456,8 +456,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 213127792}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0011126988, y: -0.9693723, z: 0.004361333, w: -0.24555472}
-  m_LocalPosition: {x: -0.8014, y: 2.0733, z: 1.7116}
+  m_LocalRotation: {x: 0.0016936823, y: -0.92585087, z: 0.0041702227, w: 0.37786236}
+  m_LocalPosition: {x: 1.523, y: 2.0733, z: 1.896}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -833,8 +833,9 @@ MonoBehaviour:
     EmblemL: {fileID: 11400000, guid: 8c187276230887e4a8dca718f916cacc, type: 2}
     EmblemR: {fileID: 11400000, guid: 8c187276230887e4a8dca718f916cacc, type: 2}
     Iris: {fileID: 11400000, guid: 9058b97e00dc5364ebdbec3f083aa3e5, type: 2}
-  eyeClosedAmount: {x: 0, y: 0}
+  eyeClosedAmount: {x: -1, y: -1}
   eyeMaterial: {fileID: 2100000, guid: 0cd55162f57bb484ab0868c57c9da341, type: 2}
+  AssetLabel: 
 --- !u!114 &397424132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -997,6 +998,7 @@ MonoBehaviour:
     Iris: {fileID: 11400000, guid: 2fb4327d7f88bf24ab270c4679e50c8a, type: 2}
   eyeClosedAmount: {x: 0, y: 0}
   eyeMaterial: {fileID: 2100000, guid: bb681a193bcbe3d43ad945c6b86d9467, type: 2}
+  AssetLabel: 
 --- !u!1 &693367743
 GameObject:
   m_ObjectHideFlags: 0
@@ -1127,14 +1129,15 @@ MonoBehaviour:
   EyeObjectReference: {fileID: 758918247}
   Renderer: {fileID: 2026190028}
   materialIndex: 2
-  lookAtPosition: {x: 1.0176572, y: 2.41908, z: 0.91711664}
+  lookAtPosition: {x: -16.602846, y: -12.968465, z: -12.604633}
   eyeSet:
     EyeCover: {fileID: 11400000, guid: 5cdbac9a26913754b983a61f174ca908, type: 2}
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 0, y: 0}
+  eyeClosedAmount: {x: -1, y: -1}
   eyeMaterial: {fileID: 2100000, guid: 6cb32c91265d5cc4099b3782dbe8ac12, type: 2}
+  AssetLabel: Roxxy
 --- !u!4 &758918247
 Transform:
   m_ObjectHideFlags: 0
@@ -1642,7 +1645,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: -0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0.14}
-  m_LocalScale: {x: 0.25, y: 0.25, z: 1}
+  m_LocalScale: {x: 0.25, y: 0.26, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1820054606}
@@ -1664,8 +1667,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: -1, y: 1}
-  m_UVBias: {x: 1, y: 0}
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
   m_DecalLayerMask: 1
   m_ScaleMode: 1
   m_Offset: {x: 0, y: 0, z: 0.08}
@@ -1831,6 +1834,7 @@ PlayableDirector:
     - b1bb5c24db84bcf42ac23425223df45b: {fileID: 0}
     - 5960ce6a520c2b84c80bcdb224642bfa: {fileID: 1452893757}
     - 74dc07c397700fb408deec9e7e79880f: {fileID: 300748712}
+    - f158da7c28589b444aa0de50115da877: {fileID: 213127794}
     - 22c3223602225454a9adf5382eda14bd: {fileID: 0}
     - e6028b4be7d7d804ab620e938757691e: {fileID: 693367745}
 --- !u!4 &1710543554
@@ -1889,6 +1893,7 @@ MonoBehaviour:
     Iris: {fileID: 11400000, guid: 2fb4327d7f88bf24ab270c4679e50c8a, type: 2}
   eyeClosedAmount: {x: 0, y: 0}
   eyeMaterial: {fileID: 2100000, guid: 64203082f6430ef4db13733ad78898c5, type: 2}
+  AssetLabel: 
 --- !u!4 &1781617717 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ce8093bd4a2c4444291001ccdeacaa65, type: 3}
@@ -1920,7 +1925,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.37083054, z: 0, w: 0.92870057}
+  m_LocalRotation: {x: 0, y: -0.31551525, z: 0, w: 0.9489205}
   m_LocalPosition: {x: -0, y: 1.939, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0
@@ -1940,7 +1945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 933c3e590cad6394b83fae7c4078ca63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Camera: {fileID: 213127794}
+  Camera: {fileID: 0}
   MouthRenderer: {fileID: 1496523655}
   spriteIndex: 8
   sprites: {fileID: 11400000, guid: 9f6a7cade666aae4083631156ce23ab6, type: 2}
@@ -1949,6 +1954,7 @@ MonoBehaviour:
   frontMouthMaxAngle: 7.6
   EnableMultiCameraSupport: 1
   UpdateInEditMode: 1
+  AssetLabel: Roxxy
 --- !u!212 &1820054608
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2153,6 +2159,7 @@ MonoBehaviour:
     Iris: {fileID: 11400000, guid: 2fb4327d7f88bf24ab270c4679e50c8a, type: 2}
   eyeClosedAmount: {x: 0, y: 0}
   eyeMaterial: {fileID: 2100000, guid: f96e94493ec8db1419536a479f2cbadf, type: 2}
+  AssetLabel: 
 --- !u!1 &2008193700
 GameObject:
   m_ObjectHideFlags: 0
@@ -2276,6 +2283,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0376a42548ec8034da796023e74f3fb4, type: 2}
+    - target: {fileID: 3773464635232972000, guid: dfa38144805661740840df2d7e095c88, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ee37224d44a142b46809cf471f1b1b85, type: 2}
     - target: {fileID: 4754996912496809401, guid: dfa38144805661740840df2d7e095c88, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

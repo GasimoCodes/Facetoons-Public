@@ -17,6 +17,17 @@ namespace Gasimo.FaceToons.Mouth
         IMouthRenderer mouthRenderer;
         private FT_FrameMouthCollection mouthCollection;
 
+
+        [Header("Editor")]
+        /// <summary>
+        /// Label for the asset. Used to identify the frames belonging to this character for editor pickers.
+        /// </summary>
+        [Tooltip("Label for the asset. Used to identify the frames belonging to this character for editor pickers.")]
+        public string AssetLabel;
+        public override string AssetLabelFilter => AssetLabel;
+
+        
+        
         private void Awake()
         {
             mouthRenderer = mouthRendererGO.GetComponent<IMouthRenderer>();

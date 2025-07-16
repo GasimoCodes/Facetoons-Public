@@ -40,6 +40,13 @@ namespace Gasimo.FaceToons.Mouth
         public abstract void ForceUpdate();
 
 
+        /// <summary>
+        /// Label for the asset. Used to identify the frames belonging to this character for editor pickers.
+        /// </summary>
+        [Tooltip("Label for the asset. Used to identify the frames belonging to this character for editor pickers.")]
+        public abstract string AssetLabelFilter { get; }
+
+
     }
 
     /// <summary>

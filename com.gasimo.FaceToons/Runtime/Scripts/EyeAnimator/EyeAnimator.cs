@@ -106,6 +106,7 @@ namespace Gasimo.FaceToons.Eyes
             }
         }
 
+        
 
         private Vector2 LookAtDir2D;
 
@@ -118,6 +119,16 @@ namespace Gasimo.FaceToons.Eyes
         [ReadOnly]
         [SerializeField]
         private Material eyeMaterial;
+
+
+        [Header("Editor")]
+        /// <summary>
+        /// Label for the asset. Used to identify the frames belonging to this character for editor pickers.
+        /// </summary>
+        [Tooltip("Label for the asset. Used to identify the frames belonging to this character for editor pickers.")]
+        public string AssetLabel;
+
+        public override string AssetLabelFilter => AssetLabel;
 
 
         private void OnValidate()

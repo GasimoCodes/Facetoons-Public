@@ -6,6 +6,9 @@ using UnityEditor.Timeline;
 using System.Linq;
 using System.Collections.Generic;
 using System;
+using Gasimo.FaceToons.Eyes;
+using Gasimo.FaceToons.Editor;
+using Gasimo.FaceToons.Eyes.Timeline;
 
 namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
@@ -101,6 +104,7 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
             }
             parent.ElementAt(selectedIndex)?.AddToClassList("selected");
         }
+        
         public static MouthAnimatorBase FindMouthAnimator(MouthPlayableClipBase clip)
         {
             if (clip == null) return null;
@@ -120,6 +124,17 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
                         track = mtrack;
                         break;
                     }
+
+                    foreach (var subTrack in mtrack.GetChildTracks())
+                    {
+                        if (subTrack is MouthPlayableTrack subEyeTrack && subEyeTrack.GetClips().Any(c => c.asset == clip))
+                        {
+                            track = mtrack;
+                            break;
+                        }
+                    }
+
+
                 }
             }
 
@@ -132,8 +147,5 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
             var binding = director.GetGenericBinding(track);
             return binding as MouthAnimatorBase;
         }
-
-
-
     }
 }

@@ -44,7 +44,6 @@ namespace Gasimo.FaceToons.Editor
             if (mouthAnimator == null)
             return;
 
-            Debug.Log("Regenerating expression picker");
 
             // Remove old expression picker if it exists
             var oldPicker = rootElement.Q<VisualElement>("expression-picker");

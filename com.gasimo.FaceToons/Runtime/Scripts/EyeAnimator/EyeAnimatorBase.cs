@@ -13,6 +13,8 @@ namespace Gasimo.FaceToons.Eyes
         public Vector3 EyesWorldPosition => this.transform.position;
         public Quaternion EyesWorldRotation => this.transform.rotation;
 
+        public abstract string AssetLabelFilter { get; }
+
         public abstract void ForceUpdate();
 
         /// <summary>

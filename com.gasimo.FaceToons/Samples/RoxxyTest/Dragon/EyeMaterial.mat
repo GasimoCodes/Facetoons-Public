@@ -148,8 +148,8 @@ Material:
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
-    - _EyeCoverIndexL: 1
-    - _EyeCoverIndexR: 1
+    - _EyeCoverIndexL: -1
+    - _EyeCoverIndexR: -1
     - _EyeEmission: 2.02
     - _EyeSeparation: 0.1
     - _GlossMapScale: 0

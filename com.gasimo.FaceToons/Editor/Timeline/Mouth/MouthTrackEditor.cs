@@ -17,7 +17,6 @@ namespace Gasimo.FaceToons.Editor
     {
         public override void OnCreate(TrackAsset track, TrackAsset copiedFrom)
         {
-            Debug.Log("Track Editor Created");
             base.OnCreate(track, copiedFrom);
         }
 
@@ -51,32 +50,5 @@ namespace Gasimo.FaceToons.Editor
 
 
     }
-
-    /*
-    [CustomTimelineEditor(typeof(MouthPlayableTrack))]
-    public class LipSyncTrackEditorWindow : UnityEditor.Editor
-        {
-        public override VisualElement CreateInspectorGUI()
-        {
-            var root = new VisualElement();
-
-            var clip = target as MouthPlayableClipBase;
-
-            if (clip == null)
-            {
-                return root;
-            }
-
-            var serializedObject = new SerializedObject(clip);
-
-            var expressionProperty = serializedObject.FindProperty("expression");
-
-            var expressionField = new PropertyField(expressionProperty);
-
-            root.Add(expressionField);
-
-            return root;
-        }
-    }*/
 
 }

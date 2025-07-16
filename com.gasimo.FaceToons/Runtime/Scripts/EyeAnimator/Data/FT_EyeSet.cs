@@ -12,9 +12,13 @@ namespace Gasimo.FaceToons.Eyes
     [System.Serializable]
     public class FT_EyeSet : ICloneable
     {
+        [AssetPickerAttribute]
         public FT_EyeCoverCollection EyeCover;
+        [AssetPickerAttribute]
         public FT_EyeEmblemFrame EmblemL;
+        [AssetPickerAttribute]
         public FT_EyeEmblemFrame EmblemR;
+        [AssetPickerAttribute]
         public FT_EyeIrisFrame Iris;
 
 

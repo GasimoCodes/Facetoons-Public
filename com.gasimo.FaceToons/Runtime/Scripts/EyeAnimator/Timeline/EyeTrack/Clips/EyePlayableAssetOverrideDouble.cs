@@ -1,10 +1,7 @@
-using Gasimo.FaceToons.Eyes;
-using System.Collections;
-using System.Collections.Generic;
 using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Playables;
-using UnityEngine.Timeline;
+using UnityEngine.UIElements;
 
 
 namespace Gasimo.FaceToons.Eyes.Timeline
@@ -12,7 +9,10 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     [DisplayName("Eye Override/Both Eyes Clip")]
     public class EyePlayableAssetOverrideDouble : EyePlayableAssetBase
     {
+        
         public override string TrackName => "Override (Both Eyes)";
+
+        public string assetLabel => overrideTemplate.binding.AssetLabelFilter;
 
         [System.Serializable]
         public class EyePlayableAssetOverrideBehaviour : EyePlayableBehaviourBase
@@ -23,8 +23,11 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
             public Vector3 lookAtPosition_override;
 
+            [AssetPickerAttribute]
             public FT_EyeIrisFrame irisFrame_override;
+            [AssetPickerAttribute]
             public FT_EyeCoverCollection CoverFrameCollection_override;
+            [AssetPickerAttribute]
             public FT_EyeEmblemFrame emblemFrame_override;
 
 
