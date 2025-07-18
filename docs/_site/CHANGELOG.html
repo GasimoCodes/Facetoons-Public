@@ -87,6 +87,24 @@
 <h1 id="changelog">Changelog</h1>
 
 <p>All notable changes to this package will be documented in this file.</p>
+<h2 id="032---18072025">[0.3.2] - 18/07/2025</h2>
+<p><strong>Added</strong></p>
+<h3 id="new-label-filter-system">new Label Filter system</h3>
+<ul>
+<li>Eye and Mouth clips now both feature quick expression pickers with previews for quick selection instead of having to select the appropriate Asset manually through native Asset Selection Window.</li>
+<li>MouthAnimator and EyeAnimator now must provide a Asset Label for filtering which assets should be useable with this character.</li>
+<li>New attribute AssetPicker to denote the above for FaceToons Editors.</li>
+</ul>
+<p><strong>QOL</strong></p>
+<ul>
+<li>Consolidating UI and Custom Editors for various clip types.</li>
+</ul>
+<p><strong>Bugfixes</strong></p>
+<ul>
+<li>Eye/Mouth Animator state is now properly reset when you stop editing/exit the timeline. No changes should linger from played sessions in the editor.</li>
+<li>Fix exceptions caused by empty binding in the timeline</li>
+<li>Scene no longer gets dirty due to timeline changes</li>
+</ul>
 <h2 id="031---02032025">[0.3.1] - 02/03/2025</h2>
 <p><strong>Added</strong></p>
 <ul>

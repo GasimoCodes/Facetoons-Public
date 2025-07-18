@@ -1,6 +1,23 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
+## [0.3.2] - 18/07/2025
+
+**Added**
+### new Label Filter system 
+- Eye and Mouth clips now both feature quick expression pickers with previews for quick selection instead of having to select the appropriate Asset manually through native Asset Selection Window.
+- MouthAnimator and EyeAnimator now must provide a Asset Label for filtering which assets should be useable with this character.
+- New attribute AssetPicker to denote the above for FaceToons Editors.
+
+**QOL**
+- Consolidating UI and Custom Editors for various clip types.
+
+**Bugfixes**
+- Eye/Mouth Animator state is now properly reset when you stop editing/exit the timeline. No changes should linger from played sessions in the editor.
+- Fix exceptions caused by empty binding in the timeline
+- Scene no longer gets dirty due to timeline changes
+
+
 ## [0.3.1] - 02/03/2025
 **Added**
 - Multi-Camera and Split-Screen support for MouthAnimatorDouble both in-editor and in-game for SRP-enabled projects.
