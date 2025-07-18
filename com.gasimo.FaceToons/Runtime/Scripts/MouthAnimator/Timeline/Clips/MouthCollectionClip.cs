@@ -19,6 +19,7 @@ namespace Gasimo.FaceToons.Mouth.Timeline
     public class MouthCollectionBehaviour : MouthPlayableBehaviourBase
     {
         [SerializeField]
+        [AssetPicker(false, "Mouth Frames")]
         public FT_FrameMouthCollection frames;
         public override FT_FrameMouthCollection Frames => frames;
 

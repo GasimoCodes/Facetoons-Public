@@ -17,6 +17,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline.Editor
     {
         IEyeController binding;
         public VisualTreeAsset template;
+        public VisualTreeAsset pill;
 
         public override VisualElement CreateInspectorGUI()
         {
@@ -33,73 +34,45 @@ namespace Gasimo.FaceToons.Eyes.Timeline.Editor
             // Draw the contents of the Binding.Lave
 
 
-            // Draw a label
-            var label = new Label($"Binding: {binding.AssetLabelFilter}");
-            label.style.unityFontStyleAndWeight = FontStyle.Bold;
 
-            root.Add(label);
+            // Draw a label
+            
+            VisualElement labelContainer = pill.CloneTree();
+            var label = labelContainer.Q<Label>("CharLabel");
+            label.text = binding != null ? binding.AssetLabelFilter : "No Eye Controller Bound";
+
+            VisualElement icon = labelContainer.Q<VisualElement>("Icon");
+            
+            // Get editor icon. Ensure the icon is filtered
+            Texture2D tex = EditorGUIUtility.IconContent("d_FilterByLabel@2x").image as Texture2D;
+            tex.filterMode = FilterMode.Bilinear; // Ensure the texture is smooth
+            icon.style.backgroundImage = tex;
+
+            labelContainer.tooltip = "The asset label filter used to query which options appear in the quick-selection clip UI. To add a filter, set it up in the FaceToons Animator Component setup in the binding.";
+
+            root.Add(labelContainer);
 
             // foreach property in serializedObject and its nested properties, check fieldInfo for attribute 
             // if it has  [AssetPickerAttribute], draw a label
 
             // Recursively check fields for AssetPickerAttribute
-            void CheckFieldsForAssetPicker(object obj, string parentPath = "")
+
+
+            if (binding == null)
             {
-                if (obj == null) return;
+                HelpBox hb = new HelpBox("<b>No Eye Controller Bound</b>\nExpression Picker Disabled.", HelpBoxMessageType.Warning);
+                root.Add(hb);
 
-                var type = obj.GetType();
-                foreach (var field in type.GetFields())
-                {
-                    var assetPickerAttribute = field.GetCustomAttributes(typeof(AssetPickerAttribute), false).FirstOrDefault() as AssetPickerAttribute;
-                    var fieldValue = field.GetValue(obj);
-
-                    string fieldPath = string.IsNullOrEmpty(parentPath) ? field.Name : $"{parentPath}.{field.Name}";
-
-                    
-
-                    if (assetPickerAttribute != null)
-                    {
-                        AssetPickerSource src = new AssetPickerSource
-                        {
-                            LabelFilter = binding.AssetLabelFilter,
-                            UnderlyingProp = serializedObject.FindProperty(fieldPath)
-                        };
-
-                        AssetPickerDrawer assetPickerDrawer = new AssetPickerDrawer();
-
-                        // Get property type
-                        Type propertyType = field.FieldType.IsArray ? field.FieldType.GetElementType() : field.FieldType;
-
-                        root.Add(assetPickerDrawer.CreatePicker(src, template, propertyType));
-                    }
-
-                    // Recursively check nested fields (skip primitives, enums, strings, and value types)
-                    if (fieldValue != null &&
-                        !(field.FieldType.IsPrimitive || field.FieldType.IsEnum || field.FieldType == typeof(string) || field.FieldType.IsValueType))
-                    {
-                        CheckFieldsForAssetPicker(fieldValue, fieldPath);
-                    }
-                }
             }
-
-            CheckFieldsForAssetPicker(serializedObject.targetObject);
-
-
+            else
+            {
+                AssetPickerDrawer.CheckFieldsForAssetPicker(serializedObject.targetObject, "", root, binding.AssetLabelFilter, serializedObject, template);
+            }
 
             InspectorElement.FillDefaultInspector(root, serializedObject, this);
 
-
             return root;
         }
-
-
-
-
-
-
-
-
-
 
         public static IEyeController FindEyeController(EyePlayableAssetBase clip)
         {
@@ -143,21 +116,6 @@ namespace Gasimo.FaceToons.Eyes.Timeline.Editor
             var binding = director.GetGenericBinding(track);
             return binding as IEyeController;
         }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     }
 

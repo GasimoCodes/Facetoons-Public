@@ -456,8 +456,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 213127792}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0011126988, y: -0.9693723, z: 0.004361333, w: -0.24555472}
-  m_LocalPosition: {x: -0.8014, y: 2.0733, z: 1.7116}
+  m_LocalRotation: {x: 0.0016936823, y: -0.92585087, z: 0.0041702227, w: 0.37786236}
+  m_LocalPosition: {x: 1.523, y: 2.0733, z: 1.896}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1135,7 +1135,7 @@ MonoBehaviour:
     EmblemL: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     EmblemR: {fileID: 11400000, guid: ed7e8fb9d7aee984cb0468e7ae0ae012, type: 2}
     Iris: {fileID: 11400000, guid: e3bdc426482d6c34d866248ff57c460c, type: 2}
-  eyeClosedAmount: {x: 0.19, y: 0}
+  eyeClosedAmount: {x: 1, y: 1}
   eyeMaterial: {fileID: 2100000, guid: 6cb32c91265d5cc4099b3782dbe8ac12, type: 2}
   AssetLabel: Roxxy
 --- !u!4 &758918247
@@ -1843,8 +1843,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: 1, y: 1}
-  m_UVBias: {x: 0, y: 0}
+  m_UVScale: {x: -1, y: 1}
+  m_UVBias: {x: 1, y: 0}
   m_DecalLayerMask: 1
   m_ScaleMode: 1
   m_Offset: {x: 0, y: 0, z: 0.08}
@@ -2101,7 +2101,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.41447514, z: 0, w: 0.91006064}
+  m_LocalRotation: {x: 0, y: 0.28012076, z: 0, w: 0.95996475}
   m_LocalPosition: {x: -0, y: 1.939, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0

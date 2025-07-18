@@ -9,6 +9,7 @@ using System;
 using Gasimo.FaceToons.Eyes;
 using Gasimo.FaceToons.Editor;
 using Gasimo.FaceToons.Eyes.Timeline;
+using System.Xml;
 
 namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 {
@@ -16,6 +17,9 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
     {
         public IExpressionContainer expressions;
         private VisualElement containerParent;
+
+        private Button clearButton;
+        private Label nameLabel;
 
         public VisualElement CreatePicker(IExpressionContainer expressions, UnityEngine.Object clip, VisualTreeAsset template)
         {
@@ -27,6 +31,14 @@ namespace Gasimo.FaceToons.Mouth.Timeline.Editor
 
             var gridContainer = visualElement.Q<VisualElement>("Container");
             gridContainer.Clear();
+
+            clearButton = visualElement.Q<Button>("ClearButton");
+            nameLabel = visualElement.Q<Label>("NameLabel");
+
+            clearButton.visible = false;
+            clearButton.style.display = DisplayStyle.None;
+
+            nameLabel.text = expressions.ExpressionMap?.name ?? "No Expression Map";
 
             FT_FrameCollectionBase collection = expressions.ExpressionMap;
 

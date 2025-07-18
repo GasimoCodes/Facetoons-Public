@@ -5,11 +5,14 @@ using UnityEditor.Timeline;
 using System.Linq;
 using System.Collections.Generic;
 using System;
+using UnityEditor.UIElements;
+using Codice.Utils;
 
 namespace Gasimo.FaceToons.Shared.Editor
 {
     public class AssetPickerDrawer
     {
+
         private List<UnityEngine.Object> _assets = new();
         private IFilePicker _target;
 
@@ -29,7 +32,7 @@ namespace Gasimo.FaceToons.Shared.Editor
 
             _assets = GetAssetsOfType(assetType, target.AssetLabel);
 
-            clearButton = visualElement.Q<Button>("ClearButton");
+            clearButton = visualElement.Q<ToolbarButton>("ClearButton");
             nameLabel = visualElement.Q<Label>("NameLabel");
 
             // Get name of field
@@ -146,5 +149,48 @@ namespace Gasimo.FaceToons.Shared.Editor
 
             return assets;
         }
+
+
+
+        public static void CheckFieldsForAssetPicker(object obj, string parentPath, VisualElement root, string assetFilterLabel, SerializedObject serializedObject, VisualTreeAsset template)
+        {
+            if (obj == null) return;
+
+            var type = obj.GetType();
+            foreach (var field in type.GetFields())
+            {
+                var assetPickerAttribute = field.GetCustomAttributes(typeof(AssetPickerAttribute), false).FirstOrDefault() as AssetPickerAttribute;
+                var fieldValue = field.GetValue(obj);
+
+                string fieldPath = string.IsNullOrEmpty(parentPath) ? field.Name : $"{parentPath}.{field.Name}";
+
+                if (assetPickerAttribute != null)
+                {
+                    AssetPickerSource src = new AssetPickerSource
+                    {
+                        LabelFilter = assetFilterLabel,
+                        UnderlyingProp = serializedObject.FindProperty(fieldPath)
+                    };
+
+                    AssetPickerDrawer assetPickerDrawer = new AssetPickerDrawer();
+
+                    // Get property type
+                    Type propertyType = field.FieldType.IsArray ? field.FieldType.GetElementType() : field.FieldType;
+
+                    root.Add(assetPickerDrawer.CreatePicker(src, template, propertyType));
+                }
+
+                // Recursively check nested fields (skip primitives, enums, strings, and value types)
+                if (fieldValue != null &&
+                    !(field.FieldType.IsPrimitive || field.FieldType.IsEnum || field.FieldType == typeof(string) || field.FieldType.IsValueType))
+                {
+                    CheckFieldsForAssetPicker(fieldValue, fieldPath, root, assetFilterLabel, serializedObject, template);
+                }
+            }
+        }
+
+
+
+
     }
 }
