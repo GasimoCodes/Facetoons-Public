@@ -9,6 +9,7 @@ namespace Gasimo.FaceToons.Eyes
     /// </summary>
     [CreateAssetMenu(fileName = "Eye Cover", menuName = "Gasimo/Face Toons/Frames/Eye Cover")]
     [HelpURL(FT_Const.DocsURL + "manual/Eyes/eyedata.html")]
+    [System.Serializable]
     public class FT_EyeCoverFrame : FT_FrameBase
     {
 

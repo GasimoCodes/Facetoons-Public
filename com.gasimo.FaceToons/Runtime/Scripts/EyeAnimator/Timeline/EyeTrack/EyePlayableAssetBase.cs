@@ -33,6 +33,8 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             public virtual FT_EyeSet eyeSet { get; }
             public IEyeController binding;
 
+            public virtual AnimationClip GetAnimationClip() { return null; }
+
             public override void ProcessFrame(Playable playable, FrameData info, object playerData)
             {
                 var bind = playerData as EyeAnimator;
@@ -107,6 +109,8 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
                 var inputPlayable = (ScriptPlayable<EyePlayableBehaviourBase>)playable.GetInput(i);
                 var input = inputPlayable.GetBehaviour();
+
+                var animationClip = input.GetAnimationClip();
 
                 // Process LookAtPosition independently
                 if (input.lookAtPosition != Vector3.zero)

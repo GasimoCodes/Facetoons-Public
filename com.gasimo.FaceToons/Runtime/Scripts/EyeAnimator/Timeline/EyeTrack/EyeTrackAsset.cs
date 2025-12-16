@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
@@ -37,11 +37,21 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             var binding = director.GetGenericBinding(this) as EyeAnimatorBase;
             if (binding)
             {
+                // For preview support on the scene object
                 driver.AddFromName<EyeAnimator>(binding.gameObject, "lookAtPosition");
                 driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeSet");
                 driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeClosedAmount");
-            }
 
+
+                // For curves to show up
+                foreach (var clip in GetClips())
+                {
+                    if (clip.curves != null)
+                    {
+                        driver.AddFromClip(clip.curves);
+                    }
+                }
+            }
         }
 
     }
