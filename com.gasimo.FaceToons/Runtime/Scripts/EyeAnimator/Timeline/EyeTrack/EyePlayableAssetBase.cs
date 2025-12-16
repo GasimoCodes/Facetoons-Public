@@ -1,15 +1,16 @@
+using Gasimo.FaceToons.Eyes;
 using System.Collections;
 using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
-using Gasimo.FaceToons.Eyes;
 using static Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase;
-using UnityEditor;
 
 namespace Gasimo.FaceToons.Eyes.Timeline
 {
-    public abstract class EyePlayableAssetBase : PlayableAsset
+    public abstract class EyePlayableAssetBase : PlayableAsset, ITimelineClipAsset
     {
         public virtual string TrackName => "Eye Clip";
 
@@ -20,9 +21,13 @@ namespace Gasimo.FaceToons.Eyes.Timeline
         public virtual Texture2D TrackIcon => null;
 #endif
 
+        public ClipCaps clipCaps => ClipCaps.Blending | ClipCaps.Extrapolation;
+
+
         [System.Serializable]
         public class EyePlayableBehaviourBase : PlayableBehaviour
         {
+
             public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE2;
             public virtual Vector3 lookAtPosition { get; }
             public virtual FT_EyeSet eyeSet { get; }
@@ -60,6 +65,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     {
         private Vector2 defaultEyeCoverIndex = IEyeController.NO_OVERRIDE2;
         private Vector3 defaultEyePosition = Vector3.zero;
+
         private FT_EyeSet defaultEyeSet;
         private bool firstFrameHappened = false;
 

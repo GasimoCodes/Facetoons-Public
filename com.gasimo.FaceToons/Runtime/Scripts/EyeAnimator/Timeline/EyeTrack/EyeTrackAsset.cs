@@ -21,6 +21,23 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
         public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
         {
+
+            foreach (var track in GetChildTracks())
+            {
+
+                foreach (var clip in track.GetClips())
+                {
+                    if (clip.postExtrapolationMode != TimelineClip.ClipExtrapolation.Hold)
+                        clip.SetPostExtrapolationMode(TimelineClip.ClipExtrapolation.Hold);
+                }
+            }
+
+            foreach (var clip in GetClips())
+            {
+                if (clip.postExtrapolationMode != TimelineClip.ClipExtrapolation.Hold)
+                    clip.SetPostExtrapolationMode(TimelineClip.ClipExtrapolation.Hold);
+            }
+
             return ScriptPlayable<EyePlayableMixerBehaviour>.Create(graph, inputCount);
         }
 
