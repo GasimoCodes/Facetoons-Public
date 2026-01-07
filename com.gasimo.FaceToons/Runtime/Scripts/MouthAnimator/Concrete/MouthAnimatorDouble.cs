@@ -285,7 +285,7 @@ namespace Gasimo.FaceToons.Mouth
             return sprites;
         }
 
-        private void OnDestroy()
+        private void OnDisable()
         {
             RenderPipelineManager.beginCameraRendering -= RenderContextWrapper;
             isSubscribedToOnRender = false;

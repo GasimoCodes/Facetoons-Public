@@ -3,7 +3,6 @@ using Gasimo.FaceToons.Eyes.Timeline;
 using UnityEditor.Timeline;
 using UnityEngine.Timeline;
 using UnityEngine;
-using NUnit.Framework;
 
 namespace Gasimo.FaceToons.Editor.Timeline
 {
@@ -16,21 +15,6 @@ namespace Gasimo.FaceToons.Editor.Timeline
             base.OnCreate(track, copiedFrom);
         }
 
-        /*
-        public override Object GetBindingFrom(Object candidate, TrackAsset track)
-        {
-            UpdateBinding(track);
-            return base.GetBindingFrom(candidate, track);
-
-        }
-
-        public override void OnTrackChanged(TrackAsset track)
-        {
-            base.OnTrackChanged(track);
-            UpdateBinding(track);
-
-        }
-        */
 
         public void UpdateBinding(TrackAsset track)
         {

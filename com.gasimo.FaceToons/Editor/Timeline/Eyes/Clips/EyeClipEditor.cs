@@ -119,16 +119,4 @@ namespace Gasimo.FaceToons.Eyes.Timeline.Editor
 
     }
 
-    class AssetPickerSource : IFilePicker
-    {
-        public string LabelFilter;
-
-        public string AssetLabel => LabelFilter;
-
-        public SerializedProperty UnderlyingProp;
-
-        public SerializedProperty Property => UnderlyingProp;
-
-
-    }
 }
