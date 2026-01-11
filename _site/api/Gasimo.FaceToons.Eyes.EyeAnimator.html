@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>FaceToons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="FaceToons">
+      
+      
+      <meta name="description" content="Full implementation of the EyeAnimatorBase for use with the FaceToon Shader and Unity Materials. For custom implementations, use the  class.&amp;quot;/&amp;gt;">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToons_Eyes_EyeAnimator.md&amp;value=---%0Auid%3A%20Gasimo.FaceToons.Eyes.EyeAnimator%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+        
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.png" alt="">
+            
+          </a>
+
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          
+
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+                <form class="search" role="search" id="search">
+                  <i class="bi bi-search"></i>
+                  <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+                </form>
+            </div>
+
+          </div>
+
+
+
+        </div>
+      </nav>
+    </header>
+
+
+
+        <main class="container-xxl">
+      <div class="toc-offcanvas border-left border-right">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Gasimo.FaceToons.Eyes.EyeAnimator">
+
+
+
+  <h1 id="Gasimo_FaceToons_Eyes_EyeAnimator" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator" class="text-break">
+Class EyeAnimator  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L11"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Gasimo.html">Gasimo</a>.<a class="xref" href="Gasimo.FaceToons.html">FaceToons</a>.<a class="xref" href="Gasimo.FaceToons.Eyes.html">Eyes</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Gasimo.FaceToon.Eyes.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Full implementation of the EyeAnimatorBase for use with the FaceToon Shader and Unity Materials.
+For custom implementations, use the <a class="xref" href="Gasimo.FaceToons.Eyes.EyeAnimatorBase.html">EyeAnimatorBase</a> class.&quot;/&gt;</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[ExecuteInEditMode]
+[HelpURL(&quot;https://gasimo.dev/FaceToons/manual/Eyes/eyeanimator.html&quot;)]
+public class EyeAnimator : EyeAnimatorBase, IEyeController</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">Object</span></div>
+      <div><span class="xref">Component</span></div>
+      <div><span class="xref">Behaviour</span></div>
+      <div><span class="xref">MonoBehaviour</span></div>
+      <div><a class="xref" href="Gasimo.FaceToons.Eyes.EyeAnimatorBase.html">EyeAnimatorBase</a></div>
+      <div><span class="xref">EyeAnimator</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Gasimo.FaceToons.Eyes.IEyeController.html">IEyeController</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Gasimo.FaceToons.Eyes.EyeAnimatorBase.html#Gasimo_FaceToons_Eyes_EyeAnimatorBase_ConvertLookAtToUV_UnityEngine_Transform_UnityEngine_Vector3_System_Single_">EyeAnimatorBase.ConvertLookAtToUV(Transform, Vector3, float)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeObjectReference" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.EyeObjectReference">
+  EyeObjectReference
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Header(&quot;Setup&quot;)]
+[Tooltip(&quot;The object which will be used as eye origin to calculate the lookAt direction.&quot;)]
+public Transform EyeObjectReference</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Transform</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeClosedAmount_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeClosedAmount" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.EyeClosedAmount">
+  EyeClosedAmount
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>How much should the left/right eye be closed. 0 is the index of the open eye. Increase number to close the eye.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector2 EyeClosedAmount { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeClosedAmount_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>When implementing this property, ignore negatives values and ensure the value does not exceed the number of frames in the collection.</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeSet_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeSet" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.EyeSet">
+  EyeSet
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The Eye Set to be used for the Eye. Modify this property to change the eye set.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override FT_EyeSet EyeSet { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Gasimo.FaceToons.Eyes.FT_EyeSet.html">FT_EyeSet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_EyeAnimator_EyeSet_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>When implementing this property, ignore any null fields manually. EyeSet may be null or contain null fields. Those
+denote values which should not be changed. It is recommended to use the  <a class="xref" href="Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_">MergeWith(FT_EyeSet)</a> method to merge the new eye set with the current one.&quot;/&gt;</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_LookAtPosition_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_LookAtPosition" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.LookAtPosition">
+  LookAtPosition
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L86"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>LookAt position for the eyes in world space.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector3 LookAtPosition { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_EyeAnimator_LookAtPosition_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Ignores (0,0,0) values. Those are used to denote that the LookAt position should not be modified.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_Awake_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.Awake*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_Awake" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.Awake">
+  Awake()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L136"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Awake()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_ForceUpdate_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_ForceUpdate" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.ForceUpdate">
+  ForceUpdate()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L162"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Forces the eye to update immediately.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void ForceUpdate()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_EyeAnimator_ForceUpdate_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Hook this code to your Material Update code to force the eye to update immediately.</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_EyeAnimator_Update_" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.Update*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_EyeAnimator_Update" data-uid="Gasimo.FaceToons.Eyes.EyeAnimator.Update">
+  Update()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeAnimator.cs/#L150"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Update()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+        </main>
+    
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>&copy; 2025 <a href="https://gasimo.dev/">Gasimo</a> <i>- Made in Czech Republic</i>
+        </span></div>
+      </div>
+    </footer>
+  </body>
+</html>

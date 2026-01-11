@@ -1,0 +1,231 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  id: MouthPlayabeMixerBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  langs:
+  - csharp
+  - vb
+  name: MouthPlayabeMixerBehaviour
+  nameWithType: MouthPlayabeMixerBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayabeMixerBehaviour.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthPlayabeMixerBehaviour
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayabeMixerBehaviour.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  syntax:
+    content: 'public class MouthPlayabeMixerBehaviour : PlayableBehaviour'
+    content.vb: Public Class MouthPlayabeMixerBehaviour Inherits PlayableBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Playables.PlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  id: ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  parent: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour
+  langs:
+  - csharp
+  - vb
+  name: ProcessFrame(Playable, FrameData, object)
+  nameWithType: MouthPlayabeMixerBehaviour.ProcessFrame(Playable, FrameData, object)
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, object)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayabeMixerBehaviour.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ProcessFrame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/MouthPlayabeMixerBehaviour.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Timeline
+  summary: <p>This function is called during the ProcessFrame phase of the PlayableGraph.</p>
+  example: []
+  syntax:
+    content: public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+    parameters:
+    - id: playable
+      type: UnityEngine.Playables.Playable
+      description: The Playable that owns the current PlayableBehaviour.
+    - id: info
+      type: UnityEngine.Playables.FrameData
+      description: A FrameData structure that contains information about the current frame context.
+    - id: playerData
+      type: System.Object
+      description: The user data of the ScriptPlayableOutput that initiated the process pass.
+    content.vb: Public Overrides Sub ProcessFrame(playable As Playable, info As FrameData, playerData As Object)
+  overridden: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  overload: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame*
+  nameWithType.vb: MouthPlayabeMixerBehaviour.ProcessFrame(Playable, FrameData, Object)
+  fullName.vb: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, Object)
+  name.vb: ProcessFrame(Playable, FrameData, Object)
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Playables.PlayableBehaviour
+  commentId: T:UnityEngine.Playables.PlayableBehaviour
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableBehaviour
+  nameWithType: PlayableBehaviour
+  fullName: UnityEngine.Playables.PlayableBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  commentId: M:UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+  parent: UnityEngine.Playables.PlayableBehaviour
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: ProcessFrame(Playable, FrameData, object)
+  nameWithType: PlayableBehaviour.ProcessFrame(Playable, FrameData, object)
+  fullName: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, object)
+  nameWithType.vb: PlayableBehaviour.ProcessFrame(Playable, FrameData, Object)
+  fullName.vb: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable, UnityEngine.Playables.FrameData, Object)
+  name.vb: ProcessFrame(Playable, FrameData, Object)
+  spec.csharp:
+  - uid: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: UnityEngine.Playables.PlayableBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)
+    name: ProcessFrame
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Playables.Playable
+    name: Playable
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Playables.FrameData
+    name: FrameData
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.html#Gasimo_FaceToons_Mouth_Timeline_MouthPlayabeMixerBehaviour_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_
+  name: ProcessFrame
+  nameWithType: MouthPlayabeMixerBehaviour.ProcessFrame
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.ProcessFrame
+- uid: UnityEngine.Playables.Playable
+  commentId: T:UnityEngine.Playables.Playable
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: Playable
+  nameWithType: Playable
+  fullName: UnityEngine.Playables.Playable
+- uid: UnityEngine.Playables.FrameData
+  commentId: T:UnityEngine.Playables.FrameData
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: FrameData
+  nameWithType: FrameData
+  fullName: UnityEngine.Playables.FrameData

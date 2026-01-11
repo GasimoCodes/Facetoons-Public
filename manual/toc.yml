@@ -1,0 +1,57 @@
+# This is an automatically generated file
+items:
+- name: Getting Started
+  href: Getting Started/index.md
+  items:
+  - name: Getting Started
+    href: Getting Started/index.md
+  - name: Basic Concepts
+    href: Getting Started/concepts.md
+- name: Eyes
+  href: Eyes/eyeanimator.md
+  items:
+  - name: Eye Animator Component
+    href: Eyes/eyeanimator.md
+  - name: Eye Shader
+    href: Eyes/eyeshader.md
+  - name: Frames/Collection Assets     
+    href: Eyes/eyedata.md
+  - name: Procedural Animation using States
+    href: Eyes/eyestatemachine.md
+- name: Mouth
+  href: Mouth/index.md
+  items:
+  - name: Mouth
+    href: Mouth/index.md
+  - name: Frames and Collection Assets
+    href: Mouth/mouthdata.md
+  - name: Mouth Animator Component
+    href: Mouth/mouthanimator.md
+  - name: Mouth Renderer Components
+    href: Mouth/mouthrenderer.md
+  - name: Understanding Mouth Shapes
+    href: Mouth/mouthshapes.md
+- name: Timeline
+  href: Timeline/index.md
+  items:
+  - name: Timeline
+    href: Timeline/index.md
+  - name: Eye Track
+    href: Timeline/eyestrack.md
+  - name: Mouth Track
+    href: Timeline/mouthtrack.md
+  - name: Using LipSync Clips
+    href: Timeline/lipsync.md
+- name: Making Characters
+  href: Making Characters/texturecreation.md
+  items:
+  - name: Authoring Textures
+    href: Making Characters/texturecreation.md
+  - name: Authoring the Model
+    href: Making Characters/modelcreation.md
+  - name: Creating Frames/Collections
+    href: Making Characters/makingframes.md
+- name: Extending FaceToons for Blend shapes, Custom Frames, Logic or Shaders
+  href: framedata.md
+- name: Troubleshooting
+  href: troubleshoot.md

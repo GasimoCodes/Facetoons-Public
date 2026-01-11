@@ -1,0 +1,309 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeSet
+  id: FT_EyeSet
+  parent: Gasimo.FaceToon.Eyes
+  children:
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.Clone
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemL
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemR
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.EyeCover
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.Iris
+  - Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToon.Eyes.FT_EyeSet)
+  langs:
+  - csharp
+  - vb
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_EyeSet
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  summary: Contains a set of frames for the eyes. This format is used to define the look of the eyes.
+  example: []
+  syntax:
+    content: >-
+      [Serializable]
+
+      public class FT_EyeSet
+    content.vb: >-
+      <Serializable>
+
+      Public Class FT_EyeSet
+  inheritance:
+  - System.Object
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.EyeCover
+  commentId: F:Gasimo.FaceToon.Eyes.FT_EyeSet.EyeCover
+  id: EyeCover
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: EyeCover
+  nameWithType: FT_EyeSet.EyeCover
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.EyeCover
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeCover
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  syntax:
+    content: public FT_EyeCoverCollection EyeCover
+    return:
+      type: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+    content.vb: Public EyeCover As FT_EyeCoverCollection
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemL
+  commentId: F:Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemL
+  id: EmblemL
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: EmblemL
+  nameWithType: FT_EyeSet.EmblemL
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemL
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EmblemL
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  syntax:
+    content: public FT_EyeEmblemFrame EmblemL
+    return:
+      type: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+    content.vb: Public EmblemL As FT_EyeEmblemFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemR
+  commentId: F:Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemR
+  id: EmblemR
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: EmblemR
+  nameWithType: FT_EyeSet.EmblemR
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.EmblemR
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EmblemR
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 16
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  syntax:
+    content: public FT_EyeEmblemFrame EmblemR
+    return:
+      type: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+    content.vb: Public EmblemR As FT_EyeEmblemFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.Iris
+  commentId: F:Gasimo.FaceToon.Eyes.FT_EyeSet.Iris
+  id: Iris
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: Iris
+  nameWithType: FT_EyeSet.Iris
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.Iris
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Iris
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  syntax:
+    content: public FT_EyeIrisFrame Iris
+    return:
+      type: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+    content.vb: Public Iris As FT_EyeIrisFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.Clone
+  commentId: M:Gasimo.FaceToon.Eyes.FT_EyeSet.Clone
+  id: Clone
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: Clone()
+  nameWithType: FT_EyeSet.Clone()
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.Clone()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Clone
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 21
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  example: []
+  syntax:
+    content: public object Clone()
+    return:
+      type: System.Object
+    content.vb: Public Function Clone() As Object
+  overload: Gasimo.FaceToon.Eyes.FT_EyeSet.Clone*
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToon.Eyes.FT_EyeSet)
+  commentId: M:Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToon.Eyes.FT_EyeSet)
+  id: MergeWith(Gasimo.FaceToon.Eyes.FT_EyeSet)
+  parent: Gasimo.FaceToon.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: MergeWith(FT_EyeSet)
+  nameWithType: FT_EyeSet.MergeWith(FT_EyeSet)
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith(Gasimo.FaceToon.Eyes.FT_EyeSet)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MergeWith
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 37
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes
+  summary: Creates a new eye set by merging the other eye set with this one. Ignores null values.
+  example: []
+  syntax:
+    content: public FT_EyeSet MergeWith(FT_EyeSet other)
+    parameters:
+    - id: other
+      type: Gasimo.FaceToon.Eyes.FT_EyeSet
+      description: Set to merge this set with
+    return:
+      type: Gasimo.FaceToon.Eyes.FT_EyeSet
+      description: Created Set
+    content.vb: Public Function MergeWith(other As FT_EyeSet) As FT_EyeSet
+  overload: Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith*
+references:
+- uid: Gasimo.FaceToon.Eyes
+  commentId: N:Gasimo.FaceToon.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes
+  nameWithType: Gasimo.FaceToon.Eyes
+  fullName: Gasimo.FaceToon.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection.html
+  name: FT_EyeCoverCollection
+  nameWithType: FT_EyeCoverCollection
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeCoverCollection
+- uid: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame.html
+  name: FT_EyeEmblemFrame
+  nameWithType: FT_EyeEmblemFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame.html
+  name: FT_EyeIrisFrame
+  nameWithType: FT_EyeIrisFrame
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeIrisFrame
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.Clone*
+  commentId: Overload:Gasimo.FaceToon.Eyes.FT_EyeSet.Clone
+  href: Gasimo.FaceToon.Eyes.FT_EyeSet.html#Gasimo_FaceToon_Eyes_FT_EyeSet_Clone
+  name: Clone
+  nameWithType: FT_EyeSet.Clone
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.Clone
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith*
+  commentId: Overload:Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith
+  href: Gasimo.FaceToon.Eyes.FT_EyeSet.html#Gasimo_FaceToon_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToon_Eyes_FT_EyeSet_
+  name: MergeWith
+  nameWithType: FT_EyeSet.MergeWith
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet.MergeWith
+- uid: Gasimo.FaceToon.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToon.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.FT_EyeSet.html
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToon.Eyes.FT_EyeSet

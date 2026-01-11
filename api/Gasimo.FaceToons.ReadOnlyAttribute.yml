@@ -1,0 +1,118 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.ReadOnlyAttribute
+  commentId: T:Gasimo.FaceToons.ReadOnlyAttribute
+  id: ReadOnlyAttribute
+  parent: Gasimo.FaceToons
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: ReadOnlyAttribute
+  nameWithType: ReadOnlyAttribute
+  fullName: Gasimo.FaceToons.ReadOnlyAttribute
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: ReadOnlyAttribute
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+    startLine: 10
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  summary: >-
+    Display a field as read-only in the inspector.
+
+    CustomPropertyDrawers will not work when this attribute is used.
+  example: []
+  syntax:
+    content: 'public class ReadOnlyAttribute : PropertyAttribute'
+    content.vb: Public Class ReadOnlyAttribute Inherits PropertyAttribute
+  seealso:
+  - linkId: Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+    commentId: T:Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+  - linkId: Gasimo.FaceToons.EndReadOnlyGroupAttribute
+    commentId: T:Gasimo.FaceToons.EndReadOnlyGroupAttribute
+  inheritance:
+  - System.Object
+  - System.Attribute
+  - UnityEngine.PropertyAttribute
+references:
+- uid: Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+  commentId: T:Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+  parent: Gasimo.FaceToons
+  href: Gasimo.FaceToons.BeginReadOnlyGroupAttribute.html
+  name: BeginReadOnlyGroupAttribute
+  nameWithType: BeginReadOnlyGroupAttribute
+  fullName: Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+- uid: Gasimo.FaceToons.EndReadOnlyGroupAttribute
+  commentId: T:Gasimo.FaceToons.EndReadOnlyGroupAttribute
+  parent: Gasimo.FaceToons
+  href: Gasimo.FaceToons.EndReadOnlyGroupAttribute.html
+  name: EndReadOnlyGroupAttribute
+  nameWithType: EndReadOnlyGroupAttribute
+  fullName: Gasimo.FaceToons.EndReadOnlyGroupAttribute
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Attribute
+  commentId: T:System.Attribute
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.attribute
+  name: Attribute
+  nameWithType: Attribute
+  fullName: System.Attribute
+- uid: UnityEngine.PropertyAttribute
+  commentId: T:UnityEngine.PropertyAttribute
+  parent: UnityEngine
+  isExternal: true
+  name: PropertyAttribute
+  nameWithType: PropertyAttribute
+  fullName: UnityEngine.PropertyAttribute
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine

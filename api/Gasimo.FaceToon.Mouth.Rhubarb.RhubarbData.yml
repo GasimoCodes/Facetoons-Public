@@ -1,0 +1,215 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  id: RhubarbData
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.keyframes
+  langs:
+  - csharp
+  - vb
+  name: RhubarbData
+  nameWithType: RhubarbData
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbData.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RhubarbData
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbData.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  summary: Data container for rhubarb data
+  example: []
+  syntax:
+    content: public class RhubarbData
+    content.vb: Public Class RhubarbData
+  inheritance:
+  - System.Object
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.keyframes
+  commentId: F:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.keyframes
+  id: keyframes
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData
+  langs:
+  - csharp
+  - vb
+  name: keyframes
+  nameWithType: RhubarbData.keyframes
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.keyframes
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbData.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: keyframes
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbData.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public List<RhubarbKeyframe> keyframes
+    return:
+      type: System.Collections.Generic.List{Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe}
+    content.vb: Public keyframes As List(Of RhubarbKeyframe)
+references:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToon.Mouth.Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe}
+  commentId: T:System.Collections.Generic.List{Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<RhubarbKeyframe>
+  nameWithType: List<RhubarbKeyframe>
+  fullName: System.Collections.Generic.List<Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe>
+  nameWithType.vb: List(Of RhubarbKeyframe)
+  fullName.vb: System.Collections.Generic.List(Of Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe)
+  name.vb: List(Of RhubarbKeyframe)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+    name: RhubarbKeyframe
+    href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+    name: RhubarbKeyframe
+    href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic

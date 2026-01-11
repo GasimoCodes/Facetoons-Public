@@ -1,0 +1,110 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.FT_Const
+  commentId: T:Gasimo.FaceToons.FT_Const
+  id: FT_Const
+  parent: Gasimo.FaceToons
+  children:
+  - Gasimo.FaceToons.FT_Const.DocsURL
+  langs:
+  - csharp
+  - vb
+  name: FT_Const
+  nameWithType: FT_Const
+  fullName: Gasimo.FaceToons.FT_Const
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_Const
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+    startLine: 29
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  syntax:
+    content: public static class FT_Const
+    content.vb: Public Module FT_Const
+  inheritance:
+  - System.Object
+- uid: Gasimo.FaceToons.FT_Const.DocsURL
+  commentId: F:Gasimo.FaceToons.FT_Const.DocsURL
+  id: DocsURL
+  parent: Gasimo.FaceToons.FT_Const
+  langs:
+  - csharp
+  - vb
+  name: DocsURL
+  nameWithType: FT_Const.DocsURL
+  fullName: Gasimo.FaceToons.FT_Const.DocsURL
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: DocsURL
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/EditorReadOnlyAttribute.cs
+    startLine: 31
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  syntax:
+    content: public const string DocsURL = "https://gasimo.dev/FaceToons/"
+    return:
+      type: System.String
+    content.vb: Public Const DocsURL As String = "https://gasimo.dev/FaceToons/"
+references:
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String

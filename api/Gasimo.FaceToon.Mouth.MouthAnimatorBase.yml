@@ -1,0 +1,272 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  commentId: T:Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  id: MouthAnimatorBase
+  parent: Gasimo.FaceToon.Mouth
+  children:
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection(Gasimo.FaceToon.FT_FrameCollectionBase)
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase.currentIndex
+  langs:
+  - csharp
+  - vb
+  name: MouthAnimatorBase
+  nameWithType: MouthAnimatorBase
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthAnimatorBase
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToon.Mouth
+  summary: Base class for mouth animators. Contains methods to set the sprite index and the mouth collection.
+  example: []
+  syntax:
+    content: 'public abstract class MouthAnimatorBase : MonoBehaviour'
+    content.vb: Public MustInherit Class MouthAnimatorBase Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  derivedClasses:
+  - Gasimo.FaceToon.Mouth.MouthAnimatorBase`1
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase.currentIndex
+  commentId: F:Gasimo.FaceToon.Mouth.MouthAnimatorBase.currentIndex
+  id: currentIndex
+  parent: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  langs:
+  - csharp
+  - vb
+  name: currentIndex
+  nameWithType: MouthAnimatorBase.currentIndex
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase.currentIndex
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: currentIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+    startLine: 13
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToon.Mouth
+  summary: The current index of the frame to be displayed
+  example: []
+  syntax:
+    content: protected int currentIndex
+    return:
+      type: System.Int32
+    content.vb: Protected currentIndex As Integer
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  commentId: M:Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  id: SetSpriteIndex(System.Int32)
+  parent: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  langs:
+  - csharp
+  - vb
+  name: SetSpriteIndex(int)
+  nameWithType: MouthAnimatorBase.SetSpriteIndex(int)
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex(int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetSpriteIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToon.Mouth
+  summary: Sets the frame index to be displayed for this mouth animator
+  example: []
+  syntax:
+    content: public abstract void SetSpriteIndex(int index)
+    parameters:
+    - id: index
+      type: System.Int32
+      description: ''
+    content.vb: Public MustOverride Sub SetSpriteIndex(index As Integer)
+  overload: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex*
+  nameWithType.vb: MouthAnimatorBase.SetSpriteIndex(Integer)
+  fullName.vb: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex(Integer)
+  name.vb: SetSpriteIndex(Integer)
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection(Gasimo.FaceToon.FT_FrameCollectionBase)
+  commentId: M:Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection(Gasimo.FaceToon.FT_FrameCollectionBase)
+  id: SetMouthCollection(Gasimo.FaceToon.FT_FrameCollectionBase)
+  parent: Gasimo.FaceToon.Mouth.MouthAnimatorBase
+  langs:
+  - csharp
+  - vb
+  name: SetMouthCollection(FT_FrameCollectionBase)
+  nameWithType: MouthAnimatorBase.SetMouthCollection(FT_FrameCollectionBase)
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection(Gasimo.FaceToon.FT_FrameCollectionBase)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetMouthCollection
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/MouthAnimatorBase.cs
+    startLine: 25
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToon.Mouth
+  summary: Sets the mouth collection for this mouth animator
+  example: []
+  syntax:
+    content: public abstract void SetMouthCollection(FT_FrameCollectionBase collection)
+    parameters:
+    - id: collection
+      type: Gasimo.FaceToon.FT_FrameCollectionBase
+      description: ''
+    content.vb: Public MustOverride Sub SetMouthCollection(collection As FT_FrameCollectionBase)
+  overload: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection*
+references:
+- uid: Gasimo.FaceToon.Mouth
+  commentId: N:Gasimo.FaceToon.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth
+  nameWithType: Gasimo.FaceToon.Mouth
+  fullName: Gasimo.FaceToon.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex*
+  commentId: Overload:Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorBase.html#Gasimo_FaceToon_Mouth_MouthAnimatorBase_SetSpriteIndex_System_Int32_
+  name: SetSpriteIndex
+  nameWithType: MouthAnimatorBase.SetSpriteIndex
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetSpriteIndex
+- uid: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection*
+  commentId: Overload:Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection
+  href: Gasimo.FaceToon.Mouth.MouthAnimatorBase.html#Gasimo_FaceToon_Mouth_MouthAnimatorBase_SetMouthCollection_Gasimo_FaceToon_FT_FrameCollectionBase_
+  name: SetMouthCollection
+  nameWithType: MouthAnimatorBase.SetMouthCollection
+  fullName: Gasimo.FaceToon.Mouth.MouthAnimatorBase.SetMouthCollection
+- uid: Gasimo.FaceToon.FT_FrameCollectionBase
+  commentId: T:Gasimo.FaceToon.FT_FrameCollectionBase
+  parent: Gasimo.FaceToon
+  href: Gasimo.FaceToon.FT_FrameCollectionBase.html
+  name: FT_FrameCollectionBase
+  nameWithType: FT_FrameCollectionBase
+  fullName: Gasimo.FaceToon.FT_FrameCollectionBase
+- uid: Gasimo.FaceToon
+  commentId: N:Gasimo.FaceToon
+  href: Gasimo.html
+  name: Gasimo.FaceToon
+  nameWithType: Gasimo.FaceToon
+  fullName: Gasimo.FaceToon
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html

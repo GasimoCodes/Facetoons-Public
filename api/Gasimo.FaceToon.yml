@@ -1,0 +1,95 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon
+  commentId: N:Gasimo.FaceToon
+  id: Gasimo.FaceToon
+  children:
+  - Gasimo.FaceToon.EditorReadOnlyAttribute
+  - Gasimo.FaceToon.FT_FrameBase
+  - Gasimo.FaceToon.FT_FrameCollectionBase
+  - Gasimo.FaceToon.FT_FrameCollectionBase`1
+  - Gasimo.FaceToon.FT_FrameMouth
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToon
+  nameWithType: Gasimo.FaceToon
+  fullName: Gasimo.FaceToon
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToon
+references:
+- uid: Gasimo.FaceToon.FT_FrameBase
+  commentId: T:Gasimo.FaceToon.FT_FrameBase
+  parent: Gasimo.FaceToon
+  href: Gasimo.FaceToon.FT_FrameBase.html
+  name: FT_FrameBase
+  nameWithType: FT_FrameBase
+  fullName: Gasimo.FaceToon.FT_FrameBase
+- uid: Gasimo.FaceToon.FT_FrameCollectionBase
+  commentId: T:Gasimo.FaceToon.FT_FrameCollectionBase
+  parent: Gasimo.FaceToon
+  href: Gasimo.FaceToon.FT_FrameCollectionBase.html
+  name: FT_FrameCollectionBase
+  nameWithType: FT_FrameCollectionBase
+  fullName: Gasimo.FaceToon.FT_FrameCollectionBase
+- uid: Gasimo.FaceToon.FT_FrameCollectionBase`1
+  commentId: T:Gasimo.FaceToon.FT_FrameCollectionBase`1
+  href: Gasimo.FaceToon.FT_FrameCollectionBase-1.html
+  name: FT_FrameCollectionBase<T>
+  nameWithType: FT_FrameCollectionBase<T>
+  fullName: Gasimo.FaceToon.FT_FrameCollectionBase<T>
+  nameWithType.vb: FT_FrameCollectionBase(Of T)
+  fullName.vb: Gasimo.FaceToon.FT_FrameCollectionBase(Of T)
+  name.vb: FT_FrameCollectionBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.FaceToon.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToon.FT_FrameCollectionBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToon.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToon.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.FaceToon.EditorReadOnlyAttribute
+  commentId: T:Gasimo.FaceToon.EditorReadOnlyAttribute
+  href: Gasimo.FaceToon.EditorReadOnlyAttribute.html
+  name: EditorReadOnlyAttribute
+  nameWithType: EditorReadOnlyAttribute
+  fullName: Gasimo.FaceToon.EditorReadOnlyAttribute
+- uid: Gasimo.FaceToon.FT_FrameMouth
+  commentId: T:Gasimo.FaceToon.FT_FrameMouth
+  parent: Gasimo.FaceToon
+  href: Gasimo.FaceToon.FT_FrameMouth.html
+  name: FT_FrameMouth
+  nameWithType: FT_FrameMouth
+  fullName: Gasimo.FaceToon.FT_FrameMouth
+- uid: Gasimo.FaceToon
+  commentId: N:Gasimo.FaceToon
+  href: Gasimo.html
+  name: Gasimo.FaceToon
+  nameWithType: Gasimo.FaceToon
+  fullName: Gasimo.FaceToon
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html

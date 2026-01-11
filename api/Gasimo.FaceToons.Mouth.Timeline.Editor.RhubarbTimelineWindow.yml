@@ -1,0 +1,381 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  id: RhubarbTimelineWindow
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor
+  children:
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow(Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour,UnityEngine.Timeline.TimelineClip,Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack)
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._lipSyncBehaviour
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._originalClip
+  - Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._timeline
+  langs:
+  - csharp
+  - vb
+  name: RhubarbTimelineWindow
+  nameWithType: RhubarbTimelineWindow
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RhubarbTimelineWindow
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  summary: Window to setup the Rhubarb lipsync generation.
+  remarks: >-
+    Modified version of: https://github.com/gilescoope/rhubarb-timeline
+
+    Licensed under MIT License.
+  example: []
+  syntax:
+    content: 'public class RhubarbTimelineWindow : EditorWindow'
+    content.vb: Public Class RhubarbTimelineWindow Inherits EditorWindow
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - UnityEditor.EditorWindow
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._timeline
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._timeline
+  id: _timeline
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: _timeline
+  nameWithType: RhubarbTimelineWindow._timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._timeline
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: _timeline
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 22
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public MouthPlayableTrack _timeline
+    return:
+      type: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+    content.vb: Public _timeline As MouthPlayableTrack
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._lipSyncBehaviour
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._lipSyncBehaviour
+  id: _lipSyncBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: _lipSyncBehaviour
+  nameWithType: RhubarbTimelineWindow._lipSyncBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._lipSyncBehaviour
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: _lipSyncBehaviour
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 31
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public MouthLipSyncPlayableBehaviour _lipSyncBehaviour
+    return:
+      type: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+    content.vb: Public _lipSyncBehaviour As MouthLipSyncPlayableBehaviour
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._originalClip
+  commentId: F:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._originalClip
+  id: _originalClip
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: _originalClip
+  nameWithType: RhubarbTimelineWindow._originalClip
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow._originalClip
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: _originalClip
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 32
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public TimelineClip _originalClip
+    return:
+      type: UnityEngine.Timeline.TimelineClip
+    content.vb: Public _originalClip As TimelineClip
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow
+  id: OpenWindow
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: OpenWindow()
+  nameWithType: RhubarbTimelineWindow.OpenWindow()
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OpenWindow
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 34
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: >-
+      [MenuItem("Window/Sequencing/Rhubarb Timeline")]
+
+      public static void OpenWindow()
+    content.vb: >-
+      <MenuItem("Window/Sequencing/Rhubarb Timeline")>
+
+      Public Shared Sub OpenWindow()
+  overload: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow*
+  attributes:
+  - type: UnityEditor.MenuItem
+    ctor: UnityEditor.MenuItem.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Window/Sequencing/Rhubarb Timeline
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow(Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour,UnityEngine.Timeline.TimelineClip,Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack)
+  commentId: M:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow(Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour,UnityEngine.Timeline.TimelineClip,Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack)
+  id: OpenWindow(Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour,UnityEngine.Timeline.TimelineClip,Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack)
+  parent: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow
+  langs:
+  - csharp
+  - vb
+  name: OpenWindow(MouthLipSyncPlayableBehaviour, TimelineClip, MouthPlayableTrack)
+  nameWithType: RhubarbTimelineWindow.OpenWindow(MouthLipSyncPlayableBehaviour, TimelineClip, MouthPlayableTrack)
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow(Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour, UnityEngine.Timeline.TimelineClip, Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OpenWindow
+    path: ../com.gasimo.FaceToons/Editor/Rhubarb/RhubarbTimelineWindow.cs
+    startLine: 40
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Mouth.Timeline.Editor
+  syntax:
+    content: public static void OpenWindow(MouthLipSyncPlayableBehaviour lipSyncBehaviour, TimelineClip originalClip, MouthPlayableTrack timeline)
+    parameters:
+    - id: lipSyncBehaviour
+      type: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+    - id: originalClip
+      type: UnityEngine.Timeline.TimelineClip
+    - id: timeline
+      type: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+    content.vb: Public Shared Sub OpenWindow(lipSyncBehaviour As MouthLipSyncPlayableBehaviour, originalClip As TimelineClip, timeline As MouthPlayableTrack)
+  overload: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow*
+references:
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline.Editor
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline.Editor
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Mouth.Timeline.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: UnityEditor.EditorWindow
+  commentId: T:UnityEditor.EditorWindow
+  parent: UnityEditor
+  isExternal: true
+  name: EditorWindow
+  nameWithType: EditorWindow
+  fullName: UnityEditor.EditorWindow
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEditor
+  commentId: N:UnityEditor
+  isExternal: true
+  name: UnityEditor
+  nameWithType: UnityEditor
+  fullName: UnityEditor
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html
+  name: MouthPlayableTrack
+  nameWithType: MouthPlayableTrack
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+- uid: Gasimo.FaceToons.Mouth.Timeline
+  commentId: N:Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Timeline
+  nameWithType: Gasimo.FaceToons.Mouth.Timeline
+  fullName: Gasimo.FaceToons.Mouth.Timeline
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Timeline
+    name: Timeline
+    href: Gasimo.FaceToons.Mouth.Timeline.html
+- uid: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+  commentId: T:Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+  parent: Gasimo.FaceToons.Mouth.Timeline
+  href: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour.html
+  name: MouthLipSyncPlayableBehaviour
+  nameWithType: MouthLipSyncPlayableBehaviour
+  fullName: Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour
+- uid: UnityEngine.Timeline.TimelineClip
+  commentId: T:UnityEngine.Timeline.TimelineClip
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TimelineClip
+  nameWithType: TimelineClip
+  fullName: UnityEngine.Timeline.TimelineClip
+- uid: UnityEngine.Timeline
+  commentId: N:UnityEngine.Timeline
+  isExternal: true
+  name: UnityEngine.Timeline
+  nameWithType: UnityEngine.Timeline
+  fullName: UnityEngine.Timeline
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+- uid: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow*
+  commentId: Overload:Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow
+  href: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.html#Gasimo_FaceToons_Mouth_Timeline_Editor_RhubarbTimelineWindow_OpenWindow
+  name: OpenWindow
+  nameWithType: RhubarbTimelineWindow.OpenWindow
+  fullName: Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.OpenWindow

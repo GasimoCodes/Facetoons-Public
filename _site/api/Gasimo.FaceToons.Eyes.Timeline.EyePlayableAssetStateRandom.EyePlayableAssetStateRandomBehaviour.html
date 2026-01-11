@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>FaceToons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="FaceToons">
+      
+      
+      
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour.md&amp;value=---%0Auid%3A%20Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+        
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.png" alt="">
+            
+          </a>
+
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          
+
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+                <form class="search" role="search" id="search">
+                  <i class="bi bi-search"></i>
+                  <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+                </form>
+            </div>
+
+          </div>
+
+
+
+        </div>
+      </nav>
+    </header>
+
+
+
+        <main class="container-xxl">
+      <div class="toc-offcanvas border-left border-right">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour">
+
+
+
+  <h1 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour" class="text-break">
+Class EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L20"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Gasimo.html">Gasimo</a>.<a class="xref" href="Gasimo.FaceToons.html">FaceToons</a>.<a class="xref" href="Gasimo.FaceToons.Eyes.html">Eyes</a>.<a class="xref" href="Gasimo.FaceToons.Eyes.Timeline.html">Timeline</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Gasimo.FaceToon.Timeline.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Serializable]
+public class EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour : EyePlayableAssetBase.EyePlayableBehaviourBase, IEyeController</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">PlayableBehaviour</span></div>
+      <div><a class="xref" href="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html">EyePlayableAssetBase</a>.<a class="xref" href="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html">EyePlayableBehaviourBase</a></div>
+      <div><span class="xref">EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Gasimo.FaceToons.Eyes.IEyeController.html">IEyeController</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html#Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetBase_EyePlayableBehaviourBase_binding">EyePlayableAssetBase.EyePlayableBehaviourBase.binding</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_LookAtPositionTemplate" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPositionTemplate">
+  LookAtPositionTemplate
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 LookAtPositionTemplate</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_EyeSet_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_EyeSet" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.EyeSet">
+  EyeSet
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The Eye Set to be used for the Eye. Modify this property to change the eye set.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FT_EyeSet EyeSet { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Gasimo.FaceToons.Eyes.FT_EyeSet.html">FT_EyeSet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_EyeSet_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>When implementing this property, ignore any null fields manually. EyeSet may be null or contain null fields. Those
+denote values which should not be changed. It is recommended to use the  <a class="xref" href="Gasimo.FaceToons.Eyes.FT_EyeSet.html#Gasimo_FaceToons_Eyes_FT_EyeSet_MergeWith_Gasimo_FaceToons_Eyes_FT_EyeSet_">MergeWith(FT_EyeSet)</a> method to merge the new eye set with the current one.&quot;/&gt;</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_LookAtPosition_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_LookAtPosition" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.LookAtPosition">
+  LookAtPosition
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>LookAt position for the eyes in world space.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 LookAtPosition { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_LookAtPosition_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Ignores (0,0,0) values. Those are used to denote that the LookAt position should not be modified.</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_clipName_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_clipName" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.clipName">
+  clipName
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string clipName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeClosedAmount_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeClosedAmount" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeClosedAmount">
+  eyeClosedAmount
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L55"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector2 eyeClosedAmount { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeSet_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_eyeSet" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.eyeSet">
+  eyeSet
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L56"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override FT_EyeSet eyeSet { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Gasimo.FaceToons.Eyes.FT_EyeSet.html">FT_EyeSet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_lookAtPosition_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_lookAtPosition" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.lookAtPosition">
+  lookAtPosition
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector3 lookAtPosition { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ForceUpdate_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ForceUpdate" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ForceUpdate">
+  ForceUpdate()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L103"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Forces the eye to update immediately.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ForceUpdate()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+  <h4 class="section" id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ForceUpdate_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Hook this code to your Material Update code to force the eye to update immediately.</p>
+</div>
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnBehaviourPlay_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnBehaviourPlay_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnBehaviourPlay(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData)">
+  OnBehaviourPlay(Playable, FrameData)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L81"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This function is called when the Playable play state is changed to Playables.PlayState.Playing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnBehaviourPlay(Playable playable, FrameData info)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>playable</code> <span class="xref">Playable</span></dt>
+    <dd><p>The Playable that owns the current PlayableBehaviour.</p>
+</dd>
+    <dt><code>info</code> <span class="xref">FrameData</span></dt>
+    <dd><p>A FrameData structure that contains information about the current frame context.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableCreate_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableCreate_UnityEngine_Playables_Playable_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableCreate(UnityEngine.Playables.Playable)">
+  OnPlayableCreate(Playable)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L86"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This function is called when the Playable that owns the PlayableBehaviour is created.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnPlayableCreate(Playable playable)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>playable</code> <span class="xref">Playable</span></dt>
+    <dd><p>The Playable that owns the current PlayableBehaviour.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableDestroy_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_OnPlayableDestroy_UnityEngine_Playables_Playable_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.OnPlayableDestroy(UnityEngine.Playables.Playable)">
+  OnPlayableDestroy(Playable)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L97"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This function is called when the Playable that owns the PlayableBehaviour is destroyed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void OnPlayableDestroy(Playable playable)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>playable</code> <span class="xref">Playable</span></dt>
+    <dd><p>The Playable that owns the current PlayableBehaviour.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ProcessFrame_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame*"></a>
+
+  <h3 id="Gasimo_FaceToons_Eyes_Timeline_EyePlayableAssetStateRandom_EyePlayableAssetStateRandomBehaviour_ProcessFrame_UnityEngine_Playables_Playable_UnityEngine_Playables_FrameData_System_Object_" data-uid="Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.ProcessFrame(UnityEngine.Playables.Playable,UnityEngine.Playables.FrameData,System.Object)">
+  ProcessFrame(Playable, FrameData, object)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Timeline/EyeTrack/Clips/EyePlayableAssetStateRandom.cs/#L74"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This function is called during the ProcessFrame phase of the PlayableGraph.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void ProcessFrame(Playable playable, FrameData info, object playerData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>playable</code> <span class="xref">Playable</span></dt>
+    <dd><p>The Playable that owns the current PlayableBehaviour.</p>
+</dd>
+    <dt><code>info</code> <span class="xref">FrameData</span></dt>
+    <dd><p>A FrameData structure that contains information about the current frame context.</p>
+</dd>
+    <dt><code>playerData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The user data of the ScriptPlayableOutput that initiated the process pass.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+        </main>
+    
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>&copy; 2025 <a href="https://gasimo.dev/">Gasimo</a> <i>- Made in Czech Republic</i>
+        </span></div>
+      </div>
+    </footer>
+  </body>
+</html>

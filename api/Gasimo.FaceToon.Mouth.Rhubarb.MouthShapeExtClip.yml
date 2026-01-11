@@ -1,0 +1,296 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  id: MouthShapeExtClip
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.templateOverride
+  langs:
+  - csharp
+  - vb
+  name: MouthShapeExtClip
+  nameWithType: MouthShapeExtClip
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthShapeExtClip
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: 'public class MouthShapeExtClip : MouthPlayableClipBase'
+    content.vb: Public Class MouthShapeExtClip Inherits MouthPlayableClipBase
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - UnityEngine.Playables.PlayableAsset
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  inheritedMembers:
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.clipCaps
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject)
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackName
+  - Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackColor
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.templateOverride
+  commentId: F:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.templateOverride
+  id: templateOverride
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  langs:
+  - csharp
+  - vb
+  name: templateOverride
+  nameWithType: MouthShapeExtClip.templateOverride
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.templateOverride
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: templateOverride
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public MouthShapExtendedePlayableBehaviour templateOverride
+    return:
+      type: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+    content.vb: Public templateOverride As MouthShapExtendedePlayableBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+  commentId: P:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+  id: template
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip
+  langs:
+  - csharp
+  - vb
+  name: template
+  nameWithType: MouthShapeExtClip.template
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: template
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/RhubarbPlayable/MouthShapeExtClip.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Timeline
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  example: []
+  syntax:
+    content: public override MouthPlayableBehaviourBase template { get; }
+    parameters: []
+    return:
+      type: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+    content.vb: Public Overrides ReadOnly Property template As MouthPlayableBehaviourBase
+  overridden: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.template
+  overload: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template*
+references:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToon.Mouth.Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: UnityEngine.Playables.PlayableAsset
+  commentId: T:UnityEngine.Playables.PlayableAsset
+  parent: UnityEngine.Playables
+  isExternal: true
+  name: PlayableAsset
+  nameWithType: PlayableAsset
+  fullName: UnityEngine.Playables.PlayableAsset
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html
+  name: MouthPlayableClipBase
+  nameWithType: MouthPlayableClipBase
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.clipCaps
+  commentId: P:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.clipCaps
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_clipCaps
+  name: clipCaps
+  nameWithType: MouthPlayableClipBase.clipCaps
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.clipCaps
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject)
+  commentId: M:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject)
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  isExternal: true
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_CreatePlayable_UnityEngine_Playables_PlayableGraph_UnityEngine_GameObject_
+  name: CreatePlayable(PlayableGraph, GameObject)
+  nameWithType: MouthPlayableClipBase.CreatePlayable(PlayableGraph, GameObject)
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph, UnityEngine.GameObject)
+  spec.csharp:
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject)
+    name: CreatePlayable
+    href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_CreatePlayable_UnityEngine_Playables_PlayableGraph_UnityEngine_GameObject_
+  - name: (
+  - uid: UnityEngine.Playables.PlayableGraph
+    name: PlayableGraph
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.CreatePlayable(UnityEngine.Playables.PlayableGraph,UnityEngine.GameObject)
+    name: CreatePlayable
+    href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_CreatePlayable_UnityEngine_Playables_PlayableGraph_UnityEngine_GameObject_
+  - name: (
+  - uid: UnityEngine.Playables.PlayableGraph
+    name: PlayableGraph
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.GameObject
+    name: GameObject
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackName
+  commentId: P:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackName
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_TrackName
+  name: TrackName
+  nameWithType: MouthPlayableClipBase.TrackName
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackName
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackColor
+  commentId: P:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackColor
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_TrackColor
+  name: TrackColor
+  nameWithType: MouthPlayableClipBase.TrackColor
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.TrackColor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: UnityEngine.Playables
+  commentId: N:UnityEngine.Playables
+  isExternal: true
+  name: UnityEngine.Playables
+  nameWithType: UnityEngine.Playables
+  fullName: UnityEngine.Playables
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Playables
+    name: Playables
+    isExternal: true
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour.html
+  name: MouthShapExtendedePlayableBehaviour
+  nameWithType: MouthShapExtendedePlayableBehaviour
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.template
+  commentId: P:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.template
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthPlayableClipBase_template
+  name: template
+  nameWithType: MouthPlayableClipBase.template
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.template
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template*
+  commentId: Overload:Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.html#Gasimo_FaceToon_Mouth_Rhubarb_MouthShapeExtClip_template
+  name: template
+  nameWithType: MouthShapeExtClip.template
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.template
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase.html
+  name: MouthPlayableBehaviourBase
+  nameWithType: MouthPlayableBehaviourBase
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase

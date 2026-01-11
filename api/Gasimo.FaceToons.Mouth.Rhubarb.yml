@@ -1,0 +1,83 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToons.Mouth.Rhubarb
+  id: Gasimo.FaceToons.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: Gasimo.FaceToons.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToons.Mouth.Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb
+  type: Namespace
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+references:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe.html
+  name: RhubarbKeyframe
+  nameWithType: RhubarbKeyframe
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+  href: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html
+  name: Rhubarb
+  nameWithType: Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData.html
+  name: RhubarbData
+  nameWithType: RhubarbData
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData
+- uid: Gasimo.FaceToons.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToons.Mouth.Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html

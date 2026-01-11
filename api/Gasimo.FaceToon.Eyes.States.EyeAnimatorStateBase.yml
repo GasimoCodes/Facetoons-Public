@@ -1,0 +1,290 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  commentId: T:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  id: EyeAnimatorStateBase
+  parent: Gasimo.FaceToon.Eyes.States
+  children:
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController,UnityEngine.Vector3)
+  langs:
+  - csharp
+  - vb
+  name: EyeAnimatorStateBase
+  nameWithType: EyeAnimatorStateBase
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeAnimatorStateBase
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes.States
+  summary: >-
+    Drives the eye animator state machine. Implement this to create new Eye Animator States to be used by either the timeline or 
+
+    other eye state machine players.
+  example: []
+  syntax:
+    content: >-
+      [Serializable]
+
+      public abstract class EyeAnimatorStateBase : ScriptableObject
+    content.vb: >-
+      <Serializable>
+
+      Public MustInherit Class EyeAnimatorStateBase Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  derivedClasses:
+  - Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)
+  commentId: M:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)
+  id: OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)
+  parent: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  langs:
+  - csharp
+  - vb
+  name: OnStateEnter(IEyeController)
+  nameWithType: EyeAnimatorStateBase.OnStateEnter(IEyeController)
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter(Gasimo.FaceToon.Eyes.IEyeController)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnStateEnter
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+    startLine: 16
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes.States
+  summary: When the state is entered.
+  example: []
+  syntax:
+    content: public virtual void OnStateEnter(IEyeController eyeAnimator)
+    parameters:
+    - id: eyeAnimator
+      type: Gasimo.FaceToon.Eyes.IEyeController
+      description: ''
+    content.vb: Public Overridable Sub OnStateEnter(eyeAnimator As IEyeController)
+  overload: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter*
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController,UnityEngine.Vector3)
+  commentId: M:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController,UnityEngine.Vector3)
+  id: OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController,UnityEngine.Vector3)
+  parent: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  langs:
+  - csharp
+  - vb
+  name: OnStateUpdate(IEyeController, Vector3)
+  nameWithType: EyeAnimatorStateBase.OnStateUpdate(IEyeController, Vector3)
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate(Gasimo.FaceToon.Eyes.IEyeController, UnityEngine.Vector3)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnStateUpdate
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+    startLine: 25
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes.States
+  summary: When the state is updated.
+  example: []
+  syntax:
+    content: public virtual void OnStateUpdate(IEyeController eyeAnimator, Vector3 lookAtPosition)
+    parameters:
+    - id: eyeAnimator
+      type: Gasimo.FaceToon.Eyes.IEyeController
+      description: ''
+    - id: lookAtPosition
+      type: UnityEngine.Vector3
+      description: Desired LookAt position
+    content.vb: Public Overridable Sub OnStateUpdate(eyeAnimator As IEyeController, lookAtPosition As Vector3)
+  overload: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate*
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)
+  commentId: M:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)
+  id: OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)
+  parent: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase
+  langs:
+  - csharp
+  - vb
+  name: OnStateExit(IEyeController)
+  nameWithType: EyeAnimatorStateBase.OnStateExit(IEyeController)
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit(Gasimo.FaceToon.Eyes.IEyeController)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnStateExit
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/States/EyeAnimatorStateBase.cs
+    startLine: 33
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToon.Eyes.States
+  summary: When the state is exited.
+  example: []
+  syntax:
+    content: public virtual void OnStateExit(IEyeController eyeAnimator)
+    parameters:
+    - id: eyeAnimator
+      type: Gasimo.FaceToon.Eyes.IEyeController
+      description: ''
+    content.vb: Public Overridable Sub OnStateExit(eyeAnimator As IEyeController)
+  overload: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit*
+references:
+- uid: Gasimo.FaceToon.Eyes.States
+  commentId: N:Gasimo.FaceToon.Eyes.States
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes.States
+  nameWithType: Gasimo.FaceToon.Eyes.States
+  fullName: Gasimo.FaceToon.Eyes.States
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.States
+    name: States
+    href: Gasimo.FaceToon.Eyes.States.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes.States
+    name: States
+    href: Gasimo.FaceToon.Eyes.States.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter*
+  commentId: Overload:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter
+  href: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateEnter_Gasimo_FaceToon_Eyes_IEyeController_
+  name: OnStateEnter
+  nameWithType: EyeAnimatorStateBase.OnStateEnter
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateEnter
+- uid: Gasimo.FaceToon.Eyes.IEyeController
+  commentId: T:Gasimo.FaceToon.Eyes.IEyeController
+  parent: Gasimo.FaceToon.Eyes
+  href: Gasimo.FaceToon.Eyes.IEyeController.html
+  name: IEyeController
+  nameWithType: IEyeController
+  fullName: Gasimo.FaceToon.Eyes.IEyeController
+- uid: Gasimo.FaceToon.Eyes
+  commentId: N:Gasimo.FaceToon.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Eyes
+  nameWithType: Gasimo.FaceToon.Eyes
+  fullName: Gasimo.FaceToon.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Eyes
+    name: Eyes
+    href: Gasimo.FaceToon.Eyes.html
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate*
+  commentId: Overload:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate
+  href: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateUpdate_Gasimo_FaceToon_Eyes_IEyeController_UnityEngine_Vector3_
+  name: OnStateUpdate
+  nameWithType: EyeAnimatorStateBase.OnStateUpdate
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateUpdate
+- uid: UnityEngine.Vector3
+  commentId: T:UnityEngine.Vector3
+  parent: UnityEngine
+  isExternal: true
+  name: Vector3
+  nameWithType: Vector3
+  fullName: UnityEngine.Vector3
+- uid: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit*
+  commentId: Overload:Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit
+  href: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html#Gasimo_FaceToon_Eyes_States_EyeAnimatorStateBase_OnStateExit_Gasimo_FaceToon_Eyes_IEyeController_
+  name: OnStateExit
+  nameWithType: EyeAnimatorStateBase.OnStateExit
+  fullName: Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.OnStateExit

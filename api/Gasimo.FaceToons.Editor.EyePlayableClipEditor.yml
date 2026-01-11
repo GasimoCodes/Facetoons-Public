@@ -1,0 +1,369 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  commentId: T:Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  id: EyePlayableClipEditor
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  - Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  - Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  langs:
+  - csharp
+  - vb
+  name: EyePlayableClipEditor
+  nameWithType: EyePlayableClipEditor
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyePlayableClipEditor
+    path: ../com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+    startLine: 16
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: Custom Editor for the Timeline clip. Takes care of replacing the clip name and assigning duration property.
+  example: []
+  syntax:
+    content: >-
+      [CustomTimelineEditor(typeof(EyePlayableAssetBase))]
+
+      public class EyePlayableClipEditor : ClipEditor
+    content.vb: >-
+      <CustomTimelineEditor(GetType(EyePlayableAssetBase))>
+
+      Public Class EyePlayableClipEditor Inherits ClipEditor
+  inheritance:
+  - System.Object
+  - UnityEditor.Timeline.ClipEditor
+  attributes:
+  - type: UnityEditor.Timeline.CustomTimelineEditorAttribute
+    ctor: UnityEditor.Timeline.CustomTimelineEditorAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  commentId: M:Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  id: GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  parent: Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  langs:
+  - csharp
+  - vb
+  name: GetClipOptions(TimelineClip)
+  nameWithType: EyePlayableClipEditor.GetClipOptions(TimelineClip)
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetClipOptions
+    path: ../com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override ClipDrawOptions GetClipOptions(TimelineClip clip)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    return:
+      type: UnityEditor.Timeline.ClipDrawOptions
+    content.vb: Public Overrides Function GetClipOptions(clip As TimelineClip) As ClipDrawOptions
+  overridden: UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  overload: Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions*
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  commentId: M:Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  id: DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  parent: Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  langs:
+  - csharp
+  - vb
+  name: DrawBackground(TimelineClip, ClipBackgroundRegion)
+  nameWithType: EyePlayableClipEditor.DrawBackground(TimelineClip, ClipBackgroundRegion)
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip, UnityEditor.Timeline.ClipBackgroundRegion)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: DrawBackground
+    path: ../com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void DrawBackground(TimelineClip clip, ClipBackgroundRegion region)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    - id: region
+      type: UnityEditor.Timeline.ClipBackgroundRegion
+    content.vb: Public Overrides Sub DrawBackground(clip As TimelineClip, region As ClipBackgroundRegion)
+  overridden: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  overload: Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground*
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  commentId: M:Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  id: OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  parent: Gasimo.FaceToons.Editor.EyePlayableClipEditor
+  langs:
+  - csharp
+  - vb
+  name: OnClipChanged(TimelineClip)
+  nameWithType: EyePlayableClipEditor.OnClipChanged(TimelineClip)
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnClipChanged
+    path: ../com.gasimo.FaceToons/Editor/Timeline/EyePlayableClipEditor.cs
+    startLine: 41
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void OnClipChanged(TimelineClip clip)
+    parameters:
+    - id: clip
+      type: UnityEngine.Timeline.TimelineClip
+    content.vb: Public Overrides Sub OnClipChanged(clip As TimelineClip)
+  overridden: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  overload: Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged*
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEditor.Timeline.ClipEditor
+  commentId: T:UnityEditor.Timeline.ClipEditor
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: ClipEditor
+  nameWithType: ClipEditor
+  fullName: UnityEditor.Timeline.ClipEditor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEditor.Timeline
+  commentId: N:UnityEditor.Timeline
+  isExternal: true
+  name: UnityEditor.Timeline
+  nameWithType: UnityEditor.Timeline
+  fullName: UnityEditor.Timeline
+  spec.csharp:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+- uid: UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  commentId: M:UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: GetClipOptions(TimelineClip)
+  nameWithType: ClipEditor.GetClipOptions(TimelineClip)
+  fullName: UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+    name: GetClipOptions
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.GetClipOptions(UnityEngine.Timeline.TimelineClip)
+    name: GetClipOptions
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions*
+  commentId: Overload:Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions
+  href: Gasimo.FaceToons.Editor.EyePlayableClipEditor.html#Gasimo_FaceToons_Editor_EyePlayableClipEditor_GetClipOptions_UnityEngine_Timeline_TimelineClip_
+  name: GetClipOptions
+  nameWithType: EyePlayableClipEditor.GetClipOptions
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.GetClipOptions
+- uid: UnityEngine.Timeline.TimelineClip
+  commentId: T:UnityEngine.Timeline.TimelineClip
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TimelineClip
+  nameWithType: TimelineClip
+  fullName: UnityEngine.Timeline.TimelineClip
+- uid: UnityEditor.Timeline.ClipDrawOptions
+  commentId: T:UnityEditor.Timeline.ClipDrawOptions
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: ClipDrawOptions
+  nameWithType: ClipDrawOptions
+  fullName: UnityEditor.Timeline.ClipDrawOptions
+- uid: UnityEngine.Timeline
+  commentId: N:UnityEngine.Timeline
+  isExternal: true
+  name: UnityEngine.Timeline
+  nameWithType: UnityEngine.Timeline
+  fullName: UnityEngine.Timeline
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+- uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  commentId: M:UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: DrawBackground(TimelineClip, ClipBackgroundRegion)
+  nameWithType: ClipEditor.DrawBackground(TimelineClip, ClipBackgroundRegion)
+  fullName: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip, UnityEditor.Timeline.ClipBackgroundRegion)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+    name: DrawBackground
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEditor.Timeline.ClipBackgroundRegion
+    name: ClipBackgroundRegion
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.DrawBackground(UnityEngine.Timeline.TimelineClip,UnityEditor.Timeline.ClipBackgroundRegion)
+    name: DrawBackground
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEditor.Timeline.ClipBackgroundRegion
+    name: ClipBackgroundRegion
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground*
+  commentId: Overload:Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground
+  href: Gasimo.FaceToons.Editor.EyePlayableClipEditor.html#Gasimo_FaceToons_Editor_EyePlayableClipEditor_DrawBackground_UnityEngine_Timeline_TimelineClip_UnityEditor_Timeline_ClipBackgroundRegion_
+  name: DrawBackground
+  nameWithType: EyePlayableClipEditor.DrawBackground
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.DrawBackground
+- uid: UnityEditor.Timeline.ClipBackgroundRegion
+  commentId: T:UnityEditor.Timeline.ClipBackgroundRegion
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: ClipBackgroundRegion
+  nameWithType: ClipBackgroundRegion
+  fullName: UnityEditor.Timeline.ClipBackgroundRegion
+- uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  commentId: M:UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  parent: UnityEditor.Timeline.ClipEditor
+  isExternal: true
+  name: OnClipChanged(TimelineClip)
+  nameWithType: ClipEditor.OnClipChanged(TimelineClip)
+  fullName: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+    name: OnClipChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.ClipEditor.OnClipChanged(UnityEngine.Timeline.TimelineClip)
+    name: OnClipChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TimelineClip
+    name: TimelineClip
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged*
+  commentId: Overload:Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged
+  href: Gasimo.FaceToons.Editor.EyePlayableClipEditor.html#Gasimo_FaceToons_Editor_EyePlayableClipEditor_OnClipChanged_UnityEngine_Timeline_TimelineClip_
+  name: OnClipChanged
+  nameWithType: EyePlayableClipEditor.OnClipChanged
+  fullName: Gasimo.FaceToons.Editor.EyePlayableClipEditor.OnClipChanged

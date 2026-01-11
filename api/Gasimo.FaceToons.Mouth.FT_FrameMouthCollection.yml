@@ -1,0 +1,301 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.FT_FrameMouthCollection
+  commentId: T:Gasimo.FaceToons.Mouth.FT_FrameMouthCollection
+  id: FT_FrameMouthCollection
+  parent: Gasimo.FaceToons.Mouth
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: FT_FrameMouthCollection
+  nameWithType: FT_FrameMouthCollection
+  fullName: Gasimo.FaceToons.Mouth.FT_FrameMouthCollection
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthCollection.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_FrameMouthCollection
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthCollection.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Collection of mouth frames.
+  example: []
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "Mouth Frame", menuName = "Gasimo/Face Toons/Collections/Mouth Collection")]
+
+      public class FT_FrameMouthCollection : FT_FrameCollectionBase<FT_FrameMouth>
+    content.vb: >-
+      <CreateAssetMenu(fileName:="Mouth Frame", menuName:="Gasimo/Face Toons/Collections/Mouth Collection")>
+
+      Public Class FT_FrameMouthCollection Inherits FT_FrameCollectionBase(Of FT_FrameMouth)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - Gasimo.FaceToons.FT_FrameCollectionBase
+  - Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}
+  inheritedMembers:
+  - Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.frames
+  - Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.Item(System.Int32)
+  - Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  - Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: Mouth Frame
+    - name: menuName
+      type: System.String
+      value: Gasimo/Face Toons/Collections/Mouth Collection
+references:
+- uid: Gasimo.FaceToons.Mouth
+  commentId: N:Gasimo.FaceToons.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth
+  nameWithType: Gasimo.FaceToons.Mouth
+  fullName: Gasimo.FaceToons.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase
+  parent: Gasimo.FaceToons
+  href: Gasimo.FaceToons.FT_FrameCollectionBase.html
+  name: FT_FrameCollectionBase
+  nameWithType: FT_FrameCollectionBase
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}
+  parent: Gasimo.FaceToons
+  definition: Gasimo.FaceToons.FT_FrameCollectionBase`1
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  name: FT_FrameCollectionBase<FT_FrameMouth>
+  nameWithType: FT_FrameCollectionBase<FT_FrameMouth>
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.FT_FrameMouth>
+  nameWithType.vb: FT_FrameCollectionBase(Of FT_FrameMouth)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.FT_FrameMouth)
+  name.vb: FT_FrameCollectionBase(Of FT_FrameMouth)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - uid: Gasimo.FaceToons.FT_FrameMouth
+    name: FT_FrameMouth
+    href: Gasimo.FaceToons.FT_FrameMouth.html
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Gasimo.FaceToons.FT_FrameMouth
+    name: FT_FrameMouth
+    href: Gasimo.FaceToons.FT_FrameMouth.html
+  - name: )
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.frames
+  commentId: F:Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.frames
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}
+  definition: Gasimo.FaceToons.FT_FrameCollectionBase`1.frames
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html#Gasimo_FaceToons_FT_FrameCollectionBase_1_frames
+  name: frames
+  nameWithType: FT_FrameCollectionBase<FT_FrameMouth>.frames
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.FT_FrameMouth>.frames
+  nameWithType.vb: FT_FrameCollectionBase(Of FT_FrameMouth).frames
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.FT_FrameMouth).frames
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.Item(System.Int32)
+  commentId: P:Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.Item(System.Int32)
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}
+  definition: Gasimo.FaceToons.FT_FrameCollectionBase`1.Item(System.Int32)
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: this[int]
+  nameWithType: FT_FrameCollectionBase<FT_FrameMouth>.this[int]
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.FT_FrameMouth>.this[int]
+  nameWithType.vb: FT_FrameCollectionBase(Of FT_FrameMouth).this[](Integer)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.FT_FrameMouth).this[](Integer)
+  name.vb: this[](Integer)
+  spec.csharp:
+  - name: this
+  - name: '['
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ']'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.FT_FrameMouth}.Item(System.Int32)
+    name: this[]
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html#Gasimo_FaceToons_FT_FrameCollectionBase_1_Item_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  commentId: F:Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase
+  href: Gasimo.FaceToons.FT_FrameCollectionBase.html#Gasimo_FaceToons_FT_FrameCollectionBase_bakedArray
+  name: bakedArray
+  nameWithType: FT_FrameCollectionBase.bakedArray
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase.bakedArray
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  commentId: P:Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+  parent: Gasimo.FaceToons.FT_FrameCollectionBase
+  href: Gasimo.FaceToons.FT_FrameCollectionBase.html#Gasimo_FaceToons_FT_FrameCollectionBase_TextureArray
+  name: TextureArray
+  nameWithType: FT_FrameCollectionBase.TextureArray
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase.TextureArray
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase`1
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  name: FT_FrameCollectionBase<T>
+  nameWithType: FT_FrameCollectionBase<T>
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<T>
+  nameWithType.vb: FT_FrameCollectionBase(Of T)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of T)
+  name.vb: FT_FrameCollectionBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase`1.frames
+  commentId: F:Gasimo.FaceToons.FT_FrameCollectionBase`1.frames
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html#Gasimo_FaceToons_FT_FrameCollectionBase_1_frames
+  name: frames
+  nameWithType: FT_FrameCollectionBase<T>.frames
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<T>.frames
+  nameWithType.vb: FT_FrameCollectionBase(Of T).frames
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of T).frames
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase`1.Item(System.Int32)
+  commentId: P:Gasimo.FaceToons.FT_FrameCollectionBase`1.Item(System.Int32)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: this[int]
+  nameWithType: FT_FrameCollectionBase<T>.this[int]
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<T>.this[int]
+  nameWithType.vb: FT_FrameCollectionBase(Of T).this[](Integer)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of T).this[](Integer)
+  name.vb: this[](Integer)
+  spec.csharp:
+  - name: this
+  - name: '['
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ']'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1.Item(System.Int32)
+    name: this[]
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html#Gasimo_FaceToons_FT_FrameCollectionBase_1_Item_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )

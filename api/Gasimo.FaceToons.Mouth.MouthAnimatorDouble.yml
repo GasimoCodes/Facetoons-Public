@@ -1,0 +1,815 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  id: MouthAnimatorDouble
+  parent: Gasimo.FaceToons.Mouth
+  children:
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.Camera
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.MouthRenderer
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(System.Int32)
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.frontMouthMaxAngle
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxAngle
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxYContribution
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.spriteIndex
+  - Gasimo.FaceToons.Mouth.MouthAnimatorDouble.sprites
+  langs:
+  - csharp
+  - vb
+  name: MouthAnimatorDouble
+  nameWithType: MouthAnimatorDouble
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthAnimatorDouble
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.
+  example: []
+  syntax:
+    content: >-
+      [ExecuteInEditMode]
+
+      public class MouthAnimatorDouble : MouthAnimatorBase<FT_FrameMouthMA>
+    content.vb: >-
+      <ExecuteInEditMode>
+
+      Public Class MouthAnimatorDouble Inherits MouthAnimatorBase(Of FT_FrameMouthMA)
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  - Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  - Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  inheritedMembers:
+  - Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  - Gasimo.FaceToons.Mouth.MouthAnimatorBase.currentIndex
+  attributes:
+  - type: UnityEngine.ExecuteInEditMode
+    ctor: UnityEngine.ExecuteInEditMode.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.Camera
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.Camera
+  id: Camera
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: Camera
+  nameWithType: MouthAnimatorDouble.Camera
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.Camera
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Camera
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 16
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: >-
+      [Header("References")]
+
+      public Camera Camera
+    return:
+      type: UnityEngine.Camera
+    content.vb: >-
+      <Header("References")>
+
+      Public Camera As Camera
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: References
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.MouthRenderer
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.MouthRenderer
+  id: MouthRenderer
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: MouthRenderer
+  nameWithType: MouthAnimatorDouble.MouthRenderer
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.MouthRenderer
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: MouthRenderer
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 17
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: public Transform MouthRenderer
+    return:
+      type: UnityEngine.Transform
+    content.vb: Public MouthRenderer As Transform
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.spriteIndex
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.spriteIndex
+  id: spriteIndex
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: spriteIndex
+  nameWithType: MouthAnimatorDouble.spriteIndex
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.spriteIndex
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: spriteIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 21
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: >-
+      [Header("Sprite Settings")]
+
+      [Range(0, 32)]
+
+      public int spriteIndex
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Header("Sprite Settings")>
+
+      <Range(0, 32)>
+
+      Public spriteIndex As Integer
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Sprite Settings
+  - type: UnityEngine.RangeAttribute
+    ctor: UnityEngine.RangeAttribute.#ctor(System.Single,System.Single)
+    arguments:
+    - type: System.Single
+      value: 0
+    - type: System.Single
+      value: 32
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.sprites
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.sprites
+  id: sprites
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: sprites
+  nameWithType: MouthAnimatorDouble.sprites
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.sprites
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: sprites
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 22
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: public FT_FrameMouthMACollection sprites
+    return:
+      type: Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection
+    content.vb: Public sprites As FT_FrameMouthMACollection
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxAngle
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxAngle
+  id: maxAngle
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: maxAngle
+  nameWithType: MouthAnimatorDouble.maxAngle
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxAngle
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: maxAngle
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 25
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: >-
+      [Header("Angle Settings")]
+
+      public int maxAngle
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Header("Angle Settings")>
+
+      Public maxAngle As Integer
+  attributes:
+  - type: UnityEngine.HeaderAttribute
+    ctor: UnityEngine.HeaderAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Angle Settings
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxYContribution
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxYContribution
+  id: maxYContribution
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: maxYContribution
+  nameWithType: MouthAnimatorDouble.maxYContribution
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxYContribution
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: maxYContribution
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 26
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: public float maxYContribution
+    return:
+      type: System.Single
+    content.vb: Public maxYContribution As Single
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.frontMouthMaxAngle
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.frontMouthMaxAngle
+  id: frontMouthMaxAngle
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: frontMouthMaxAngle
+  nameWithType: MouthAnimatorDouble.frontMouthMaxAngle
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.frontMouthMaxAngle
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: frontMouthMaxAngle
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  syntax:
+    content: public float frontMouthMaxAngle
+    return:
+      type: System.Single
+    content.vb: Public frontMouthMaxAngle As Single
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(System.Int32)
+  id: SetSpriteIndex(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: SetSpriteIndex(int)
+  nameWithType: MouthAnimatorDouble.SetSpriteIndex(int)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(int)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetSpriteIndex
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 138
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Sets the frame index to be displayed for this mouth animator
+  example: []
+  syntax:
+    content: public override void SetSpriteIndex(int index)
+    parameters:
+    - id: index
+      type: System.Int32
+      description: ''
+    content.vb: Public Overrides Sub SetSpriteIndex(index As Integer)
+  overridden: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  overload: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex*
+  nameWithType.vb: MouthAnimatorDouble.SetSpriteIndex(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(Integer)
+  name.vb: SetSpriteIndex(Integer)
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  id: SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorDouble
+  langs:
+  - csharp
+  - vb
+  name: SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA>)
+  nameWithType: MouthAnimatorDouble.SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA>)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: SetMouthCollection
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs
+    startLine: 143
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Sets mouth collection for this mouth animator.
+  example: []
+  syntax:
+    content: public override void SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA> collection)
+    parameters:
+    - id: collection
+      type: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+      description: ''
+    content.vb: Public Overrides Sub SetMouthCollection(collection As FT_FrameCollectionBase(Of FT_FrameMouthMA))
+  overridden: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  overload: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection*
+  nameWithType.vb: MouthAnimatorDouble.SetMouthCollection(FT_FrameCollectionBase(Of FT_FrameMouthMA))
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA))
+  name.vb: SetMouthCollection(FT_FrameCollectionBase(Of FT_FrameMouthMA))
+references:
+- uid: Gasimo.FaceToons.Mouth
+  commentId: N:Gasimo.FaceToons.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth
+  nameWithType: Gasimo.FaceToons.Mouth
+  fullName: Gasimo.FaceToons.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  parent: Gasimo.FaceToons.Mouth
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html
+  name: MouthAnimatorBase
+  nameWithType: MouthAnimatorBase
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  parent: Gasimo.FaceToons.Mouth
+  definition: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  name: MouthAnimatorBase<FT_FrameMouthMA>
+  nameWithType: MouthAnimatorBase<FT_FrameMouthMA>
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>
+  nameWithType.vb: MouthAnimatorBase(Of FT_FrameMouthMA)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA)
+  name.vb: MouthAnimatorBase(Of FT_FrameMouthMA)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  - name: <
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  definition: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  name: SetMouthCollection(FT_FrameCollectionBase)
+  nameWithType: MouthAnimatorBase<FT_FrameMouthMA>.SetMouthCollection(FT_FrameCollectionBase)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  nameWithType.vb: MouthAnimatorBase(Of FT_FrameMouthMA).SetMouthCollection(FT_FrameCollectionBase)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA).SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase.html
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase.html
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase.currentIndex
+  commentId: F:Gasimo.FaceToons.Mouth.MouthAnimatorBase.currentIndex
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_currentIndex
+  name: currentIndex
+  nameWithType: MouthAnimatorBase.currentIndex
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase.currentIndex
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+  commentId: T:Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  name: MouthAnimatorBase<T>
+  nameWithType: MouthAnimatorBase<T>
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<T>
+  nameWithType.vb: MouthAnimatorBase(Of T)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of T)
+  name.vb: MouthAnimatorBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1
+    name: MouthAnimatorBase
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  name: SetMouthCollection(FT_FrameCollectionBase)
+  nameWithType: MouthAnimatorBase<T>.SetMouthCollection(FT_FrameCollectionBase)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<T>.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  nameWithType.vb: MouthAnimatorBase(Of T).SetMouthCollection(FT_FrameCollectionBase)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of T).SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase.html
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase)
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase.html
+  - name: )
+- uid: UnityEngine.Camera
+  commentId: T:UnityEngine.Camera
+  parent: UnityEngine
+  isExternal: true
+  name: Camera
+  nameWithType: Camera
+  fullName: UnityEngine.Camera
+- uid: UnityEngine.Transform
+  commentId: T:UnityEngine.Transform
+  parent: UnityEngine
+  isExternal: true
+  name: Transform
+  nameWithType: Transform
+  fullName: UnityEngine.Transform
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection
+  commentId: T:Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection
+  parent: Gasimo.FaceToons.Mouth
+  href: Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection.html
+  name: FT_FrameMouthMACollection
+  nameWithType: FT_FrameMouthMACollection
+  fullName: Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorBase
+  isExternal: true
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_SetSpriteIndex_System_Int32_
+  name: SetSpriteIndex(int)
+  nameWithType: MouthAnimatorBase.SetSpriteIndex(int)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(int)
+  nameWithType.vb: MouthAnimatorBase.SetSpriteIndex(Integer)
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(Integer)
+  name.vb: SetSpriteIndex(Integer)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+    name: SetSpriteIndex
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_SetSpriteIndex_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase.SetSpriteIndex(System.Int32)
+    name: SetSpriteIndex
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_SetSpriteIndex_System_Int32_
+  - name: (
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex*
+  commentId: Overload:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.html#Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetSpriteIndex_System_Int32_
+  name: SetSpriteIndex
+  nameWithType: MouthAnimatorDouble.SetSpriteIndex
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+  parent: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  definition: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{`0})
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  name: SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA>)
+  nameWithType: MouthAnimatorBase<FT_FrameMouthMA>.SetMouthCollection(FT_FrameCollectionBase<FT_FrameMouthMA>)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>)
+  nameWithType.vb: MouthAnimatorBase(Of FT_FrameMouthMA).SetMouthCollection(FT_FrameCollectionBase(Of FT_FrameMouthMA))
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA).SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA))
+  name.vb: SetMouthCollection(FT_FrameCollectionBase(Of FT_FrameMouthMA))
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: )
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection*
+  commentId: Overload:Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.html#Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_Gasimo_FaceToons_Mouth_FT_FrameMouthMA__
+  name: SetMouthCollection
+  nameWithType: MouthAnimatorDouble.SetMouthCollection
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA}
+  parent: Gasimo.FaceToons
+  definition: Gasimo.FaceToons.FT_FrameCollectionBase`1
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  name: FT_FrameCollectionBase<FT_FrameMouthMA>
+  nameWithType: FT_FrameCollectionBase<FT_FrameMouthMA>
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<Gasimo.FaceToons.Mouth.FT_FrameMouthMA>
+  nameWithType.vb: FT_FrameCollectionBase(Of FT_FrameMouthMA)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of Gasimo.FaceToons.Mouth.FT_FrameMouthMA)
+  name.vb: FT_FrameCollectionBase(Of FT_FrameMouthMA)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+    name: FT_FrameMouthMA
+    href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{`0})
+  commentId: M:Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{`0})
+  href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  name: SetMouthCollection(FT_FrameCollectionBase<T>)
+  nameWithType: MouthAnimatorBase<T>.SetMouthCollection(FT_FrameCollectionBase<T>)
+  fullName: Gasimo.FaceToons.Mouth.MouthAnimatorBase<T>.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase<T>)
+  nameWithType.vb: MouthAnimatorBase(Of T).SetMouthCollection(FT_FrameCollectionBase(Of T))
+  fullName.vb: Gasimo.FaceToons.Mouth.MouthAnimatorBase(Of T).SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase(Of T))
+  name.vb: SetMouthCollection(FT_FrameCollectionBase(Of T))
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{`0})
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.Mouth.MouthAnimatorBase`1.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{`0})
+    name: SetMouthCollection
+    href: Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase__0__
+  - name: (
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+  commentId: T:Gasimo.FaceToons.FT_FrameCollectionBase`1
+  href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  name: FT_FrameCollectionBase<T>
+  nameWithType: FT_FrameCollectionBase<T>
+  fullName: Gasimo.FaceToons.FT_FrameCollectionBase<T>
+  nameWithType.vb: FT_FrameCollectionBase(Of T)
+  fullName.vb: Gasimo.FaceToons.FT_FrameCollectionBase(Of T)
+  name.vb: FT_FrameCollectionBase(Of T)
+  spec.csharp:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameCollectionBase`1
+    name: FT_FrameCollectionBase
+    href: Gasimo.FaceToons.FT_FrameCollectionBase-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html

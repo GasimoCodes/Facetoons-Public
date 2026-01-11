@@ -1,0 +1,225 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  commentId: T:Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  id: FT_EyeSet.FT_EyeSetAsset
+  parent: Gasimo.FaceToons.Eyes
+  children:
+  - Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.EyeSet
+  - Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)~Gasimo.FaceToons.Eyes.FT_EyeSet
+  langs:
+  - csharp
+  - vb
+  name: FT_EyeSet.FT_EyeSetAsset
+  nameWithType: FT_EyeSet.FT_EyeSetAsset
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_EyeSetAsset
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 55
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  summary: Use this set to create an asset for a single set of eyes. Common use is for defining different eye sets for different moods or situations.
+  example: []
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "Eye Set", menuName = "Gasimo/Face Toons/Sets/Eye Set")]
+
+      public class FT_EyeSet.FT_EyeSetAsset : ScriptableObject
+    content.vb: >-
+      <CreateAssetMenu(fileName:="Eye Set", menuName:="Gasimo/Face Toons/Sets/Eye Set")>
+
+      Public Class FT_EyeSet.FT_EyeSetAsset Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: Eye Set
+    - name: menuName
+      type: System.String
+      value: Gasimo/Face Toons/Sets/Eye Set
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.EyeSet
+  commentId: F:Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.EyeSet
+  id: EyeSet
+  parent: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  langs:
+  - csharp
+  - vb
+  name: EyeSet
+  nameWithType: FT_EyeSet.FT_EyeSetAsset.EyeSet
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.EyeSet
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeSet
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 58
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public FT_EyeSet EyeSet
+    return:
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet
+    content.vb: Public EyeSet As FT_EyeSet
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)~Gasimo.FaceToons.Eyes.FT_EyeSet
+  commentId: M:Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)~Gasimo.FaceToons.Eyes.FT_EyeSet
+  id: op_Implicit(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)~Gasimo.FaceToons.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  langs:
+  - csharp
+  - vb
+  name: implicit operator FT_EyeSet(FT_EyeSetAsset)
+  nameWithType: FT_EyeSet.FT_EyeSetAsset.implicit operator FT_EyeSet(FT_EyeSet.FT_EyeSetAsset)
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.implicit operator Gasimo.FaceToons.Eyes.FT_EyeSet(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)
+  type: Operator
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: op_Implicit
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/Data/FT_EyeSet.cs
+    startLine: 61
+  assemblies:
+  - Gasimo.FaceToon.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public static implicit operator FT_EyeSet(FT_EyeSet.FT_EyeSetAsset asset)
+    parameters:
+    - id: asset
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+    return:
+      type: Gasimo.FaceToons.Eyes.FT_EyeSet
+    content.vb: Public Shared Widening Operator CType(asset As FT_EyeSet.FT_EyeSetAsset) As FT_EyeSet
+  overload: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit*
+  nameWithType.vb: FT_EyeSet.FT_EyeSetAsset.CType(FT_EyeSet.FT_EyeSetAsset)
+  fullName.vb: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.CType(Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset)
+  name.vb: CType(FT_EyeSetAsset)
+references:
+- uid: Gasimo.FaceToons.Eyes
+  commentId: N:Gasimo.FaceToons.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes
+  nameWithType: Gasimo.FaceToons.Eyes
+  fullName: Gasimo.FaceToons.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+  commentId: T:Gasimo.FaceToons.Eyes.FT_EyeSet
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  name: FT_EyeSet
+  nameWithType: FT_EyeSet
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit*
+  commentId: Overload:Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.op_Implicit
+  name: implicit operator
+  nameWithType: FT_EyeSet.FT_EyeSetAsset.implicit operator
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.implicit operator
+  nameWithType.vb: FT_EyeSet.FT_EyeSetAsset.CType
+  fullName.vb: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.CType
+  name.vb: CType
+  spec.csharp:
+  - name: implicit
+  - name: " "
+  - name: operator
+- uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  commentId: T:Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  parent: Gasimo.FaceToons.Eyes
+  href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  name: FT_EyeSet.FT_EyeSetAsset
+  nameWithType: FT_EyeSet.FT_EyeSetAsset
+  fullName: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+  spec.csharp:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+    name: FT_EyeSetAsset
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.html
+  spec.vb:
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet
+    name: FT_EyeSet
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset
+    name: FT_EyeSetAsset
+    href: Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.html

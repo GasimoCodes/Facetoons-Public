@@ -1,0 +1,288 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.LipSyncTrackEditor
+  commentId: T:Gasimo.FaceToons.Editor.LipSyncTrackEditor
+  id: LipSyncTrackEditor
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  - Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  langs:
+  - csharp
+  - vb
+  name: LipSyncTrackEditor
+  nameWithType: LipSyncTrackEditor
+  fullName: Gasimo.FaceToons.Editor.LipSyncTrackEditor
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: LipSyncTrackEditor
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  syntax:
+    content: >-
+      [CustomTimelineEditor(typeof(MouthPlayableTrack))]
+
+      public class LipSyncTrackEditor : TrackEditor
+    content.vb: >-
+      <CustomTimelineEditor(GetType(MouthPlayableTrack))>
+
+      Public Class LipSyncTrackEditor Inherits TrackEditor
+  inheritance:
+  - System.Object
+  - UnityEditor.Timeline.TrackEditor
+  attributes:
+  - type: UnityEditor.Timeline.CustomTimelineEditorAttribute
+    ctor: UnityEditor.Timeline.CustomTimelineEditorAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack
+- uid: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  commentId: M:Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  id: OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  parent: Gasimo.FaceToons.Editor.LipSyncTrackEditor
+  langs:
+  - csharp
+  - vb
+  name: OnCreate(TrackAsset, TrackAsset)
+  nameWithType: LipSyncTrackEditor.OnCreate(TrackAsset, TrackAsset)
+  fullName: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset, UnityEngine.Timeline.TrackAsset)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnCreate
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void OnCreate(TrackAsset track, TrackAsset copiedFrom)
+    parameters:
+    - id: track
+      type: UnityEngine.Timeline.TrackAsset
+    - id: copiedFrom
+      type: UnityEngine.Timeline.TrackAsset
+    content.vb: Public Overrides Sub OnCreate(track As TrackAsset, copiedFrom As TrackAsset)
+  overridden: UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  overload: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate*
+- uid: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  commentId: M:Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  id: OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  parent: Gasimo.FaceToons.Editor.LipSyncTrackEditor
+  langs:
+  - csharp
+  - vb
+  name: OnTrackChanged(TrackAsset)
+  nameWithType: LipSyncTrackEditor.OnTrackChanged(TrackAsset)
+  fullName: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnTrackChanged
+    path: ../com.gasimo.FaceToons/Editor/Timeline/MouthTrackEditor.cs
+    startLine: 19
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  example: []
+  syntax:
+    content: public override void OnTrackChanged(TrackAsset track)
+    parameters:
+    - id: track
+      type: UnityEngine.Timeline.TrackAsset
+    content.vb: Public Overrides Sub OnTrackChanged(track As TrackAsset)
+  overridden: UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  overload: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged*
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEditor.Timeline.TrackEditor
+  commentId: T:UnityEditor.Timeline.TrackEditor
+  parent: UnityEditor.Timeline
+  isExternal: true
+  name: TrackEditor
+  nameWithType: TrackEditor
+  fullName: UnityEditor.Timeline.TrackEditor
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEditor.Timeline
+  commentId: N:UnityEditor.Timeline
+  isExternal: true
+  name: UnityEditor.Timeline
+  nameWithType: UnityEditor.Timeline
+  fullName: UnityEditor.Timeline
+  spec.csharp:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEditor
+    name: UnityEditor
+    isExternal: true
+  - name: .
+  - uid: UnityEditor.Timeline
+    name: Timeline
+    isExternal: true
+- uid: UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  commentId: M:UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+  parent: UnityEditor.Timeline.TrackEditor
+  isExternal: true
+  name: OnCreate(TrackAsset, TrackAsset)
+  nameWithType: TrackEditor.OnCreate(TrackAsset, TrackAsset)
+  fullName: UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset, UnityEngine.Timeline.TrackAsset)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+    name: OnCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.TrackEditor.OnCreate(UnityEngine.Timeline.TrackAsset,UnityEngine.Timeline.TrackAsset)
+    name: OnCreate
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate*
+  commentId: Overload:Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate
+  href: Gasimo.FaceToons.Editor.LipSyncTrackEditor.html#Gasimo_FaceToons_Editor_LipSyncTrackEditor_OnCreate_UnityEngine_Timeline_TrackAsset_UnityEngine_Timeline_TrackAsset_
+  name: OnCreate
+  nameWithType: LipSyncTrackEditor.OnCreate
+  fullName: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnCreate
+- uid: UnityEngine.Timeline.TrackAsset
+  commentId: T:UnityEngine.Timeline.TrackAsset
+  parent: UnityEngine.Timeline
+  isExternal: true
+  name: TrackAsset
+  nameWithType: TrackAsset
+  fullName: UnityEngine.Timeline.TrackAsset
+- uid: UnityEngine.Timeline
+  commentId: N:UnityEngine.Timeline
+  isExternal: true
+  name: UnityEngine.Timeline
+  nameWithType: UnityEngine.Timeline
+  fullName: UnityEngine.Timeline
+  spec.csharp:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+  spec.vb:
+  - uid: UnityEngine
+    name: UnityEngine
+    isExternal: true
+  - name: .
+  - uid: UnityEngine.Timeline
+    name: Timeline
+    isExternal: true
+- uid: UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  commentId: M:UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  parent: UnityEditor.Timeline.TrackEditor
+  isExternal: true
+  name: OnTrackChanged(TrackAsset)
+  nameWithType: TrackEditor.OnTrackChanged(TrackAsset)
+  fullName: UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+  spec.csharp:
+  - uid: UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+    name: OnTrackChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.Timeline.TrackEditor.OnTrackChanged(UnityEngine.Timeline.TrackAsset)
+    name: OnTrackChanged
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Timeline.TrackAsset
+    name: TrackAsset
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged*
+  commentId: Overload:Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged
+  href: Gasimo.FaceToons.Editor.LipSyncTrackEditor.html#Gasimo_FaceToons_Editor_LipSyncTrackEditor_OnTrackChanged_UnityEngine_Timeline_TrackAsset_
+  name: OnTrackChanged
+  nameWithType: LipSyncTrackEditor.OnTrackChanged
+  fullName: Gasimo.FaceToons.Editor.LipSyncTrackEditor.OnTrackChanged

@@ -1,0 +1,259 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer
+  commentId: T:Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer
+  id: BeginReadOnlyGroupDrawer
+  parent: Gasimo.FaceToons.Editor
+  children:
+  - Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight
+  - Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI(UnityEngine.Rect)
+  langs:
+  - csharp
+  - vb
+  name: BeginReadOnlyGroupDrawer
+  nameWithType: BeginReadOnlyGroupDrawer
+  fullName: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: BeginReadOnlyGroupDrawer
+    path: ../com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+    startLine: 25
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  syntax:
+    content: >-
+      [CustomPropertyDrawer(typeof(BeginReadOnlyGroupAttribute))]
+
+      public class BeginReadOnlyGroupDrawer : DecoratorDrawer
+    content.vb: >-
+      <CustomPropertyDrawer(GetType(BeginReadOnlyGroupAttribute))>
+
+      Public Class BeginReadOnlyGroupDrawer Inherits DecoratorDrawer
+  inheritance:
+  - System.Object
+  - UnityEditor.GUIDrawer
+  - UnityEditor.DecoratorDrawer
+  attributes:
+  - type: UnityEditor.CustomPropertyDrawer
+    ctor: UnityEditor.CustomPropertyDrawer.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.BeginReadOnlyGroupAttribute
+- uid: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight
+  commentId: M:Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight
+  id: GetHeight
+  parent: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer
+  langs:
+  - csharp
+  - vb
+  name: GetHeight()
+  nameWithType: BeginReadOnlyGroupDrawer.GetHeight()
+  fullName: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetHeight
+    path: ../com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+    startLine: 29
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: <p>Override this method to specify how tall the GUI for this decorator is in pixels.</p>
+  example: []
+  syntax:
+    content: public override float GetHeight()
+    return:
+      type: System.Single
+    content.vb: Public Overrides Function GetHeight() As Single
+  overridden: UnityEditor.DecoratorDrawer.GetHeight
+  overload: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight*
+- uid: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI(UnityEngine.Rect)
+  commentId: M:Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI(UnityEngine.Rect)
+  id: OnGUI(UnityEngine.Rect)
+  parent: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer
+  langs:
+  - csharp
+  - vb
+  name: OnGUI(Rect)
+  nameWithType: BeginReadOnlyGroupDrawer.OnGUI(Rect)
+  fullName: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI(UnityEngine.Rect)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: OnGUI
+    path: ../com.gasimo.FaceToons/Editor/EditorReadOnlyDrawer.cs
+    startLine: 31
+  assemblies:
+  - Gasimo.FaceToon.Editor
+  namespace: Gasimo.FaceToons.Editor
+  summary: "    <p>Override this method to make your own GUI for the decorator.\r\nSee DecoratorDrawer for an example of how to use this.</p>"
+  example: []
+  syntax:
+    content: public override void OnGUI(Rect position)
+    parameters:
+    - id: position
+      type: UnityEngine.Rect
+      description: Rectangle on the screen to use for the decorator GUI.
+    content.vb: Public Overrides Sub OnGUI(position As Rect)
+  overridden: UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+  overload: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI*
+references:
+- uid: Gasimo.FaceToons.Editor
+  commentId: N:Gasimo.FaceToons.Editor
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Editor
+  nameWithType: Gasimo.FaceToons.Editor
+  fullName: Gasimo.FaceToons.Editor
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Editor
+    name: Editor
+    href: Gasimo.FaceToons.Editor.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEditor.GUIDrawer
+  commentId: T:UnityEditor.GUIDrawer
+  parent: UnityEditor
+  isExternal: true
+  name: GUIDrawer
+  nameWithType: GUIDrawer
+  fullName: UnityEditor.GUIDrawer
+- uid: UnityEditor.DecoratorDrawer
+  commentId: T:UnityEditor.DecoratorDrawer
+  parent: UnityEditor
+  isExternal: true
+  name: DecoratorDrawer
+  nameWithType: DecoratorDrawer
+  fullName: UnityEditor.DecoratorDrawer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEditor
+  commentId: N:UnityEditor
+  isExternal: true
+  name: UnityEditor
+  nameWithType: UnityEditor
+  fullName: UnityEditor
+- uid: UnityEditor.DecoratorDrawer.GetHeight
+  commentId: M:UnityEditor.DecoratorDrawer.GetHeight
+  parent: UnityEditor.DecoratorDrawer
+  isExternal: true
+  name: GetHeight()
+  nameWithType: DecoratorDrawer.GetHeight()
+  fullName: UnityEditor.DecoratorDrawer.GetHeight()
+  spec.csharp:
+  - uid: UnityEditor.DecoratorDrawer.GetHeight
+    name: GetHeight
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.DecoratorDrawer.GetHeight
+    name: GetHeight
+    isExternal: true
+  - name: (
+  - name: )
+- uid: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight*
+  commentId: Overload:Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight
+  href: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.html#Gasimo_FaceToons_Editor_BeginReadOnlyGroupDrawer_GetHeight
+  name: GetHeight
+  nameWithType: BeginReadOnlyGroupDrawer.GetHeight
+  fullName: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.GetHeight
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+  commentId: M:UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+  parent: UnityEditor.DecoratorDrawer
+  isExternal: true
+  name: OnGUI(Rect)
+  nameWithType: DecoratorDrawer.OnGUI(Rect)
+  fullName: UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+  spec.csharp:
+  - uid: UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+    name: OnGUI
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Rect
+    name: Rect
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: UnityEditor.DecoratorDrawer.OnGUI(UnityEngine.Rect)
+    name: OnGUI
+    isExternal: true
+  - name: (
+  - uid: UnityEngine.Rect
+    name: Rect
+    isExternal: true
+  - name: )
+- uid: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI*
+  commentId: Overload:Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI
+  href: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.html#Gasimo_FaceToons_Editor_BeginReadOnlyGroupDrawer_OnGUI_UnityEngine_Rect_
+  name: OnGUI
+  nameWithType: BeginReadOnlyGroupDrawer.OnGUI
+  fullName: Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.OnGUI
+- uid: UnityEngine.Rect
+  commentId: T:UnityEngine.Rect
+  parent: UnityEngine
+  isExternal: true
+  name: Rect
+  nameWithType: Rect
+  fullName: UnityEngine.Rect
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine

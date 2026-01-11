@@ -1,0 +1,265 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  id: RhubarbKeyframe
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize(System.String)
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.frame
+  - Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.phoneme
+  langs:
+  - csharp
+  - vb
+  name: RhubarbKeyframe
+  nameWithType: RhubarbKeyframe
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RhubarbKeyframe
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  summary: Rhubarb Keyframe data container.
+  remarks: >-
+    Credit: https://github.com/gilescoope/rhubarb-timeline
+
+    Licensed under MIT License.
+  example: []
+  syntax:
+    content: public class RhubarbKeyframe
+    content.vb: Public Class RhubarbKeyframe
+  inheritance:
+  - System.Object
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.frame
+  commentId: F:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.frame
+  id: frame
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  langs:
+  - csharp
+  - vb
+  name: frame
+  nameWithType: RhubarbKeyframe.frame
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.frame
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: frame
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public int frame
+    return:
+      type: System.Int32
+    content.vb: Public frame As Integer
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.phoneme
+  commentId: F:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.phoneme
+  id: phoneme
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  langs:
+  - csharp
+  - vb
+  name: phoneme
+  nameWithType: RhubarbKeyframe.phoneme
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.phoneme
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: phoneme
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public RhubarbMouthShapes phoneme
+    return:
+      type: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+    content.vb: Public phoneme As RhubarbMouthShapes
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize(System.String)
+  commentId: M:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize(System.String)
+  id: Deserialize(System.String)
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  langs:
+  - csharp
+  - vb
+  name: Deserialize(string)
+  nameWithType: RhubarbKeyframe.Deserialize(string)
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize(string)
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Deserialize
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+    startLine: 14
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public bool Deserialize(string text)
+    parameters:
+    - id: text
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function Deserialize(text As String) As Boolean
+  overload: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize*
+  nameWithType.vb: RhubarbKeyframe.Deserialize(String)
+  fullName.vb: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize(String)
+  name.vb: Deserialize(String)
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize
+  commentId: M:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize
+  id: Serialize
+  parent: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe
+  langs:
+  - csharp
+  - vb
+  name: Serialize()
+  nameWithType: RhubarbKeyframe.Serialize()
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Serialize
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Rhubarb/Scripts/RhubarbKeyframe.cs
+    startLine: 27
+  assemblies:
+  - Gasimo.FaceToon.MouthAnimator.Rhubarb
+  namespace: Gasimo.FaceToon.Mouth.Rhubarb
+  syntax:
+    content: public string Serialize()
+    return:
+      type: System.String
+    content.vb: Public Function Serialize() As String
+  overload: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize*
+references:
+- uid: Gasimo.FaceToon.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToon.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToon.Mouth.Rhubarb
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToon
+    name: FaceToon
+    href: Gasimo.FaceToon.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth
+    name: Mouth
+    href: Gasimo.FaceToon.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToon.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToon.Mouth.Rhubarb.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToon.Mouth.Rhubarb
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize*
+  commentId: Overload:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html#Gasimo_FaceToon_Mouth_Rhubarb_RhubarbKeyframe_Deserialize_System_String_
+  name: Deserialize
+  nameWithType: RhubarbKeyframe.Deserialize
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Deserialize
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize*
+  commentId: Overload:Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize
+  href: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html#Gasimo_FaceToon_Mouth_Rhubarb_RhubarbKeyframe_Serialize
+  name: Serialize
+  nameWithType: RhubarbKeyframe.Serialize
+  fullName: Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.Serialize

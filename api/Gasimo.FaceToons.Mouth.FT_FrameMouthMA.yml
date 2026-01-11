@@ -1,0 +1,245 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+  commentId: T:Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+  id: FT_FrameMouthMA
+  parent: Gasimo.FaceToons.Mouth
+  children:
+  - Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures
+  langs:
+  - csharp
+  - vb
+  name: FT_FrameMouthMA
+  nameWithType: FT_FrameMouthMA
+  fullName: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthMA.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_FrameMouthMA
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthMA.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Single expression frame containing the mouth from multiple angles (front, left)
+  example: []
+  syntax:
+    content: >-
+      [CreateAssetMenu(fileName = "MouthFrameMA", menuName = "Gasimo/Face Toons/Frames/Mouth Frame Multi-Angle")]
+
+      public class FT_FrameMouthMA : FT_FrameMouth
+    content.vb: >-
+      <CreateAssetMenu(fileName:="MouthFrameMA", menuName:="Gasimo/Face Toons/Frames/Mouth Frame Multi-Angle")>
+
+      Public Class FT_FrameMouthMA Inherits FT_FrameMouth
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  - Gasimo.FaceToons.FT_FrameBase
+  - Gasimo.FaceToons.FT_FrameMouth
+  inheritedMembers:
+  - Gasimo.FaceToons.FT_FrameMouth.mouthOpen
+  attributes:
+  - type: UnityEngine.CreateAssetMenuAttribute
+    ctor: UnityEngine.CreateAssetMenuAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: fileName
+      type: System.String
+      value: MouthFrameMA
+    - name: menuName
+      type: System.String
+      value: Gasimo/Face Toons/Frames/Mouth Frame Multi-Angle
+- uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures
+  commentId: M:Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures
+  id: GetTextures
+  parent: Gasimo.FaceToons.Mouth.FT_FrameMouthMA
+  langs:
+  - csharp
+  - vb
+  name: GetTextures()
+  nameWithType: FT_FrameMouthMA.GetTextures()
+  fullName: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthMA.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetTextures
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Data/FT_FrameMouthMA.cs
+    startLine: 16
+  assemblies:
+  - Gasimo.FaceToon.Mouth
+  namespace: Gasimo.FaceToons.Mouth
+  summary: Code to return the texture(s) of the frame. Some frames may have Editor-Only textures which are baked into the final array and may return null at runtime.
+  example: []
+  syntax:
+    content: public override Texture2D[] GetTextures()
+    return:
+      type: UnityEngine.Texture2D[]
+      description: Array of textures contained within this frame. Empty array if there are none.
+    content.vb: Public Overrides Function GetTextures() As Texture2D()
+  overridden: Gasimo.FaceToons.FT_FrameMouth.GetTextures
+  overload: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures*
+references:
+- uid: Gasimo.FaceToons.Mouth
+  commentId: N:Gasimo.FaceToons.Mouth
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth
+  nameWithType: Gasimo.FaceToons.Mouth
+  fullName: Gasimo.FaceToons.Mouth
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: Gasimo.FaceToons.FT_FrameBase
+  commentId: T:Gasimo.FaceToons.FT_FrameBase
+  parent: Gasimo.FaceToons
+  href: Gasimo.FaceToons.FT_FrameBase.html
+  name: FT_FrameBase
+  nameWithType: FT_FrameBase
+  fullName: Gasimo.FaceToons.FT_FrameBase
+- uid: Gasimo.FaceToons.FT_FrameMouth
+  commentId: T:Gasimo.FaceToons.FT_FrameMouth
+  parent: Gasimo.FaceToons
+  href: Gasimo.FaceToons.FT_FrameMouth.html
+  name: FT_FrameMouth
+  nameWithType: FT_FrameMouth
+  fullName: Gasimo.FaceToons.FT_FrameMouth
+- uid: Gasimo.FaceToons.FT_FrameMouth.mouthOpen
+  commentId: F:Gasimo.FaceToons.FT_FrameMouth.mouthOpen
+  parent: Gasimo.FaceToons.FT_FrameMouth
+  href: Gasimo.FaceToons.FT_FrameMouth.html#Gasimo_FaceToons_FT_FrameMouth_mouthOpen
+  name: mouthOpen
+  nameWithType: FT_FrameMouth.mouthOpen
+  fullName: Gasimo.FaceToons.FT_FrameMouth.mouthOpen
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: Gasimo.FaceToons.FT_FrameMouth.GetTextures
+  commentId: M:Gasimo.FaceToons.FT_FrameMouth.GetTextures
+  parent: Gasimo.FaceToons.FT_FrameMouth
+  href: Gasimo.FaceToons.FT_FrameMouth.html#Gasimo_FaceToons_FT_FrameMouth_GetTextures
+  name: GetTextures()
+  nameWithType: FT_FrameMouth.GetTextures()
+  fullName: Gasimo.FaceToons.FT_FrameMouth.GetTextures()
+  spec.csharp:
+  - uid: Gasimo.FaceToons.FT_FrameMouth.GetTextures
+    name: GetTextures
+    href: Gasimo.FaceToons.FT_FrameMouth.html#Gasimo_FaceToons_FT_FrameMouth_GetTextures
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Gasimo.FaceToons.FT_FrameMouth.GetTextures
+    name: GetTextures
+    href: Gasimo.FaceToons.FT_FrameMouth.html#Gasimo_FaceToons_FT_FrameMouth_GetTextures
+  - name: (
+  - name: )
+- uid: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures*
+  commentId: Overload:Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures
+  href: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html#Gasimo_FaceToons_Mouth_FT_FrameMouthMA_GetTextures
+  name: GetTextures
+  nameWithType: FT_FrameMouthMA.GetTextures
+  fullName: Gasimo.FaceToons.Mouth.FT_FrameMouthMA.GetTextures
+- uid: UnityEngine.Texture2D[]
+  isExternal: true
+  name: Texture2D[]
+  nameWithType: Texture2D[]
+  fullName: UnityEngine.Texture2D[]
+  nameWithType.vb: Texture2D()
+  fullName.vb: UnityEngine.Texture2D()
+  name.vb: Texture2D()
+  spec.csharp:
+  - uid: UnityEngine.Texture2D
+    name: Texture2D
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Texture2D
+    name: Texture2D
+    isExternal: true
+  - name: (
+  - name: )

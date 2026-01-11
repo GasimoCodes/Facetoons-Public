@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>FaceToons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="FaceToons">
+      
+      
+      <meta name="description" content="Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/GasimoCodes/Face-Toons/new/master/apiSpec/new?filename=Gasimo_FaceToons_Mouth_MouthAnimatorDouble.md&amp;value=---%0Auid%3A%20Gasimo.FaceToons.Mouth.MouthAnimatorDouble%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+        
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.png" alt="">
+            
+          </a>
+
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          
+
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+                <form class="search" role="search" id="search">
+                  <i class="bi bi-search"></i>
+                  <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+                </form>
+            </div>
+
+          </div>
+
+
+
+        </div>
+      </nav>
+    </header>
+
+
+
+        <main class="container-xxl">
+      <div class="toc-offcanvas border-left border-right">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble">
+
+
+
+  <h1 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble" class="text-break">
+Class MouthAnimatorDouble  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L13"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Gasimo.html">Gasimo</a>.<a class="xref" href="Gasimo.FaceToons.html">FaceToons</a>.<a class="xref" href="Gasimo.FaceToons.Mouth.html">Mouth</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Gasimo.FaceToon.Mouth.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Sample implementation of a mouth animator that uses two sprites for the mouth and changes them based on the angle of the camera.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[ExecuteInEditMode]
+public class MouthAnimatorDouble : MouthAnimatorBase&lt;FT_FrameMouthMA&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">Object</span></div>
+      <div><span class="xref">Component</span></div>
+      <div><span class="xref">Behaviour</span></div>
+      <div><span class="xref">MonoBehaviour</span></div>
+      <div><a class="xref" href="Gasimo.FaceToons.Mouth.MouthAnimatorBase.html">MouthAnimatorBase</a></div>
+      <div><a class="xref" href="Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html">MouthAnimatorBase</a>&lt;<a class="xref" href="Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html">FT_FrameMouthMA</a>&gt;</div>
+      <div><span class="xref">MouthAnimatorDouble</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_1_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_">MouthAnimatorBase&lt;FT_FrameMouthMA&gt;.SetMouthCollection(FT_FrameCollectionBase)</a>
+    </div>
+    <div>
+      <a class="xref" href="Gasimo.FaceToons.Mouth.MouthAnimatorBase.html#Gasimo_FaceToons_Mouth_MouthAnimatorBase_currentIndex">MouthAnimatorBase.currentIndex</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_Camera" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.Camera">
+  Camera
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L17"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Header(&quot;References&quot;)]
+public Camera Camera</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Camera</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_MouthRenderer" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.MouthRenderer">
+  MouthRenderer
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Transform MouthRenderer</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Transform</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_frontMouthMaxAngle" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.frontMouthMaxAngle">
+  frontMouthMaxAngle
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float frontMouthMaxAngle</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_maxAngle" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxAngle">
+  maxAngle
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L26"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Header(&quot;Angle Settings&quot;)]
+public int maxAngle</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_maxYContribution" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.maxYContribution">
+  maxYContribution
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float maxYContribution</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_spriteIndex" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.spriteIndex">
+  spriteIndex
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L22"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Header(&quot;Sprite Settings&quot;)]
+[Range(0, 32)]
+public int spriteIndex</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_sprites" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.sprites">
+  sprites
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L23"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FT_FrameMouthMACollection sprites</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection.html">FT_FrameMouthMACollection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetMouthCollection_" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection*"></a>
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetMouthCollection_Gasimo_FaceToons_FT_FrameCollectionBase_Gasimo_FaceToons_Mouth_FT_FrameMouthMA__" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetMouthCollection(Gasimo.FaceToons.FT_FrameCollectionBase{Gasimo.FaceToons.Mouth.FT_FrameMouthMA})">
+  SetMouthCollection(FT_FrameCollectionBase&lt;FT_FrameMouthMA&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets mouth collection for this mouth animator.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void SetMouthCollection(FT_FrameCollectionBase&lt;FT_FrameMouthMA&gt; collection)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>collection</code> <a class="xref" href="Gasimo.FaceToons.FT_FrameCollectionBase-1.html">FT_FrameCollectionBase</a>&lt;<a class="xref" href="Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html">FT_FrameMouthMA</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetSpriteIndex_" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex*"></a>
+
+  <h3 id="Gasimo_FaceToons_Mouth_MouthAnimatorDouble_SetSpriteIndex_System_Int32_" data-uid="Gasimo.FaceToons.Mouth.MouthAnimatorDouble.SetSpriteIndex(System.Int32)">
+  SetSpriteIndex(int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/GasimoCodes/Face-Toons/blob/master/com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Concrete/MouthAnimatorDouble.cs/#L139"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the frame index to be displayed for this mouth animator</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void SetSpriteIndex(int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+        </main>
+    
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>&copy; 2025 <a href="https://gasimo.dev/">Gasimo</a> <i>- Made in Czech Republic</i>
+        </span></div>
+      </div>
+    </footer>
+  </body>
+</html>

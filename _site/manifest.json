@@ -1,0 +1,2248 @@
+{
+  "source_base_path": "E:/Projects/Cartoony Face System/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "CHANGELOG.md",
+      "output": {
+        ".html": {
+          "relative_path": "CHANGELOG.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.EyePlayableClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.EyePlayableClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.FT_FrameCollectionEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.FT_FrameCollectionEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.FT_FrameEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.FT_FrameEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.LipSyncTrackEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.LipSyncTrackEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.MouthLipSyncAssetEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.MouthLipSyncClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.MouthLipSyncClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.MouthPlayableClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.MouthPlayableClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Editor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Editor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.EditorReadOnlyAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.EditorReadOnlyAttribute.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.EyeAnimator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.EyeAnimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.EyeAnimatorBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.EyeAnimatorBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeCoverCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeCoverCollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeCoverFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeCoverFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeEmblemFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeFrameBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeFrameBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeIrisFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeIrisFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeSet.FT_EyeSetAsset.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeSet.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.FT_EyeSet.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.IEyeController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.IEyeController.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.States.EyeAnimatorStateBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.States.EyeAnimatorStateRandom.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.States.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.States.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Eyes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Eyes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.FT_FrameBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.FT_FrameBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.FT_FrameCollectionBase-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.FT_FrameCollectionBase-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.FT_FrameCollectionBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.FT_FrameCollectionBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.FT_FrameMouth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.FT_FrameMouth.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthCollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthMA.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthMA.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.FT_FrameMouthMACollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.IMouthRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.IMouthRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorBase-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorBase-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorDouble.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorDouble.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorSingle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthAnimatorSingle.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthDecalRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthDecalRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.MouthMaterialRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbEditorProcess.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbEditorProcess.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbFTSettings.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbFTSettings.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbTimelineWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.RhubarbTimelineWindow.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Editor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthCollectionClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthLipSyncPlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayabeMixerBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableBehaviourBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableClipBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthPlayableTrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapExtendedePlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapeExtClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.MouthShapePlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.Rhubarb.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbData.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbKeyframe.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.RhubarbMouthShapes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.Rhubarb.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Mouth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Mouth.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.CA_EyeTrackAsset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.CA_EyeTrackAsset.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetFollowObject.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverride.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetOverrideDouble.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableAssetStateRandom.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.EyePlayableMixerBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.Timeline.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.Timeline.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToon.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToon.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.BeginReadOnlyGroupAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.BeginReadOnlyGroupAttribute.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.BeginReadOnlyGroupDrawer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.EndReadOnlyGroupDrawer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.EndReadOnlyGroupDrawer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.EyePlayableClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.EyePlayableClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.FT_FrameCollectionEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.FT_FrameCollectionEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.FT_FrameEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.FT_FrameEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.LipSyncTrackEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.LipSyncTrackEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.MouthLipSyncAssetEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.MouthLipSyncClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.MouthPlayableClipEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.MouthPlayableClipEditor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.ReadOnlyDrawer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.ReadOnlyDrawer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Editor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Editor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.EndReadOnlyGroupAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.EndReadOnlyGroupAttribute.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.EyeAnimator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.EyeAnimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.EyeAnimatorBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.EyeAnimatorBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.EyeStateMachineDriver.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.EyeStateMachineDriver.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeCoverCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeCoverCollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeCoverFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeCoverFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeEmblemFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeEmblemFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeFrameBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeFrameBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeIrisFrame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeIrisFrame.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeSet.FT_EyeSetAsset.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeSet.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.FT_EyeSet.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.IEyeController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.IEyeController.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.States.EyeAnimatorStateRandom.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.States.EyeAnimatorStateRandom.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.States.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.States.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.EyePlayableBehaviourBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetFollowObject.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverride.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverride.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverrideDouble.EyePlayableAssetOverrideBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverrideDouble.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetOverrideDouble.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.EyePlayableAssetStateRandomBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetStateRandom.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableMixerBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyePlayableMixerBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyeTrackAsset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.EyeTrackAsset.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.Timeline.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Eyes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Eyes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.FT_Const.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.FT_Const.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.FT_FrameBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.FT_FrameBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.FT_FrameCollectionBase-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.FT_FrameCollectionBase-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.FT_FrameCollectionBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.FT_FrameCollectionBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.FT_FrameMouth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.FT_FrameMouth.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthCollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthMA.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthMA.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.FT_FrameMouthMACollection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.IMouthRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.IMouthRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorBase-1.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorDouble.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorDouble.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorSingle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthAnimatorSingle.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthDecalRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthDecalRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.MouthMaterialRenderer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.MouthMaterialRenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.Rhubarb.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbData.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbKeyframe.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Rhubarb.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbEditorProcess.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbFTSettings.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.RhubarbTimelineWindow.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.Editor.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthCollectionBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthCollectionClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthLipSyncPlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayabeMixerBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableBehaviourBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableClipBase.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthPlayableTrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapExtendedePlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapeClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapeExtClip.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.MouthShapePlayableBehaviour.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.Timeline.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.Mouth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.Mouth.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.ReadOnlyAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.ReadOnlyAttribute.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Gasimo.FaceToons.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Gasimo.FaceToons.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Clip Eye Override Both.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Clip Eye Override Both.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Clip Eye Override Single.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Clip Eye Override Single.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Collection.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Collection.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/CustomSG.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/CustomSG.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/DiagramLayering.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/DiagramLayering.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/DiagramPadding.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/DiagramPadding.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Eye Follow Clip.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/Eye Follow Clip.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeAnimatorPackage.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeAnimatorPackage.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeAnimatorReference.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeAnimatorReference.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeSetSample.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeSetSample.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeStateMachine.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeStateMachine.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/EyeTrack.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/EyeTrack.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/FaceToons.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FaceToons.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/FaceToonsBg.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FaceToonsBg.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature1.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature1.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature2.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature2.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature3.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature3.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature4.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature4.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature5.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature5.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Feature6.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Feature6.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/FeatureBg.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/FeatureBg.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/GeometryNodesAutomation.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/GeometryNodesAutomation.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/IrisSG.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/IrisSG.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/LipSyncGuide.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/LipSyncGuide.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/MouthAnimatorReference.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthAnimatorReference.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/MouthDecal.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthDecal.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/MouthTrack.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/MouthTrack.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Overrides.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Overrides.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/RhubarbLocation.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/RhubarbLocation.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/IrisTint.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/IrisTint.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/depth.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/depth.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/innercolor.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/innercolor.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/inneremission.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/inneremission.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/iris.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/iris.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/rotation.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/rotation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ShaderSamples/separation.mp4",
+      "output": {
+        "resource": {
+          "relative_path": "images/ShaderSamples/separation.mp4"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/State Clip.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/State Clip.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/Timeline.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/Timeline.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/TimelineEyes.PNG",
+      "output": {
+        "resource": {
+          "relative_path": "images/TimelineEyes.PNG"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ToonBoomNodes.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ToonBoomNodes.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/ToonShaderRef.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/ToonShaderRef.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/logo.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/logo.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/logo.svg",
+      "output": {
+        "resource": {
+          "relative_path": "images/logo.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyeanimator.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyeanimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyedata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyedata.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyeshader.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyeshader.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Eyes/eyestatemachine.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Eyes/eyestatemachine.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Getting Started/concepts.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Getting Started/concepts.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Getting Started/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Getting Started/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/makingframes.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/makingframes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/modelcreation.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/modelcreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Making Characters/texturecreation.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Making Characters/texturecreation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthanimator.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthanimator.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthdata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthdata.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthrenderer.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthrenderer.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Mouth/mouthshapes.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Mouth/mouthshapes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/eyestrack.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/eyestrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/lipsync.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/lipsync.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/Timeline/mouthtrack.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/Timeline/mouthtrack.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/framedata.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/framedata.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "manual/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "manual/toc.html"
+        },
+        ".json": {
+          "relative_path": "manual/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "manual/troubleshoot.md",
+      "output": {
+        ".html": {
+          "relative_path": "manual/troubleshoot.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

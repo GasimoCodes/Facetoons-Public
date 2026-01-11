@@ -1,0 +1,317 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  id: RhubarbMouthShapes
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  children:
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.A
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.B
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.C
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.D
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.E
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.F
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.G
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.H
+  - Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.X
+  langs:
+  - csharp
+  - vb
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  type: Enum
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: RhubarbMouthShapes
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 2
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: public enum RhubarbMouthShapes
+    content.vb: Public Enum RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.A
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.A
+  id: A
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: A
+  nameWithType: RhubarbMouthShapes.A
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.A
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: A
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 4
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: A = 0
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.B
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.B
+  id: B
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: B
+  nameWithType: RhubarbMouthShapes.B
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.B
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: B
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 5
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: B = 1
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.C
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.C
+  id: C
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: C
+  nameWithType: RhubarbMouthShapes.C
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.C
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: C
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 6
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: C = 2
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.D
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.D
+  id: D
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: D
+  nameWithType: RhubarbMouthShapes.D
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.D
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: D
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 7
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: D = 3
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.E
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.E
+  id: E
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: E
+  nameWithType: RhubarbMouthShapes.E
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.E
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: E
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: E = 4
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.F
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.F
+  id: F
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: F
+  nameWithType: RhubarbMouthShapes.F
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.F
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: F
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 9
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: F = 5
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.G
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.G
+  id: G
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: G
+  nameWithType: RhubarbMouthShapes.G
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.G
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: G
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 10
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: G = 6
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.H
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.H
+  id: H
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: H
+  nameWithType: RhubarbMouthShapes.H
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.H
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: H
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 11
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: H = 7
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.X
+  commentId: F:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.X
+  id: X
+  parent: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  langs:
+  - csharp
+  - vb
+  name: X
+  nameWithType: RhubarbMouthShapes.X
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.X
+  type: Field
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: X
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/MouthAnimator/Timeline/Rhubarb/RhubarbMouthShapes.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.FaceToons.Mouth.Timeline
+  namespace: Gasimo.FaceToons.Mouth.Rhubarb
+  syntax:
+    content: X = 8
+    return:
+      type: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+references:
+- uid: Gasimo.FaceToons.Mouth.Rhubarb
+  commentId: N:Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Mouth.Rhubarb
+  nameWithType: Gasimo.FaceToons.Mouth.Rhubarb
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth
+    name: Mouth
+    href: Gasimo.FaceToons.Mouth.html
+  - name: .
+  - uid: Gasimo.FaceToons.Mouth.Rhubarb
+    name: Rhubarb
+    href: Gasimo.FaceToons.Mouth.Rhubarb.html
+- uid: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  commentId: T:Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes
+  parent: Gasimo.FaceToons.Mouth.Rhubarb
+  href: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes.html
+  name: RhubarbMouthShapes
+  nameWithType: RhubarbMouthShapes
+  fullName: Gasimo.FaceToons.Mouth.Rhubarb.RhubarbMouthShapes

@@ -1,0 +1,167 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.FT_FrameBase
+  commentId: T:Gasimo.FaceToons.FT_FrameBase
+  id: FT_FrameBase
+  parent: Gasimo.FaceToons
+  children:
+  - Gasimo.FaceToons.FT_FrameBase.GetTextures
+  langs:
+  - csharp
+  - vb
+  name: FT_FrameBase
+  nameWithType: FT_FrameBase
+  fullName: Gasimo.FaceToons.FT_FrameBase
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: FT_FrameBase
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
+    startLine: 8
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  summary: Base class for the frame ScriptableObject. Contains a method for getting the texture.
+  example: []
+  syntax:
+    content: >-
+      [Serializable]
+
+      public abstract class FT_FrameBase : ScriptableObject
+    content.vb: >-
+      <Serializable>
+
+      Public MustInherit Class FT_FrameBase Inherits ScriptableObject
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.ScriptableObject
+  derivedClasses:
+  - Gasimo.FaceToons.Eyes.FT_EyeCoverFrame
+  - Gasimo.FaceToons.Eyes.FT_EyeFrameBase
+  - Gasimo.FaceToons.FT_FrameMouth
+  attributes:
+  - type: System.SerializableAttribute
+    ctor: System.SerializableAttribute.#ctor
+    arguments: []
+- uid: Gasimo.FaceToons.FT_FrameBase.GetTextures
+  commentId: M:Gasimo.FaceToons.FT_FrameBase.GetTextures
+  id: GetTextures
+  parent: Gasimo.FaceToons.FT_FrameBase
+  langs:
+  - csharp
+  - vb
+  name: GetTextures()
+  nameWithType: FT_FrameBase.GetTextures()
+  fullName: Gasimo.FaceToons.FT_FrameBase.GetTextures()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: GetTextures
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/Shared/Data/Frames/FT_FrameBase.cs
+    startLine: 15
+  assemblies:
+  - Gasimo.FaceToon
+  namespace: Gasimo.FaceToons
+  summary: Code to return the texture(s) of the frame. Some frames may have Editor-Only textures which are baked into the final array and may return null at runtime.
+  example: []
+  syntax:
+    content: public abstract Texture2D[] GetTextures()
+    return:
+      type: UnityEngine.Texture2D[]
+      description: Array of textures contained within this frame. Empty array if there are none.
+    content.vb: Public MustOverride Function GetTextures() As Texture2D()
+  overload: Gasimo.FaceToons.FT_FrameBase.GetTextures*
+references:
+- uid: Gasimo.FaceToons
+  commentId: N:Gasimo.FaceToons
+  href: Gasimo.html
+  name: Gasimo.FaceToons
+  nameWithType: Gasimo.FaceToons
+  fullName: Gasimo.FaceToons
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.ScriptableObject
+  commentId: T:UnityEngine.ScriptableObject
+  parent: UnityEngine
+  isExternal: true
+  name: ScriptableObject
+  nameWithType: ScriptableObject
+  fullName: UnityEngine.ScriptableObject
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.FT_FrameBase.GetTextures*
+  commentId: Overload:Gasimo.FaceToons.FT_FrameBase.GetTextures
+  href: Gasimo.FaceToons.FT_FrameBase.html#Gasimo_FaceToons_FT_FrameBase_GetTextures
+  name: GetTextures
+  nameWithType: FT_FrameBase.GetTextures
+  fullName: Gasimo.FaceToons.FT_FrameBase.GetTextures
+- uid: UnityEngine.Texture2D[]
+  isExternal: true
+  name: Texture2D[]
+  nameWithType: Texture2D[]
+  fullName: UnityEngine.Texture2D[]
+  nameWithType.vb: Texture2D()
+  fullName.vb: UnityEngine.Texture2D()
+  name.vb: Texture2D()
+  spec.csharp:
+  - uid: UnityEngine.Texture2D
+    name: Texture2D
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Texture2D
+    name: Texture2D
+    isExternal: true
+  - name: (
+  - name: )

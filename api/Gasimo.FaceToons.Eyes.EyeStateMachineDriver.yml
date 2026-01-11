@@ -1,0 +1,252 @@
+### YamlMime:ManagedReference
+items:
+- uid: Gasimo.FaceToons.Eyes.EyeStateMachineDriver
+  commentId: T:Gasimo.FaceToons.Eyes.EyeStateMachineDriver
+  id: EyeStateMachineDriver
+  parent: Gasimo.FaceToons.Eyes
+  children:
+  - Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+  - Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update
+  langs:
+  - csharp
+  - vb
+  name: EyeStateMachineDriver
+  nameWithType: EyeStateMachineDriver
+  fullName: Gasimo.FaceToons.Eyes.EyeStateMachineDriver
+  type: Class
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeStateMachineDriver
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+    startLine: 5
+  assemblies:
+  - Gasimo.FaceToons.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: >-
+      [RequireComponent(typeof(EyeAnimator))]
+
+      [HelpURL("https://gasimo.dev/FaceToons/manual/Eyes/eyestatemachine.html")]
+
+      public class EyeStateMachineDriver : MonoBehaviour
+    content.vb: >-
+      <RequireComponent(GetType(EyeAnimator))>
+
+      <HelpURL("https://gasimo.dev/FaceToons/manual/Eyes/eyestatemachine.html")>
+
+      Public Class EyeStateMachineDriver Inherits MonoBehaviour
+  inheritance:
+  - System.Object
+  - UnityEngine.Object
+  - UnityEngine.Component
+  - UnityEngine.Behaviour
+  - UnityEngine.MonoBehaviour
+  attributes:
+  - type: UnityEngine.RequireComponent
+    ctor: UnityEngine.RequireComponent.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: Gasimo.FaceToons.Eyes.EyeAnimator
+  - type: UnityEngine.HelpURLAttribute
+    ctor: UnityEngine.HelpURLAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: https://gasimo.dev/FaceToons/manual/Eyes/eyestatemachine.html
+- uid: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+  commentId: P:Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+  id: EyeAnimator
+  parent: Gasimo.FaceToons.Eyes.EyeStateMachineDriver
+  langs:
+  - csharp
+  - vb
+  name: EyeAnimator
+  nameWithType: EyeStateMachineDriver.EyeAnimator
+  fullName: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+  type: Property
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: EyeAnimator
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+    startLine: 12
+  assemblies:
+  - Gasimo.FaceToons.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public EyeAnimatorStateBase EyeAnimator { get; set; }
+    parameters: []
+    return:
+      type: Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase
+    content.vb: Public Property EyeAnimator As EyeAnimatorStateBase
+  overload: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator*
+- uid: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update
+  commentId: M:Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update
+  id: Update
+  parent: Gasimo.FaceToons.Eyes.EyeStateMachineDriver
+  langs:
+  - csharp
+  - vb
+  name: Update()
+  nameWithType: EyeStateMachineDriver.Update()
+  fullName: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update()
+  type: Method
+  source:
+    remote:
+      path: com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+      branch: master
+      repo: https://github.com/GasimoCodes/Face-Toons.git
+    id: Update
+    path: ../com.gasimo.FaceToons/Runtime/Scripts/EyeAnimator/EyeStateMachineDriver.cs
+    startLine: 45
+  assemblies:
+  - Gasimo.FaceToons.Eyes
+  namespace: Gasimo.FaceToons.Eyes
+  syntax:
+    content: public void Update()
+    content.vb: Public Sub Update()
+  overload: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update*
+references:
+- uid: Gasimo.FaceToons.Eyes
+  commentId: N:Gasimo.FaceToons.Eyes
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes
+  nameWithType: Gasimo.FaceToons.Eyes
+  fullName: Gasimo.FaceToons.Eyes
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UnityEngine.Object
+  commentId: T:UnityEngine.Object
+  parent: UnityEngine
+  isExternal: true
+  name: Object
+  nameWithType: Object
+  fullName: UnityEngine.Object
+- uid: UnityEngine.Component
+  commentId: T:UnityEngine.Component
+  parent: UnityEngine
+  isExternal: true
+  name: Component
+  nameWithType: Component
+  fullName: UnityEngine.Component
+- uid: UnityEngine.Behaviour
+  commentId: T:UnityEngine.Behaviour
+  parent: UnityEngine
+  isExternal: true
+  name: Behaviour
+  nameWithType: Behaviour
+  fullName: UnityEngine.Behaviour
+- uid: UnityEngine.MonoBehaviour
+  commentId: T:UnityEngine.MonoBehaviour
+  parent: UnityEngine
+  isExternal: true
+  name: MonoBehaviour
+  nameWithType: MonoBehaviour
+  fullName: UnityEngine.MonoBehaviour
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UnityEngine
+  commentId: N:UnityEngine
+  isExternal: true
+  name: UnityEngine
+  nameWithType: UnityEngine
+  fullName: UnityEngine
+- uid: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+  href: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.html#Gasimo_FaceToons_Eyes_EyeStateMachineDriver_EyeAnimator
+  name: EyeAnimator
+  nameWithType: EyeStateMachineDriver.EyeAnimator
+  fullName: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.EyeAnimator
+- uid: Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase
+  commentId: T:Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase
+  parent: Gasimo.FaceToons.Eyes.States
+  href: Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase.html
+  name: EyeAnimatorStateBase
+  nameWithType: EyeAnimatorStateBase
+  fullName: Gasimo.FaceToons.Eyes.States.EyeAnimatorStateBase
+- uid: Gasimo.FaceToons.Eyes.States
+  commentId: N:Gasimo.FaceToons.Eyes.States
+  href: Gasimo.html
+  name: Gasimo.FaceToons.Eyes.States
+  nameWithType: Gasimo.FaceToons.Eyes.States
+  fullName: Gasimo.FaceToons.Eyes.States
+  spec.csharp:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.States
+    name: States
+    href: Gasimo.FaceToons.Eyes.States.html
+  spec.vb:
+  - uid: Gasimo
+    name: Gasimo
+    href: Gasimo.html
+  - name: .
+  - uid: Gasimo.FaceToons
+    name: FaceToons
+    href: Gasimo.FaceToons.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes
+    name: Eyes
+    href: Gasimo.FaceToons.Eyes.html
+  - name: .
+  - uid: Gasimo.FaceToons.Eyes.States
+    name: States
+    href: Gasimo.FaceToons.Eyes.States.html
+- uid: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update*
+  commentId: Overload:Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update
+  href: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.html#Gasimo_FaceToons_Eyes_EyeStateMachineDriver_Update
+  name: Update
+  nameWithType: EyeStateMachineDriver.Update
+  fullName: Gasimo.FaceToons.Eyes.EyeStateMachineDriver.Update
