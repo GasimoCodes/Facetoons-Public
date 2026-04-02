@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="Gasimo.FaceToons.Mouth.csproj" />
+  <Project Path="Gasimo.FaceToons.Mouth.URP.csproj" />
+  <Project Path="Gasimo.FaceToons.Eyes.csproj" />
+  <Project Path="Gasimo.FaceToons.Editor.csproj" />
+  <Project Path="Gasimo.FaceToons.Mouth.Timeline.csproj" />
+  <Project Path="Gasimo.FaceToons.Eyes.Timeline.csproj" />
+  <Project Path="Gasimo.FaceToons.csproj" />
+  <Project Path="Unity.PlayableGraphVisualizer.Editor.csproj" />
+  <Project Path="Unity.PlayableGraphVisualizer.csproj" />
+</Solution>
