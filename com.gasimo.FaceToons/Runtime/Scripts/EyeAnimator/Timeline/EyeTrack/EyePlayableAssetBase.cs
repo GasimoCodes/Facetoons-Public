@@ -1,4 +1,5 @@
-using Gasimo.FaceToons.Eyes;
+﻿using Gasimo.FaceToons.Eyes;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
@@ -10,6 +11,7 @@ using static Gasimo.FaceToons.Eyes.Timeline.EyePlayableAssetBase;
 
 namespace Gasimo.FaceToons.Eyes.Timeline
 {
+    [System.Serializable]
     public abstract class EyePlayableAssetBase : PlayableAsset, ITimelineClipAsset
     {
         public virtual string TrackName => "Eye Clip";
@@ -23,41 +25,51 @@ namespace Gasimo.FaceToons.Eyes.Timeline
 
         public ClipCaps clipCaps => ClipCaps.Blending | ClipCaps.Extrapolation;
 
+        public EyePlayableBehaviourBase template = new EyePlayableBehaviourBase();
 
-        [System.Serializable]
-        public class EyePlayableBehaviourBase : PlayableBehaviour
-        {
+        [NonSerialized] public TimelineClip clipPassthrough = null;
 
-            public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE2;
-            public virtual Vector3 lookAtPosition { get; }
-            public virtual FT_EyeSet eyeSet { get; }
-            public IEyeController binding;
-
-            public virtual AnimationClip GetAnimationClip() { return null; }
-
-            public override void ProcessFrame(Playable playable, FrameData info, object playerData)
-            {
-                var bind = playerData as EyeAnimator;
-                if (!bind)
-                    return;
-                binding = bind;
-
-                binding.EyeSet = eyeSet;
-                binding.EyeClosedAmount = eyeClosedAmount;
-                if (lookAtPosition != Vector3.zero)
-                {
-                    binding.LookAtPosition = lookAtPosition;
-                }
-            }
-        }
-
-        public EyePlayableBehaviourBase template;
 
         public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
         {
+            template.owningClip = clipPassthrough;
+            Debug.Log($"<color=cyan>WROTE PlayableAsset {clipPassthrough.displayName}</color>");
+
             var playable = ScriptPlayable<EyePlayableBehaviourBase>.Create(graph, template);
             return playable;
         }
+
+    }
+
+    [System.Serializable]
+    public class EyePlayableBehaviourBase : PlayableBehaviour
+    {
+
+        public virtual Vector2 eyeClosedAmount => IEyeController.NO_OVERRIDE2;
+        public virtual Vector3 lookAtPosition { get; }
+        public virtual FT_EyeSet eyeSet { get; }
+        public IEyeController binding;
+
+
+        [NonSerialized] public TimelineClip owningClip;
+
+        public virtual AnimationClip GetAnimationClip() { return null; }
+
+        public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+        {
+            var bind = playerData as EyeAnimator;
+            if (!bind)
+                return;
+            binding = bind;
+
+            binding.EyeSet = eyeSet;
+            binding.EyeClosedAmount = eyeClosedAmount;
+            if (lookAtPosition != Vector3.zero)
+            {
+                binding.LookAtPosition = lookAtPosition;
+            }
+        }
+
 
     }
 
@@ -67,17 +79,86 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     {
         private Vector2 defaultEyeCoverIndex = IEyeController.NO_OVERRIDE2;
         private Vector3 defaultEyePosition = Vector3.zero;
-
         private FT_EyeSet defaultEyeSet;
         private bool firstFrameHappened = false;
 
+        struct EyeClipSnapshot
+        {
+            public Vector2 EyeClosedAmount;
+            public Vector3 LookAtPosition;
+            public FT_EyeSet EyeSet;
+        }
+
+        // Sorted by clip.start, parallel arrays
+        private (double start, double end)[] sortedClipTimes;
+        private EyeClipSnapshot[] sortedSnapshots;
+
+
+        void BuildSnapshots(Playable playable)
+        {
+
+            int inputCount = playable.GetInputCount();
+
+            var entries = new List<(double start, double end, EyePlayableBehaviourBase behaviour)>();
+
+            for (int i = 0; i < inputCount; i++)
+            {
+                var input = playable.GetInput(i);
+                if (!input.IsValid()) continue;
+
+                var sp = (ScriptPlayable<EyePlayableBehaviourBase>)input;
+                var behaviour = sp.GetBehaviour();
+
+                Debug.Log($"Processing clip for snapshot at time {behaviour.owningClip.start} - {behaviour.owningClip.end}");
+                
+                entries.Add((behaviour.owningClip.start, behaviour.owningClip.end, behaviour));
+            }
+
+            entries.Sort((a, b) => a.start.CompareTo(b.start));
+
+            sortedClipTimes = new (double, double)[entries.Count];
+            sortedSnapshots = new EyeClipSnapshot[entries.Count];
+
+            EyeClipSnapshot accumulated = new EyeClipSnapshot
+            {
+                EyeClosedAmount = IEyeController.NO_OVERRIDE2,
+                LookAtPosition = IEyeController.NO_OVERRIDE3,
+                EyeSet = null
+            };
+
+            for (int i = 0; i < entries.Count; i++)
+            {
+                var b = entries[i].behaviour;
+
+                if (b.eyeClosedAmount != IEyeController.NO_OVERRIDE2)
+                    accumulated.EyeClosedAmount = b.eyeClosedAmount;
+                if (b.lookAtPosition != IEyeController.NO_OVERRIDE3)
+                    accumulated.LookAtPosition = b.lookAtPosition;
+                if (b.eyeSet != null)
+                    accumulated.EyeSet = b.eyeSet;
+
+                sortedClipTimes[i] = (entries[i].start, entries[i].end);
+                sortedSnapshots[i] = accumulated;
+            }
+
+            Debug.Log($"Built {entries.Count} eye clip snapshots for blending");
+        }
+
+        public override void OnGraphStart(Playable playable)
+        {
+
+            //BuildSnapshots(playable);
+        }
+
         public override void ProcessFrame(Playable playable, FrameData info, object playerData)
         {
+            BuildSnapshots(playable);
+
             var trackBinding = playerData as EyeAnimator;
-            if (!trackBinding)
-                return;
+            if (!trackBinding) return;
 
             IEyeController controller = trackBinding;
+
             if (!firstFrameHappened)
             {
                 defaultEyeCoverIndex = controller.EyeClosedAmount;
@@ -86,94 +167,88 @@ namespace Gasimo.FaceToons.Eyes.Timeline
                 firstFrameHappened = true;
             }
 
-            int inputCount = playable.GetInputCount();
+            double directorTime = -1;
+            if (playable.GetGraph().GetResolver() is PlayableDirector director)
+                directorTime = director.time;
 
-            // Separate accumulators for each property
-            Vector3 blendedLookAtPosition = Vector3.zero;
+            // Find last clip that fully ended before the playhead — iterate in reverse
+            // since sortedClipTimes is chronological, first hit from the end is the answer
+            EyeClipSnapshot? fallback = null;
+            if (sortedClipTimes != null)
+            {
+                for (int i = sortedClipTimes.Length - 1; i >= 0; i--)
+                {
+                    if (sortedClipTimes[i].end <= directorTime)
+                    {
+                        fallback = sortedSnapshots[i];
+                        break;
+                    }
+                }
+            }
+
+            // Active clip pass
+            int inputCount = playable.GetInputCount();
+            Vector3 blendedLookAt = Vector3.zero;
             Vector2 blendedEyeClosed = Vector2.zero;
             float lookAtWeight = 0f;
             float eyeClosedWeight = 0f;
-            FT_EyeSet lastValidEyeSet = defaultEyeSet;
+            FT_EyeSet blendedEyeSet = null;
 
-            // Process all input playables
             for (int i = 0; i < inputCount; i++)
             {
                 float inputWeight = playable.GetInputWeight(i);
-                if (inputWeight <= 0f)
-                    continue;
+                if (inputWeight <= 0f) continue;
 
-                if(inputWeight == 1)
+                var input = ((ScriptPlayable<EyePlayableBehaviourBase>)playable.GetInput(i)).GetBehaviour();
+
+                if (input.lookAtPosition != IEyeController.NO_OVERRIDE3)
                 {
-                    lastValidEyeSet = defaultEyeSet;
+                    blendedLookAt += input.lookAtPosition * inputWeight;
+                    lookAtWeight += inputWeight;
                 }
 
-                var inputPlayable = (ScriptPlayable<EyePlayableBehaviourBase>)playable.GetInput(i);
-                var input = inputPlayable.GetBehaviour();
-
-                var animationClip = input.GetAnimationClip();
-
-                // Process LookAtPosition independently
-                if (input.lookAtPosition != Vector3.zero)
-                {
-                    if (inputWeight == 1)
-                    {
-                        blendedLookAtPosition = Vector3.zero;
-                        lookAtWeight = 0f;
-                    }
-
-                    blendedLookAtPosition = input.lookAtPosition;
-                    lookAtWeight = 1;
-                }
-
-                // Process EyeClosedAmount independently
                 if (input.eyeClosedAmount != IEyeController.NO_OVERRIDE2)
                 {
-                    if (inputWeight == 1)
-                    {
-                        blendedEyeClosed = Vector2.zero;
-                        eyeClosedWeight = 0f;
-                    }
-
                     blendedEyeClosed += input.eyeClosedAmount * inputWeight;
                     eyeClosedWeight += inputWeight;
                 }
 
-                // Debug.Log("EyeSet: " + input.eyeClosedAmount + " for " + input.ToString() + "W " + inputWeight);
+                Debug.Log("Clip Start: " + input.owningClip.start);
 
-                // For EyeSet, use the last valid one based on weight
                 if (input.eyeSet != null)
-                {
-                    lastValidEyeSet = input.eyeSet;
-                }
+                    blendedEyeSet = input.eyeSet;
             }
 
-            // Apply the final blended values
+            // Apply with per-property fallback
             if (lookAtWeight > 0f)
-            {
-                controller.LookAtPosition = blendedLookAtPosition / lookAtWeight;
-            }
+                controller.LookAtPosition = blendedLookAt / lookAtWeight;
+            else if (fallback.HasValue && fallback.Value.LookAtPosition != IEyeController.NO_OVERRIDE3)
+                controller.LookAtPosition = fallback.Value.LookAtPosition;
 
             if (eyeClosedWeight > 0f)
-            {
                 controller.EyeClosedAmount = blendedEyeClosed / eyeClosedWeight;
-            }
+            else if (fallback.HasValue && fallback.Value.EyeClosedAmount != IEyeController.NO_OVERRIDE2)
+                controller.EyeClosedAmount = fallback.Value.EyeClosedAmount;
 
-            // Apply the last valid eye set
-            controller.EyeSet = lastValidEyeSet;
+            if (blendedEyeSet != null)
+                controller.EyeSet = blendedEyeSet;
+            else if (fallback.HasValue && fallback.Value.EyeSet != null)
+                controller.EyeSet = fallback.Value.EyeSet;
         }
-
 
         public override void OnPlayableDestroy(Playable playable)
         {
             firstFrameHappened = false;
-            var trackBinding = (EyeAnimator)playable.GetGraph().GetResolver() as EyeAnimator;
-            if (!trackBinding)
-                return;
 
-            IEyeController controller = trackBinding;
-            controller.EyeClosedAmount = defaultEyeCoverIndex;
-            controller.LookAtPosition = defaultEyePosition;
-            controller.EyeSet = defaultEyeSet;
+            if (playable.GetGraph().GetResolver() is PlayableDirector dir)
+            {
+                var trackBinding = dir.GetComponent<EyeAnimator>();
+                if (!trackBinding) return;
+                IEyeController controller = trackBinding;
+                controller.EyeClosedAmount = defaultEyeCoverIndex;
+                controller.LookAtPosition = defaultEyePosition;
+                controller.EyeSet = defaultEyeSet;
+            }
         }
     }
 }

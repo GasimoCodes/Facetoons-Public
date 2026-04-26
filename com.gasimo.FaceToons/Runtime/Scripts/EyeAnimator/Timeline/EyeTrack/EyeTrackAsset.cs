@@ -16,6 +16,7 @@ namespace Gasimo.FaceToons.Eyes.Timeline
     {
         public Playable CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount)
         {
+            WriteTimings();
             return Playable.Null;
         }
 
@@ -24,8 +25,13 @@ namespace Gasimo.FaceToons.Eyes.Timeline
             clip.SetPostExtrapolationMode(TimelineClip.ClipExtrapolation.Hold);
         }
 
+
         public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
         {
+
+            WriteTimings();
+            Debug.Log($"<color=cyan>WROTE TRACK TIMING");
+
             return ScriptPlayable<EyePlayableMixerBehaviour>.Create(graph, inputCount);
         }
 
@@ -42,13 +48,49 @@ namespace Gasimo.FaceToons.Eyes.Timeline
                 driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeSet");
                 driver.AddFromName<EyeAnimator>(binding.gameObject, "eyeClosedAmount");
 
-
                 // For curves to show up
                 foreach (var clip in GetClips())
                 {
                     if (clip.curves != null)
                     {
                         driver.AddFromClip(clip.curves);
+                    }
+                }
+            }
+        }
+
+        public void WriteTimings()
+        {
+            foreach (var clip in GetClips())
+            {
+                var asset = clip.asset as EyePlayableAssetBase;
+                if (asset != null && asset.template != null)
+                {
+                    /*
+                    asset.template.clipStart = clip.start;
+                    asset.template.clipEnd = clip.end;
+                    */
+                    asset.clipPassthrough = clip;
+                }
+            }
+
+            foreach (var TrackAsset in this.GetChildTracks())
+            {
+                var eyeTrack = TrackAsset as EyeTrackAsset;
+                if (eyeTrack != null)
+                {
+                    foreach (var clip in eyeTrack.GetClips())
+                    {
+                        var asset = clip.asset as EyePlayableAssetBase;
+                        if (asset != null && asset.template != null)
+                        {
+                            /*
+                            asset.template.clipStart = clip.start;
+                            asset.template.clipEnd = clip.end;
+                            */
+
+                            asset.clipPassthrough = clip;
+                        }
                     }
                 }
             }

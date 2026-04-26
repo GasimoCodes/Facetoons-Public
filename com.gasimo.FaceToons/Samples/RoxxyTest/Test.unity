@@ -1867,8 +1867,8 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: -1, y: 1}
-  m_UVBias: {x: 1, y: 0}
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
   m_RenderingLayerMask:
     serializedVersion: 0
     m_Bits: 1
@@ -2037,8 +2037,6 @@ PlayableDirector:
     value: {fileID: 2026190029}
   - key: {fileID: -1561508825350484634, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
     value: {fileID: 2026190029}
-  - key: {fileID: -4453006327427241539, guid: 606cbe5fa8b7ced41ac9da1671e868a1, type: 2}
-    value: {fileID: 2026190029}
   m_ExposedReferences:
     m_References:
     - b1bb5c24db84bcf42ac23425223df45b: {fileID: 0}
@@ -2135,7 +2133,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820054605}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.5, z: 0, w: 0.8660254}
+  m_LocalRotation: {x: 0, y: 0.01690893, z: 0, w: 0.99985707}
   m_LocalPosition: {x: -0, y: 1.939, z: 0.293}
   m_LocalScale: {x: 1.32, y: 1.32, z: 1.32}
   m_ConstrainProportionsScale: 0

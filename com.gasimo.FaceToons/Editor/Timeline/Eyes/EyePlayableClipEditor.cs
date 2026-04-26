@@ -61,8 +61,15 @@ namespace Gasimo.FaceToons.Editor
         {
             var textPlayableasset = clip.asset as EyePlayableAssetBase;
 
+            string textTime = "";
+            var asset = clip.asset as EyePlayableAssetBase;
+            if (asset != null && asset.template != null)
+            {
+                // textTime = "s: " + asset.template.owningClip.start + " e: " + asset.template.owningClip.end;
+            }
+
             if (textPlayableasset != null && !string.IsNullOrEmpty(textPlayableasset.TrackName))
-                clip.displayName = textPlayableasset.TrackName;
+                clip.displayName = textPlayableasset.TrackName + " (" + textTime + "s)";
         }
 
     }
